@@ -164,12 +164,16 @@ def calculate_travel_matrix(conn):
             if not result[0]:
                 continue
 
-            tract_lat, tract_lng = result
+            # Convert Decimal to float for mathematical operations
+            tract_lat, tract_lng = float(result[0]), float(result[1])
 
             for provider_id, prov_lat, prov_lng in providers:
+                # Convert Decimal to float for mathematical operations
+                prov_lat_f, prov_lng_f = float(prov_lat), float(prov_lng)
+
                 # Calculate Euclidean distance (simplified)
-                lat_diff = tract_lat - prov_lat
-                lng_diff = tract_lng - prov_lng
+                lat_diff = tract_lat - prov_lat_f
+                lng_diff = tract_lng - prov_lng_f
                 distance_miles = ((lat_diff ** 2 + lng_diff ** 2) ** 0.5) * 69
 
                 # Estimate drive time (assuming 30 mph average in urban, 45 in rural)
