@@ -1,0 +1,5 @@
+source_id,source_name,source_type,data_tables,last_update_date,update_frequency,data_quality_score,completeness_rate,known_issues,contact_info
+1,State Hospital Association Provider Directory,Public Dataset,"providers,provider_services",2024-09-01,Quarterly,0.85,0.9,"Some missing phone numbers, geocoding accuracy varies",data@statehealth.org
+2,Electronic Health Records System,EHR,"patients,appointments,health_outcomes",2024-10-31,Daily,0.78,0.75,"Patient addresses may be outdated, some missing demographics",ehr-support@hospital.org
+3,US Census Bureau American Community Survey,Public Dataset,census_data,2020-12-31,Annual,0.95,0.98,5-year estimates have margins of error,https://data.census.gov
+4,Public Transit Authority,Public Dataset,public_transit_stops,2024-06-01,Semi-annual,0.88,0.92,Route changes not always updated promptly,data@transit.gov

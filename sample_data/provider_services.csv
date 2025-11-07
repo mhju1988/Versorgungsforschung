@@ -1,0 +1,170 @@
+service_id,provider_id,service_name,service_category,average_wait_days,accepts_new_patients,requires_referral
+1,PRV00001,Vaccination,Primary Care,10,True,False
+2,PRV00001,Surgery,Primary Care,55,True,False
+3,PRV00001,Surgery,Primary Care,1,False,False
+4,PRV00001,Imaging,Primary Care,44,True,False
+5,PRV00002,Imaging,Endocrinology,7,True,False
+6,PRV00002,Preventive Screening,Endocrinology,21,True,False
+7,PRV00002,Vaccination,Endocrinology,41,True,True
+8,PRV00002,Laboratory Services,Endocrinology,42,True,False
+9,PRV00003,Laboratory Services,Family Medicine,32,False,False
+10,PRV00004,Chronic Disease Management,Psychiatry,25,True,False
+11,PRV00004,Preventive Screening,Psychiatry,27,True,True
+12,PRV00004,Surgery,Psychiatry,42,False,False
+13,PRV00004,Surgery,Psychiatry,18,False,False
+14,PRV00004,Emergency Care,Psychiatry,29,True,True
+15,PRV00005,Imaging,Emergency Medicine,35,True,False
+16,PRV00006,Surgery,Cardiology,18,False,False
+17,PRV00007,Vaccination,Neurology,43,False,False
+18,PRV00007,Annual Physical,Neurology,4,True,False
+19,PRV00007,Chronic Disease Management,Neurology,51,True,False
+20,PRV00007,Preventive Screening,Neurology,14,True,True
+21,PRV00008,Imaging,Psychiatry,50,False,True
+22,PRV00008,Annual Physical,Psychiatry,18,True,False
+23,PRV00009,Preventive Screening,Primary Care,17,True,False
+24,PRV00009,Annual Physical,Primary Care,9,False,True
+25,PRV00010,Imaging,Pediatrics,2,False,False
+26,PRV00010,Surgery,Pediatrics,34,False,False
+27,PRV00011,Imaging,Primary Care,33,True,False
+28,PRV00011,Mental Health Counseling,Primary Care,40,False,True
+29,PRV00011,Preventive Screening,Primary Care,20,True,True
+30,PRV00011,Annual Physical,Primary Care,31,True,False
+31,PRV00012,Emergency Care,Family Medicine,46,True,False
+32,PRV00013,Imaging,Primary Care,39,False,False
+33,PRV00014,Preventive Screening,Family Medicine,46,True,True
+34,PRV00014,Preventive Screening,Family Medicine,19,True,False
+35,PRV00014,Vaccination,Family Medicine,51,True,True
+36,PRV00014,Preventive Screening,Family Medicine,47,True,False
+37,PRV00014,Mental Health Counseling,Family Medicine,27,True,False
+38,PRV00015,Vaccination,Neurology,21,True,False
+39,PRV00015,Imaging,Neurology,10,True,False
+40,PRV00015,Vaccination,Neurology,54,False,False
+41,PRV00015,Imaging,Neurology,52,False,False
+42,PRV00016,Preventive Screening,Cardiology,22,True,False
+43,PRV00016,Surgery,Cardiology,56,True,False
+44,PRV00016,Laboratory Services,Cardiology,39,True,False
+45,PRV00016,Preventive Screening,Cardiology,14,False,False
+46,PRV00016,Vaccination,Cardiology,23,True,False
+47,PRV00017,Mental Health Counseling,Orthopedics,52,True,False
+48,PRV00017,Preventive Screening,Orthopedics,2,True,False
+49,PRV00017,Laboratory Services,Orthopedics,2,False,True
+50,PRV00018,Imaging,Family Medicine,23,False,True
+51,PRV00018,Surgery,Family Medicine,5,False,False
+52,PRV00018,Annual Physical,Family Medicine,6,True,False
+53,PRV00019,Emergency Care,Primary Care,22,False,False
+54,PRV00019,Imaging,Primary Care,50,True,False
+55,PRV00019,Annual Physical,Primary Care,10,False,False
+56,PRV00019,Vaccination,Primary Care,18,True,False
+57,PRV00020,Emergency Care,Primary Care,27,False,True
+58,PRV00020,Vaccination,Primary Care,23,True,False
+59,PRV00020,Emergency Care,Primary Care,34,True,False
+60,PRV00020,Surgery,Primary Care,39,False,False
+61,PRV00020,Mental Health Counseling,Primary Care,50,False,False
+62,PRV00021,Vaccination,Psychiatry,1,True,False
+63,PRV00021,Chronic Disease Management,Psychiatry,25,True,False
+64,PRV00021,Preventive Screening,Psychiatry,54,True,False
+65,PRV00022,Annual Physical,Family Medicine,28,False,True
+66,PRV00022,Imaging,Family Medicine,37,True,False
+67,PRV00022,Surgery,Family Medicine,19,False,False
+68,PRV00022,Imaging,Family Medicine,11,True,False
+69,PRV00023,Vaccination,Family Medicine,28,True,False
+70,PRV00023,Surgery,Family Medicine,34,False,True
+71,PRV00023,Imaging,Family Medicine,15,True,False
+72,PRV00024,Vaccination,Primary Care,34,True,True
+73,PRV00024,Imaging,Primary Care,23,True,True
+74,PRV00024,Chronic Disease Management,Primary Care,16,False,False
+75,PRV00024,Chronic Disease Management,Primary Care,39,False,True
+76,PRV00024,Vaccination,Primary Care,12,True,False
+77,PRV00025,Emergency Care,Emergency Medicine,44,True,False
+78,PRV00025,Imaging,Emergency Medicine,56,True,False
+79,PRV00025,Emergency Care,Emergency Medicine,5,True,False
+80,PRV00025,Laboratory Services,Emergency Medicine,38,False,False
+81,PRV00026,Emergency Care,Neurology,29,False,False
+82,PRV00026,Laboratory Services,Neurology,5,True,True
+83,PRV00026,Vaccination,Neurology,40,True,False
+84,PRV00027,Preventive Screening,Internal Medicine,51,True,False
+85,PRV00027,Mental Health Counseling,Internal Medicine,21,True,False
+86,PRV00027,Annual Physical,Internal Medicine,29,False,True
+87,PRV00027,Imaging,Internal Medicine,46,False,False
+88,PRV00027,Annual Physical,Internal Medicine,16,True,True
+89,PRV00028,Preventive Screening,Cardiology,40,False,False
+90,PRV00028,Laboratory Services,Cardiology,25,True,False
+91,PRV00028,Annual Physical,Cardiology,51,True,False
+92,PRV00028,Imaging,Cardiology,7,True,False
+93,PRV00028,Laboratory Services,Cardiology,47,True,True
+94,PRV00029,Chronic Disease Management,Dermatology,22,False,False
+95,PRV00029,Imaging,Dermatology,20,True,False
+96,PRV00029,Surgery,Dermatology,9,True,True
+97,PRV00029,Laboratory Services,Dermatology,36,True,True
+98,PRV00029,Chronic Disease Management,Dermatology,43,True,True
+99,PRV00030,Vaccination,Family Medicine,42,True,False
+100,PRV00030,Annual Physical,Family Medicine,24,True,True
+101,PRV00030,Imaging,Family Medicine,50,True,False
+102,PRV00030,Chronic Disease Management,Family Medicine,10,False,True
+103,PRV00030,Vaccination,Family Medicine,33,True,True
+104,PRV00031,Annual Physical,Dermatology,43,True,True
+105,PRV00031,Chronic Disease Management,Dermatology,39,True,False
+106,PRV00031,Chronic Disease Management,Dermatology,47,True,False
+107,PRV00031,Mental Health Counseling,Dermatology,29,True,True
+108,PRV00031,Emergency Care,Dermatology,15,True,False
+109,PRV00032,Mental Health Counseling,Endocrinology,24,True,False
+110,PRV00032,Emergency Care,Endocrinology,30,True,True
+111,PRV00032,Preventive Screening,Endocrinology,34,True,False
+112,PRV00032,Mental Health Counseling,Endocrinology,52,True,True
+113,PRV00033,Emergency Care,Emergency Medicine,56,True,True
+114,PRV00034,Vaccination,Primary Care,19,False,False
+115,PRV00034,Emergency Care,Primary Care,58,True,True
+116,PRV00034,Vaccination,Primary Care,59,False,False
+117,PRV00034,Imaging,Primary Care,60,False,False
+118,PRV00034,Preventive Screening,Primary Care,24,False,True
+119,PRV00035,Mental Health Counseling,Family Medicine,2,True,False
+120,PRV00035,Imaging,Family Medicine,51,False,False
+121,PRV00035,Emergency Care,Family Medicine,45,True,True
+122,PRV00036,Emergency Care,Primary Care,40,False,False
+123,PRV00036,Laboratory Services,Primary Care,14,True,False
+124,PRV00036,Preventive Screening,Primary Care,28,False,False
+125,PRV00036,Laboratory Services,Primary Care,8,False,False
+126,PRV00037,Emergency Care,Primary Care,5,False,True
+127,PRV00037,Preventive Screening,Primary Care,2,True,False
+128,PRV00037,Chronic Disease Management,Primary Care,19,True,False
+129,PRV00037,Mental Health Counseling,Primary Care,37,True,False
+130,PRV00037,Vaccination,Primary Care,34,True,False
+131,PRV00038,Preventive Screening,Oncology,33,True,False
+132,PRV00038,Annual Physical,Oncology,25,True,False
+133,PRV00038,Surgery,Oncology,24,False,False
+134,PRV00038,Vaccination,Oncology,23,False,False
+135,PRV00038,Vaccination,Oncology,50,True,True
+136,PRV00039,Annual Physical,Primary Care,23,True,True
+137,PRV00039,Chronic Disease Management,Primary Care,54,True,False
+138,PRV00040,Chronic Disease Management,Family Medicine,52,False,True
+139,PRV00040,Emergency Care,Family Medicine,3,False,False
+140,PRV00040,Mental Health Counseling,Family Medicine,57,False,True
+141,PRV00040,Preventive Screening,Family Medicine,26,True,False
+142,PRV00041,Annual Physical,Primary Care,49,True,False
+143,PRV00041,Annual Physical,Primary Care,56,True,False
+144,PRV00041,Imaging,Primary Care,28,True,True
+145,PRV00042,Imaging,Primary Care,12,True,False
+146,PRV00042,Preventive Screening,Primary Care,18,True,True
+147,PRV00042,Vaccination,Primary Care,28,True,True
+148,PRV00042,Preventive Screening,Primary Care,19,True,False
+149,PRV00043,Laboratory Services,Psychiatry,29,True,False
+150,PRV00043,Emergency Care,Psychiatry,23,True,True
+151,PRV00043,Imaging,Psychiatry,40,True,False
+152,PRV00044,Vaccination,Family Medicine,43,True,False
+153,PRV00045,Annual Physical,Family Medicine,10,True,False
+154,PRV00045,Emergency Care,Family Medicine,3,False,False
+155,PRV00046,Imaging,Dermatology,25,True,False
+156,PRV00046,Chronic Disease Management,Dermatology,44,True,False
+157,PRV00046,Emergency Care,Dermatology,49,False,False
+158,PRV00047,Surgery,Family Medicine,21,True,False
+159,PRV00047,Vaccination,Family Medicine,2,True,False
+160,PRV00047,Surgery,Family Medicine,59,True,False
+161,PRV00048,Emergency Care,Family Medicine,14,True,False
+162,PRV00048,Emergency Care,Family Medicine,13,False,True
+163,PRV00048,Emergency Care,Family Medicine,12,True,False
+164,PRV00049,Imaging,Primary Care,43,True,False
+165,PRV00050,Laboratory Services,Endocrinology,58,False,False
+166,PRV00050,Chronic Disease Management,Endocrinology,51,True,False
+167,PRV00050,Mental Health Counseling,Endocrinology,51,False,True
+168,PRV00050,Annual Physical,Endocrinology,24,True,False
+169,PRV00050,Preventive Screening,Endocrinology,9,True,False

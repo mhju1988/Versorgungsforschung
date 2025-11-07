@@ -1,0 +1,501 @@
+patient_id,birth_year,gender,race_ethnicity,latitude,longitude,zip_code,census_tract,insurance_type,income_bracket,education_level,employment_status,household_size,has_transportation,has_internet_access,primary_language,chronic_conditions,disability_status,created_date
+PAT000001,1957,Female,Black,34.18496399230837,-77.85792656059601,28401,37129000600,Dual Eligible,>100k,Graduate,Retired,2,True,True,English,COPD,None,2021-01-07 00:00:00
+PAT000002,1933,Female,Asian,35.96704731459279,-78.73431509162124,27701,37063001600,Medicare,40-60k,Some College,Unemployed,5,True,True,English,"Depression,Asthma",None,2020-07-10 00:00:00
+PAT000003,1964,Male,Other,35.1438949709196,-83.99817662187336,28906,,Medicaid,20-40k,Graduate,Retired,2,True,True,English,,None,2022-10-16 00:00:00
+PAT000004,1957,Male,White,35.00336866272064,-83.85223993201824,28906,37039960100,Dual Eligible,60-100k,High School,Retired,3,True,True,Spanish,COPD,Mobility,2022-01-28 00:00:00
+PAT000005,1956,Other,Black,35.112160486299345,-84.10725364543873,28906,37039960100,Dual Eligible,>100k,High School,Retired,5,False,True,English,Diabetes Type 2,None,2022-11-20 00:00:00
+PAT000006,1931,Other,Hispanic,,,27401,37081001100,Dual Eligible,>100k,Some College,Employed,1,True,True,Spanish,"Depression,Diabetes Type 2",Hearing,2022-01-19 00:00:00
+PAT000007,1941,Male,White,35.1873326484059,-80.8149873424476,28202,37119006800,Dual Eligible,20-40k,Some College,Retired,2,True,True,English,"Cancer,Heart Disease,Arthritis,Chronic Kidney Disease",None,2020-04-02 00:00:00
+PAT000008,1956,Other,Asian,35.08191454942701,-80.9098837178589,28202,37119006800,Dual Eligible,40-60k,Graduate,Retired,5,True,True,English,"Depression,Cancer",Vision,2022-08-30 00:00:00
+PAT000009,2016,Other,Black,35.17444312394631,-80.7735774430108,28202,37119006800,Private,20-40k,Less than HS,Disabled,2,True,True,English,,Hearing,2020-10-29 00:00:00
+PAT000010,1936,Female,Asian,35.407728205336845,-82.37221793168628,28801,37021010300,Medicare,>100k,Less than HS,Unemployed,5,True,True,English,"Arthritis,Asthma",None,2022-12-12 00:00:00
+PAT000011,2005,Other,White,34.978201039495126,-79.00912703045707,28301,37051020500,Private,60-100k,Bachelor's,Unemployed,2,True,True,English,,Vision,2021-08-14 00:00:00
+PAT000012,1957,Other,White,35.67119596462545,-82.55589876819539,28801,37021010300,Dual Eligible,60-100k,Bachelor's,Retired,4,False,True,Spanish,"Arthritis,Depression,Cancer,Hypertension",None,2023-02-25 00:00:00
+PAT000013,1964,Female,White,,,28401,37129000600,Private,40-60k,High School,Employed,5,True,True,English,,None,2022-09-01 00:00:00
+PAT000014,1946,Male,Other,36.132815476749705,-79.68963557623651,27401,37081001100,Dual Eligible,20-40k,High School,Disabled,2,True,True,English,Asthma,Hearing,2021-01-16 00:00:00
+PAT000015,1963,Male,Hispanic,34.37639726716717,-78.14099313260796,28401,37129000600,Medicaid,20-40k,Some College,Unemployed,1,True,True,English,"COPD,Chronic Kidney Disease,Cancer",None,2021-01-30 00:00:00
+PAT000016,1952,Male,White,36.038381799865206,-78.84310968236613,27701,37063001600,Dual Eligible,60-100k,Bachelor's,Unemployed,4,False,True,Chinese,COPD,None,2023-03-19 00:00:00
+PAT000017,1943,Female,Black,35.13172126032616,-80.89927916377555,28202,37119006800,Medicare,>100k,High School,Unemployed,4,True,True,English,"Cancer,Heart Disease,Depression,Diabetes Type 2",None,2022-05-01 00:00:00
+PAT000018,1986,Other,Black,35.25261875531324,-83.93195979067826,28906,37039960100,Uninsured,<20k,Some College,Employed,5,True,False,Spanish,,Mobility,2023-03-18 00:00:00
+PAT000019,1959,Female,Black,34.94744095255297,-84.1036529449031,28906,37039960100,Medicare,40-60k,Graduate,Disabled,3,True,True,English,"Hypertension,Chronic Kidney Disease,Arthritis,Diabetes Type 2",Mobility,2023-03-30 00:00:00
+PAT000020,1933,Other,Black,35.59771592109114,-78.70038845337514,27601,37183050100,Medicare,20-40k,Bachelor's,Retired,4,True,True,Vietnamese,"Diabetes Type 2,Heart Disease,Asthma,Hypertension",None,2020-06-13 00:00:00
+PAT000021,1936,Other,Black,34.94069592253427,-83.89078536754914,28906,37039960100,Dual Eligible,40-60k,Graduate,Disabled,2,True,True,English,"Diabetes Type 2,Cancer",None,2020-08-19 00:00:00
+PAT000022,1980,Other,Hispanic,,,28202,,Uninsured,<20k,Less than HS,Unemployed,1,False,True,English,,None,2020-04-25 00:00:00
+PAT000023,1988,Male,White,35.99555833957638,-78.98289461945843,27701,37063001600,Uninsured,20-40k,High School,Unemployed,4,True,True,English,,Mobility,2022-05-24 00:00:00
+PAT000024,2010,Male,Hispanic,35.085748314997204,-83.84598390586252,28906,37039960100,Private,60-100k,Bachelor's,Unemployed,2,True,True,English,,None,2023-02-25 00:00:00
+PAT000025,1937,Other,Asian,35.239814475418655,-78.85548529672029,28301,37051020500,Medicare,60-100k,Less than HS,Retired,4,False,True,English,Chronic Kidney Disease,Mobility,2023-02-18 00:00:00
+PAT000026,1948,Other,White,35.58685768258837,-82.40371045939018,28801,37021010300,Medicare,40-60k,High School,Retired,3,True,True,English,Chronic Kidney Disease,None,2021-06-19 00:00:00
+PAT000027,1935,Male,White,36.10502661600951,-80.24528908275961,27101,37067003800,Dual Eligible,60-100k,Graduate,Disabled,3,True,True,English,"Depression,Arthritis,Diabetes Type 2",None,2021-05-18 00:00:00
+PAT000028,1949,Other,Other,36.09285701300683,-79.61461418198095,27401,37081001100,Dual Eligible,>100k,Less than HS,Employed,1,True,True,English,"COPD,Cancer,Depression",Hearing,2020-10-08 00:00:00
+PAT000029,1942,Other,Hispanic,35.422287176666174,-82.6910881414141,28801,,Dual Eligible,60-100k,Graduate,Retired,1,False,True,English,"Chronic Kidney Disease,Diabetes Type 2,Cancer,Heart Disease",None,2021-01-02 00:00:00
+PAT000030,1943,Male,White,35.946819537783604,-78.62844583950967,27601,37183050100,Dual Eligible,60-100k,Less than HS,Employed,1,True,True,English,"Hypertension,Depression,Asthma,Arthritis",None,2020-01-20 00:00:00
+PAT000031,1969,Other,Asian,35.82707444900232,-78.76046808218388,27701,37063001600,Private,20-40k,Bachelor's,Retired,1,True,True,English,,None,2023-01-17 00:00:00
+PAT000032,1994,Female,Other,36.28004369619161,-81.80285819871197,28607,37189950100,Medicare,40-60k,Some College,Unemployed,5,True,True,Spanish,,None,2023-01-12 00:00:00
+PAT000033,1984,Female,Black,36.05343848563316,-80.14830193163172,27101,37067003800,Private,20-40k,Graduate,Disabled,3,True,False,English,"Diabetes Type 2,Hypertension",Hearing,2021-04-12 00:00:00
+PAT000034,1940,Other,White,36.121115089980194,-80.2940292016034,27101,37067003800,Dual Eligible,20-40k,Bachelor's,Retired,3,True,False,English,"Asthma,Hypertension,Diabetes Type 2",None,2022-01-07 00:00:00
+PAT000035,1954,Female,White,34.0665925656453,-78.10978110705796,28401,37129000600,Dual Eligible,20-40k,Bachelor's,Disabled,1,False,True,English,"Cancer,Hypertension,Heart Disease",Mobility,2023-03-17 00:00:00
+PAT000036,1937,Female,Hispanic,34.955333169356926,-84.08260719060449,28906,37039960100,Dual Eligible,60-100k,Some College,Retired,2,True,True,English,COPD,None,2022-07-26 00:00:00
+PAT000037,1952,Female,White,35.633795810272275,-78.83549305222981,27601,37183050100,Dual Eligible,60-100k,Bachelor's,Retired,3,True,True,English,"COPD,Heart Disease,Cancer,Chronic Kidney Disease",Mobility,2021-10-29 00:00:00
+PAT000038,1950,Female,Asian,34.96482005858569,-78.76405338732917,28301,37051020500,Medicare,40-60k,Less than HS,Disabled,4,True,False,English,Chronic Kidney Disease,None,2020-11-11 00:00:00
+PAT000039,2018,Female,Black,35.16833070528803,-79.04881394576708,28301,37051020500,Private,>100k,Some College,Employed,1,True,True,English,,None,2020-03-31 00:00:00
+PAT000040,1952,Other,Black,36.41024328238079,-81.60361124165432,28607,37189950100,Dual Eligible,>100k,Graduate,Unemployed,4,False,True,English,Heart Disease,None,2022-10-21 00:00:00
+PAT000041,1935,Other,Black,35.931986955039804,-79.0887749387897,27701,37063001600,Dual Eligible,20-40k,Bachelor's,Employed,4,True,True,English,"Depression,Heart Disease",None,2020-04-01 00:00:00
+PAT000042,1936,Female,Black,35.588634046081246,-78.7009688209773,27601,37183050100,Medicare,40-60k,High School,Disabled,4,True,False,English,"Depression,Arthritis",None,2022-05-29 00:00:00
+PAT000043,1945,Other,Asian,34.85448001733046,-78.99248155797189,28301,37051020500,Medicare,20-40k,Graduate,Retired,5,True,True,English,"Depression,Cancer",None,2021-12-21 00:00:00
+PAT000044,1975,Other,White,36.11954507173457,-79.66650469829563,27401,37081001100,Private,20-40k,Bachelor's,Disabled,5,True,False,English,"Hypertension,Asthma",None,2023-01-05 00:00:00
+PAT000045,1937,Other,Black,36.015965030333,-78.90274318952312,27701,37063001600,Dual Eligible,>100k,Bachelor's,Disabled,4,True,True,Spanish,"Diabetes Type 2,Chronic Kidney Disease,Hypertension",None,2020-06-18 00:00:00
+PAT000046,1946,Male,White,36.0291442822572,-81.57017735258182,28607,37189950100,Dual Eligible,40-60k,Graduate,Retired,5,True,True,English,"Chronic Kidney Disease,Cancer",Cognitive,2021-03-23 00:00:00
+PAT000047,1978,Male,White,34.893666575551,-78.74637171338298,28301,37051020500,Private,20-40k,Graduate,Retired,5,True,True,English,"Hypertension,Chronic Kidney Disease",None,2021-02-27 00:00:00
+PAT000048,1960,Other,Asian,35.71727619734811,-82.523470262078,28801,37021010300,Private,40-60k,High School,Disabled,1,True,True,Spanish,"Heart Disease,Cancer",None,2020-09-28 00:00:00
+PAT000049,1944,Male,Black,,,28801,37021010300,Dual Eligible,>100k,Some College,Retired,4,False,True,English,"Arthritis,Cancer,Asthma",None,2020-07-09 00:00:00
+PAT000050,1994,Female,White,36.12653621821447,-79.71308440888458,27401,37081001100,Uninsured,20-40k,Some College,Retired,5,True,True,English,,None,2021-12-04 00:00:00
+PAT000051,1992,Male,Other,,,28202,37119006800,Medicare,40-60k,High School,Retired,2,True,True,Spanish,,None,2022-01-08 00:00:00
+PAT000052,1970,Male,White,34.05866821228219,-77.8788964754349,28401,37129000600,Medicaid,20-40k,Less than HS,Unemployed,5,True,True,English,Arthritis,None,2021-12-04 00:00:00
+PAT000053,1937,Male,White,35.97486196378571,-78.66927442648998,27601,37183050100,Medicare,40-60k,High School,Unemployed,1,True,True,English,Hypertension,None,2022-06-20 00:00:00
+PAT000054,1938,Other,White,,,27101,37067003800,Dual Eligible,>100k,Bachelor's,Retired,2,True,True,English,Hypertension,None,2021-08-06 00:00:00
+PAT000055,1947,Female,Black,35.366256841775986,-80.77973785196595,28202,37119006800,Medicare,>100k,Less than HS,Employed,3,True,True,English,Asthma,Cognitive,2022-05-11 00:00:00
+PAT000056,1956,Female,Black,36.11844248846454,-80.3750918751397,27101,37067003800,Medicare,20-40k,Graduate,Disabled,4,True,True,English,Heart Disease,None,2020-11-08 00:00:00
+PAT000057,2006,Other,Hispanic,34.05913882951113,-78.11309137520998,28401,37129000600,Uninsured,<20k,Less than HS,Retired,4,True,True,Spanish,,None,2020-06-25 00:00:00
+PAT000058,1933,Other,Hispanic,34.89909463261775,-78.83348128223172,28301,37051020500,Medicare,20-40k,Some College,Unemployed,3,False,False,English,"Diabetes Type 2,COPD",None,2020-08-29 00:00:00
+PAT000059,1959,Female,Hispanic,35.16110441052648,-80.87137017226226,28202,37119006800,Dual Eligible,20-40k,Graduate,Employed,2,True,True,English,"Diabetes Type 2,Chronic Kidney Disease,Arthritis",None,2021-05-15 00:00:00
+PAT000060,1938,Female,White,35.2158058358311,-80.88990821025305,28202,,Medicare,>100k,Less than HS,Unemployed,2,True,True,Arabic,"Arthritis,Depression",None,2022-08-10 00:00:00
+PAT000061,1934,Male,Hispanic,34.33511099180236,-78.02042089038103,28401,37129000600,Dual Eligible,20-40k,Graduate,Unemployed,2,True,False,English,"Heart Disease,Asthma,Chronic Kidney Disease",None,2021-12-10 00:00:00
+PAT000062,1970,Male,Other,35.40749610485738,-81.04251518378578,28202,37119006800,Uninsured,40-60k,High School,Retired,1,True,False,English,Cancer,Hearing,2022-02-01 00:00:00
+PAT000063,1935,Female,White,36.262421916067304,-79.95803903299341,27401,37081001100,Medicare,>100k,Some College,Disabled,3,False,True,English,Arthritis,None,2021-02-19 00:00:00
+PAT000064,1938,Male,White,36.105974792987546,-78.86471678567835,27701,37063001600,Medicare,>100k,Some College,Employed,2,True,True,English,"Hypertension,Depression,Arthritis,Cancer",None,2021-05-23 00:00:00
+PAT000065,1946,Male,White,,,27101,37067003800,Medicare,20-40k,High School,Unemployed,2,True,True,English,"Cancer,Asthma,Diabetes Type 2,Chronic Kidney Disease",None,2020-06-21 00:00:00
+PAT000066,1934,Male,White,,,28607,37189950100,Medicare,40-60k,Graduate,Disabled,4,True,True,English,"COPD,Hypertension,Arthritis,Cancer",None,2021-12-25 00:00:00
+PAT000067,1955,Male,White,35.75842168634877,-82.6415072923903,28801,37021010300,Medicare,20-40k,Bachelor's,Unemployed,4,True,True,Spanish,"Heart Disease,Chronic Kidney Disease",None,2023-01-18 00:00:00
+PAT000068,1950,Male,Asian,,,28202,37119006800,Dual Eligible,60-100k,Some College,Employed,4,True,True,English,"Arthritis,Heart Disease,Hypertension",Mobility,2020-07-24 00:00:00
+PAT000069,1988,Female,White,35.657845768550494,-82.64488919957373,28801,37021010300,Uninsured,<20k,High School,Unemployed,2,True,True,Spanish,,None,2020-02-27 00:00:00
+PAT000070,1962,Other,White,,,27101,,Medicaid,20-40k,Graduate,Disabled,1,True,True,English,Chronic Kidney Disease,Vision,2020-12-29 00:00:00
+PAT000071,1974,Other,White,35.923722385138014,-80.38511519240556,27101,37067003800,Medicaid,<20k,Some College,Retired,2,True,True,English,"Hypertension,Depression",None,2022-09-24 00:00:00
+PAT000072,1973,Male,White,35.96958106838221,-80.05670284146674,27101,37067003800,Uninsured,20-40k,Less than HS,Disabled,5,True,False,English,Arthritis,Cognitive,2021-03-28 00:00:00
+PAT000073,1948,Female,Black,36.058444093205594,-81.67612597683477,28607,37189950100,Medicare,40-60k,Some College,Unemployed,2,True,True,English,"COPD,Hypertension,Arthritis",None,2020-04-08 00:00:00
+PAT000074,1939,Other,Hispanic,35.02798805653031,-78.91053870832592,28301,37051020500,Dual Eligible,>100k,High School,Unemployed,4,True,False,Spanish,"Cancer,Arthritis,Diabetes Type 2",None,2021-10-14 00:00:00
+PAT000075,1939,Female,Hispanic,34.40636485257365,-78.11501983929334,28401,37129000600,Dual Eligible,40-60k,Bachelor's,Unemployed,5,True,True,English,Depression,None,2021-02-24 00:00:00
+PAT000076,2007,Other,Asian,,,28801,37021010300,Private,60-100k,High School,Employed,3,False,False,English,,Cognitive,2022-09-10 00:00:00
+PAT000077,1969,Male,Black,35.4338947589926,-82.66871880683055,28801,37021010300,Uninsured,20-40k,Bachelor's,Unemployed,3,True,True,English,"Arthritis,Chronic Kidney Disease",None,2021-06-23 00:00:00
+PAT000078,1945,Female,Other,36.058623182461865,-79.90150308788694,27401,37081001100,Medicare,40-60k,Graduate,Unemployed,5,True,False,English,Hypertension,None,2023-01-01 00:00:00
+PAT000079,1946,Male,Asian,36.10168571625249,-79.89774319220703,27401,37081001100,Dual Eligible,20-40k,High School,Employed,4,True,False,English,"Hypertension,Chronic Kidney Disease",None,2020-10-29 00:00:00
+PAT000080,2005,Other,Black,36.11995454399511,-81.51027820570737,28607,37189950100,Medicaid,20-40k,Less than HS,Disabled,1,True,True,English,,None,2020-07-24 00:00:00
+PAT000081,1946,Other,Hispanic,35.80467350379093,-78.79780382286982,27601,37183050100,Dual Eligible,>100k,Less than HS,Disabled,3,True,True,English,"Chronic Kidney Disease,Diabetes Type 2,Hypertension,COPD",None,2021-07-04 00:00:00
+PAT000082,1947,Female,Hispanic,,,27101,37067003800,Dual Eligible,>100k,Some College,Retired,4,True,True,English,Asthma,None,2022-04-13 00:00:00
+PAT000083,1989,Other,Asian,36.1763973180905,-79.64512441177992,27401,37081001100,Private,40-60k,Less than HS,Unemployed,2,False,True,English,,None,2020-03-08 00:00:00
+PAT000084,1941,Female,White,35.89282371267686,-79.84784996728709,27401,37081001100,Dual Eligible,>100k,Bachelor's,Retired,3,True,True,Spanish,Diabetes Type 2,None,2021-08-06 00:00:00
+PAT000085,1963,Other,White,35.181726268296394,-80.97793703776055,28202,37119006800,Uninsured,<20k,High School,Unemployed,5,True,True,English,Heart Disease,None,2021-09-17 00:00:00
+PAT000086,1949,Other,Black,34.19522272026385,-77.99410981909159,28401,37129000600,Dual Eligible,40-60k,Graduate,Retired,3,True,True,English,"Hypertension,Diabetes Type 2,Heart Disease,Depression",None,2021-07-20 00:00:00
+PAT000087,1975,Other,Black,36.24449664010073,-80.33974123682941,27101,37067003800,Uninsured,20-40k,Some College,Unemployed,1,True,True,Arabic,Diabetes Type 2,None,2022-05-07 00:00:00
+PAT000088,1975,Other,White,35.008009968402185,-79.06427239806943,28301,37051020500,Private,40-60k,Some College,Unemployed,5,True,True,English,Cancer,None,2021-06-13 00:00:00
+PAT000089,1972,Female,White,35.19266728732772,-84.16167265719496,28906,37039960100,Private,20-40k,Some College,Disabled,1,False,True,Spanish,Heart Disease,None,2020-05-25 00:00:00
+PAT000090,1997,Male,White,36.22837042458816,-79.79180905020291,27401,37081001100,Private,60-100k,Graduate,Disabled,2,True,True,English,,Hearing,2021-11-12 00:00:00
+PAT000091,1955,Female,Black,,,27701,37063001600,Medicare,40-60k,Bachelor's,Disabled,1,True,False,English,"Chronic Kidney Disease,Hypertension",None,2020-01-29 00:00:00
+PAT000092,1931,Male,White,36.20263909519085,-80.23178648577161,27101,37067003800,Medicare,40-60k,Less than HS,Retired,3,True,True,English,"Heart Disease,COPD,Diabetes Type 2",None,2022-06-07 00:00:00
+PAT000093,1950,Male,Black,35.93109313570302,-78.73804648954219,27701,37063001600,Medicare,40-60k,High School,Employed,3,True,True,English,"Diabetes Type 2,Asthma,Hypertension,Depression",None,2021-06-07 00:00:00
+PAT000094,1932,Female,Black,35.13675391092475,-83.99733037285006,28906,37039960100,Medicare,20-40k,High School,Unemployed,1,False,True,English,Arthritis,None,2021-07-06 00:00:00
+PAT000095,1991,Other,White,36.2590537347696,-81.81973459080807,28607,37189950100,Medicaid,<20k,Some College,Unemployed,3,False,True,English,,None,2022-10-13 00:00:00
+PAT000096,1943,Female,Black,,,28801,37021010300,Medicare,20-40k,Bachelor's,Retired,3,True,True,English,"COPD,Hypertension,Arthritis,Heart Disease",None,2020-03-21 00:00:00
+PAT000097,1954,Male,White,34.169785865621556,-77.87399338719634,28401,37129000600,Medicare,20-40k,Bachelor's,Retired,1,True,True,English,Diabetes Type 2,None,2022-03-30 00:00:00
+PAT000098,1994,Other,White,35.981333236300074,-79.83771380409628,27401,37081001100,Uninsured,40-60k,High School,Employed,4,True,True,English,,None,2022-06-16 00:00:00
+PAT000099,1966,Female,Black,36.03852926331684,-78.78693428216398,27701,37063001600,Uninsured,40-60k,Less than HS,Retired,3,True,False,Spanish,Chronic Kidney Disease,None,2023-03-26 00:00:00
+PAT000100,1998,Other,Hispanic,36.106393967729495,-81.49229542792486,28607,37189950100,Private,20-40k,Bachelor's,Unemployed,5,True,True,English,,None,2020-11-17 00:00:00
+PAT000101,1997,Other,White,35.2270382299104,-83.89415153942157,28906,37039960100,Medicaid,20-40k,Bachelor's,Disabled,2,True,False,English,,None,2020-06-29 00:00:00
+PAT000102,1958,Other,Other,36.05142724796552,-79.94451725917855,27401,37081001100,Medicare,20-40k,Some College,Unemployed,4,True,True,English,Cancer,None,2021-04-01 00:00:00
+PAT000103,1965,Male,White,,,27401,37081001100,Uninsured,20-40k,Some College,Retired,1,True,False,English,,None,2022-04-18 00:00:00
+PAT000104,1936,Other,Asian,35.68131572450057,-78.75983141313927,27601,,Dual Eligible,40-60k,Graduate,Employed,4,True,True,English,"Depression,Hypertension",None,2022-10-18 00:00:00
+PAT000105,2009,Other,Black,35.239245739007636,-81.02367135774725,28202,37119006800,Uninsured,20-40k,High School,Employed,4,True,True,English,,None,2022-02-26 00:00:00
+PAT000106,1979,Other,White,35.24450030408202,-78.71203590332117,28301,37051020500,Private,60-100k,Graduate,Retired,5,True,True,English,"COPD,Cancer,Asthma",None,2021-08-18 00:00:00
+PAT000107,1975,Other,Hispanic,36.26837670576683,-80.39113130856354,27101,37067003800,Uninsured,<20k,Graduate,Retired,4,True,True,English,"Hypertension,Depression",None,2020-10-24 00:00:00
+PAT000108,1978,Other,White,35.295201671506774,-80.96313903309412,28202,37119006800,Medicaid,20-40k,Bachelor's,Employed,5,True,True,English,Diabetes Type 2,Cognitive,2022-03-07 00:00:00
+PAT000109,1974,Male,Black,,,28801,37021010300,Private,20-40k,Bachelor's,Unemployed,3,True,True,English,"Arthritis,Depression,Heart Disease",None,2021-01-31 00:00:00
+PAT000110,1934,Female,Black,34.2052259689612,-77.75131867057485,28401,37129000600,Medicare,20-40k,High School,Employed,2,True,True,English,"Heart Disease,Cancer,Hypertension,Arthritis",Cognitive,2021-09-08 00:00:00
+PAT000111,1934,Female,White,36.188563272966974,-79.77193592811201,27401,37081001100,Dual Eligible,40-60k,High School,Unemployed,3,True,True,English,Cancer,Cognitive,2022-12-22 00:00:00
+PAT000112,2016,Other,White,36.27125243304174,-79.66252463962992,27401,37081001100,Medicare,60-100k,Less than HS,Retired,4,True,True,Chinese,,None,2023-01-11 00:00:00
+PAT000113,1980,Male,Other,34.035582291887216,-77.93795287097063,28401,37129000600,Private,>100k,Graduate,Employed,1,True,True,English,"Asthma,Depression",None,2022-05-18 00:00:00
+PAT000114,1999,Male,White,35.66183182719277,-78.50670053160565,27601,37183050100,Uninsured,20-40k,Some College,Employed,1,True,False,English,,None,2020-05-24 00:00:00
+PAT000115,1953,Other,Hispanic,36.34544772745265,-81.51020537022755,28607,37189950100,Dual Eligible,>100k,Less than HS,Employed,1,True,True,English,Arthritis,None,2021-09-09 00:00:00
+PAT000116,1954,Female,Other,36.05140208857512,-81.56849030359182,28607,37189950100,Dual Eligible,20-40k,High School,Retired,3,True,True,English,"COPD,Arthritis",Mobility,2020-09-09 00:00:00
+PAT000117,1960,Male,White,35.0291119356296,-80.80443804501867,28202,37119006800,Uninsured,20-40k,High School,Retired,2,True,False,English,"Asthma,Arthritis",None,2020-04-21 00:00:00
+PAT000118,1946,Other,White,35.072006081475834,-84.01503415612832,28906,37039960100,Medicare,60-100k,High School,Retired,4,False,True,English,"Depression,Cancer,Hypertension,Chronic Kidney Disease",None,2023-04-11 00:00:00
+PAT000119,1947,Other,Hispanic,36.02022080316205,-78.95280262572855,27701,37063001600,Dual Eligible,40-60k,Bachelor's,Disabled,4,False,True,English,"Asthma,Arthritis",None,2020-12-25 00:00:00
+PAT000120,1990,Male,Asian,36.04958947723446,-81.76235362414505,28607,,Uninsured,<20k,Graduate,Employed,5,False,True,English,,None,2020-03-16 00:00:00
+PAT000121,1960,Male,White,,,28906,37039960100,Private,40-60k,Graduate,Employed,2,True,True,Spanish,Heart Disease,None,2020-12-05 00:00:00
+PAT000122,1963,Female,White,34.943648277062834,-84.17121103283421,28906,37039960100,Private,40-60k,Less than HS,Unemployed,5,True,True,English,"Depression,Diabetes Type 2,Hypertension",None,2022-07-20 00:00:00
+PAT000123,1935,Male,Black,35.04306187943396,-80.78369010051469,28202,37119006800,Dual Eligible,60-100k,Bachelor's,Unemployed,5,True,True,Spanish,"Arthritis,Cancer",None,2022-09-14 00:00:00
+PAT000124,1954,Male,Hispanic,36.019439074629055,-81.52178630272458,28607,37189950100,Medicare,20-40k,Bachelor's,Retired,1,True,True,English,"Asthma,COPD,Hypertension",None,2020-11-26 00:00:00
+PAT000125,1963,Other,Other,34.86167841526172,-79.06114226746594,28301,37051020500,Medicaid,<20k,Graduate,Employed,3,True,True,English,Diabetes Type 2,None,2022-08-23 00:00:00
+PAT000126,1966,Male,White,35.94082671359588,-79.65985457011828,27401,37081001100,Uninsured,<20k,Bachelor's,Unemployed,1,True,False,English,"COPD,Depression",Hearing,2020-11-02 00:00:00
+PAT000127,1967,Other,Black,36.05531943068928,-81.68425232580421,28607,37189950100,Medicare,20-40k,Graduate,Disabled,3,False,True,English,Cancer,None,2022-09-14 00:00:00
+PAT000128,2004,Male,Other,,,28301,37051020500,Uninsured,40-60k,Less than HS,Retired,5,False,True,English,,None,2020-01-15 00:00:00
+PAT000129,1951,Female,Asian,36.225816251915184,-81.66669526179076,28607,37189950100,Medicare,60-100k,Bachelor's,Retired,5,True,True,English,COPD,Hearing,2023-02-04 00:00:00
+PAT000130,1962,Male,White,35.08048710280275,-84.08681481244834,28906,37039960100,Private,60-100k,Graduate,Disabled,3,True,True,English,"COPD,Hypertension,Depression",None,2020-04-16 00:00:00
+PAT000131,1986,Male,White,35.94964147223404,-78.84424935265395,27701,,Uninsured,20-40k,Graduate,Employed,4,True,True,English,,None,2021-08-09 00:00:00
+PAT000132,1939,Male,Black,36.0397852138332,-81.56515661910704,28607,37189950100,Dual Eligible,>100k,Less than HS,Retired,2,False,True,Arabic,"Asthma,Diabetes Type 2,Arthritis",None,2021-07-19 00:00:00
+PAT000133,1964,Male,Black,34.993951065342614,-78.92034275317951,28301,37051020500,Private,20-40k,High School,Disabled,4,True,True,English,"Cancer,Depression",None,2020-08-06 00:00:00
+PAT000134,2010,Other,Black,34.91645438821068,-84.11719927021275,28906,37039960100,Uninsured,20-40k,Bachelor's,Disabled,2,True,True,Chinese,,None,2022-08-01 00:00:00
+PAT000135,1944,Male,Hispanic,36.361609311709856,-81.68181193517367,28607,37189950100,Dual Eligible,40-60k,Some College,Unemployed,3,True,False,English,"Depression,Arthritis",None,2023-02-09 00:00:00
+PAT000136,2002,Female,White,35.984622181635714,-78.95718482951354,27701,37063001600,Private,40-60k,High School,Unemployed,5,True,True,English,,None,2020-06-09 00:00:00
+PAT000137,1961,Other,White,36.1181307901103,-79.68630231494579,27401,37081001100,Medicare,>100k,High School,Unemployed,1,True,True,English,"Chronic Kidney Disease,Heart Disease",None,2022-10-26 00:00:00
+PAT000138,1939,Male,White,36.057386769140955,-80.16966454138785,27101,37067003800,Medicare,>100k,Graduate,Retired,2,True,True,English,Diabetes Type 2,None,2021-12-03 00:00:00
+PAT000139,1953,Male,Asian,,,27101,37067003800,Dual Eligible,60-100k,Some College,Unemployed,5,True,True,English,"Chronic Kidney Disease,COPD,Heart Disease",None,2020-11-02 00:00:00
+PAT000140,1958,Male,Asian,,,27401,37081001100,Dual Eligible,>100k,Bachelor's,Employed,4,True,True,English,Arthritis,None,2023-02-15 00:00:00
+PAT000141,1949,Female,Asian,34.163356110584246,-77.97999563808072,28401,37129000600,Medicare,40-60k,Bachelor's,Retired,4,True,True,English,"Depression,Cancer,Chronic Kidney Disease",None,2021-11-21 00:00:00
+PAT000142,1994,Other,White,35.10520936333034,-78.84974497045049,28301,37051020500,Medicaid,<20k,Bachelor's,Retired,4,True,True,Chinese,,Cognitive,2022-07-11 00:00:00
+PAT000143,1937,Male,Other,34.919627242827076,-78.73671526212961,28301,37051020500,Medicare,60-100k,Bachelor's,Employed,1,True,True,English,Asthma,None,2021-06-21 00:00:00
+PAT000144,2000,Other,Asian,36.078909744800065,-81.61266692978266,28607,37189950100,Private,40-60k,Less than HS,Employed,3,True,True,English,,None,2023-01-12 00:00:00
+PAT000145,2011,Other,Black,34.24511810978903,-78.09065403680341,28401,37129000600,Private,>100k,Graduate,Retired,3,True,True,English,,None,2021-09-22 00:00:00
+PAT000146,1930,Male,Hispanic,36.06478152223768,-80.38191298437246,27101,37067003800,Medicare,60-100k,Some College,Unemployed,1,True,True,English,Chronic Kidney Disease,Hearing,2022-03-19 00:00:00
+PAT000147,1952,Female,White,35.46040779813212,-82.45665285835865,28801,37021010300,Dual Eligible,40-60k,Less than HS,Unemployed,2,False,True,English,"Asthma,Heart Disease,COPD,Depression",None,2021-07-11 00:00:00
+PAT000148,1938,Male,White,36.21359840561089,-81.74634251073779,28607,,Medicare,40-60k,Bachelor's,Unemployed,3,True,True,English,"Heart Disease,COPD,Depression",None,2022-01-30 00:00:00
+PAT000149,1934,Female,Asian,36.15137392110653,-79.97930515143202,27401,37081001100,Medicare,20-40k,Less than HS,Unemployed,4,True,True,English,"Hypertension,Chronic Kidney Disease,Cancer,Arthritis",None,2021-02-11 00:00:00
+PAT000150,1971,Other,Black,36.166729111680375,-79.95441587841171,27401,,Private,>100k,Some College,Disabled,3,True,True,Spanish,"Depression,COPD",Mobility,2020-08-19 00:00:00
+PAT000151,1939,Other,Black,35.6482635863607,-82.62169460494796,28801,37021010300,Dual Eligible,20-40k,Some College,Employed,2,True,True,English,"Diabetes Type 2,Cancer",None,2020-05-02 00:00:00
+PAT000152,1960,Other,White,,,28202,37119006800,Medicaid,20-40k,Less than HS,Disabled,4,True,True,English,"Chronic Kidney Disease,Asthma",None,2023-03-06 00:00:00
+PAT000153,1956,Other,White,36.01144821771283,-78.96912764972329,27701,37063001600,Medicare,20-40k,High School,Employed,5,True,True,English,"Heart Disease,Cancer,Chronic Kidney Disease,COPD",None,2020-05-09 00:00:00
+PAT000154,1973,Male,White,,,28906,37039960100,Uninsured,<20k,High School,Unemployed,1,True,True,English,"Arthritis,Depression",None,2023-03-15 00:00:00
+PAT000155,1974,Other,Black,,,28301,37051020500,Private,60-100k,Less than HS,Disabled,1,False,True,English,,Vision,2020-04-29 00:00:00
+PAT000156,1933,Male,White,36.12312625379867,-81.85833873909026,28607,37189950100,Dual Eligible,20-40k,High School,Unemployed,5,True,True,English,Hypertension,None,2023-03-26 00:00:00
+PAT000157,1954,Female,Other,36.16969702549791,-80.16317983352768,27101,37067003800,Medicare,40-60k,Graduate,Retired,3,True,True,English,"Cancer,Depression,Chronic Kidney Disease,Hypertension",Vision,2021-05-07 00:00:00
+PAT000158,1961,Male,Black,,,28607,37189950100,Uninsured,20-40k,Some College,Employed,3,True,True,English,"Arthritis,Diabetes Type 2,Depression",None,2021-07-19 00:00:00
+PAT000159,1963,Male,White,35.092008595336445,-84.00663271797322,28906,37039960100,Medicaid,20-40k,Some College,Employed,5,True,True,Vietnamese,Heart Disease,Vision,2022-09-15 00:00:00
+PAT000160,1974,Female,White,,,27701,,Uninsured,<20k,Bachelor's,Disabled,1,True,True,English,"Diabetes Type 2,Arthritis",None,2020-01-24 00:00:00
+PAT000161,1948,Female,Hispanic,34.87435117950673,-78.86864665939456,28301,37051020500,Medicare,60-100k,Graduate,Employed,2,True,True,English,"COPD,Diabetes Type 2",None,2021-11-19 00:00:00
+PAT000162,1961,Female,Hispanic,35.76994186175895,-78.54007398478593,27601,37183050100,Private,>100k,High School,Unemployed,2,True,False,English,COPD,None,2023-03-25 00:00:00
+PAT000163,1950,Female,Black,35.62461194856092,-78.67276717901366,27601,37183050100,Medicare,60-100k,Bachelor's,Employed,2,True,True,English,Heart Disease,None,2020-08-18 00:00:00
+PAT000164,1938,Male,Hispanic,35.12431932395977,-80.79469902296445,28202,,Dual Eligible,20-40k,High School,Unemployed,5,True,True,English,Heart Disease,None,2020-10-16 00:00:00
+PAT000165,1959,Male,White,35.17774266795816,-80.68068388559959,28202,37119006800,Dual Eligible,40-60k,Some College,Retired,1,False,False,Spanish,"Heart Disease,Diabetes Type 2",None,2021-04-18 00:00:00
+PAT000166,2003,Other,White,35.05611613285724,-78.79452448066591,28301,37051020500,Private,20-40k,High School,Retired,3,False,True,English,,None,2021-12-21 00:00:00
+PAT000167,2016,Male,Other,36.1499923881004,-80.34971809371712,27101,37067003800,Private,20-40k,Some College,Unemployed,2,True,True,English,,None,2022-02-21 00:00:00
+PAT000168,1968,Male,Black,35.271742277377825,-83.98992064265995,28906,37039960100,Private,40-60k,High School,Unemployed,3,True,True,Spanish,"Heart Disease,Depression,Asthma",Hearing,2020-10-24 00:00:00
+PAT000169,1962,Female,Other,36.38364484826937,-81.74760151566322,28607,37189950100,Uninsured,<20k,Some College,Disabled,3,False,True,English,Diabetes Type 2,None,2020-02-23 00:00:00
+PAT000170,1967,Female,Hispanic,,,28607,37189950100,Private,40-60k,Some College,Unemployed,4,True,True,English,"Hypertension,Chronic Kidney Disease",None,2020-03-07 00:00:00
+PAT000171,1945,Female,Asian,35.1585155416513,-79.0723942958193,28301,37051020500,Dual Eligible,40-60k,Bachelor's,Retired,4,True,True,English,"Asthma,Hypertension",Cognitive,2022-02-18 00:00:00
+PAT000172,1963,Other,White,36.0575602834806,-80.06854434669475,27101,37067003800,Private,20-40k,Bachelor's,Employed,2,True,True,English,"Chronic Kidney Disease,Diabetes Type 2,Hypertension",None,2021-08-08 00:00:00
+PAT000173,2006,Other,White,35.939194640679546,-79.87423210986515,27401,37081001100,Private,40-60k,Graduate,Unemployed,4,True,True,English,,None,2021-02-17 00:00:00
+PAT000174,1970,Other,White,,,27401,37081001100,Uninsured,<20k,Graduate,Disabled,5,True,True,English,,None,2020-03-30 00:00:00
+PAT000175,1971,Female,White,36.158901111528856,-78.87240336859433,27701,37063001600,Medicaid,<20k,High School,Employed,2,False,True,English,,None,2022-07-28 00:00:00
+PAT000176,1930,Other,White,36.21476442256761,-79.77459953615828,27401,,Dual Eligible,40-60k,Graduate,Unemployed,1,True,True,English,"Chronic Kidney Disease,Arthritis,Asthma,Diabetes Type 2",None,2020-10-24 00:00:00
+PAT000177,1946,Other,Black,35.29389861717848,-80.70789422568296,28202,37119006800,Medicare,20-40k,Graduate,Unemployed,4,True,True,English,"COPD,Heart Disease",None,2021-09-04 00:00:00
+PAT000178,1933,Male,Hispanic,36.04732777019003,-80.29262425936382,27101,37067003800,Dual Eligible,20-40k,Graduate,Employed,1,True,True,Arabic,"Hypertension,Heart Disease",None,2020-06-28 00:00:00
+PAT000179,1983,Female,Black,36.16222965514855,-79.7500887915674,27401,37081001100,Uninsured,20-40k,Bachelor's,Disabled,2,True,True,English,"Heart Disease,Depression",None,2021-01-31 00:00:00
+PAT000180,1985,Female,White,35.074382853794056,-80.85714574625058,28202,37119006800,Uninsured,<20k,High School,Employed,2,True,True,English,,None,2021-09-06 00:00:00
+PAT000181,1936,Other,Black,35.10749743975378,-83.928086959606,28906,37039960100,Dual Eligible,60-100k,Bachelor's,Employed,2,True,True,English,COPD,Cognitive,2021-11-17 00:00:00
+PAT000182,1978,Female,White,36.18619561328342,-79.82641877386632,27401,37081001100,Uninsured,20-40k,High School,Retired,1,True,True,English,"Cancer,Diabetes Type 2",None,2020-12-05 00:00:00
+PAT000183,1936,Female,White,36.259075635569,-81.79964843594077,28607,37189950100,Dual Eligible,60-100k,Some College,Unemployed,1,True,True,English,"Arthritis,Hypertension,Asthma",None,2020-07-08 00:00:00
+PAT000184,2003,Female,White,36.07499787705223,-79.67238988863629,27401,37081001100,Medicaid,20-40k,Less than HS,Unemployed,2,True,True,English,,Cognitive,2020-08-25 00:00:00
+PAT000185,1994,Other,Hispanic,,,28202,37119006800,Uninsured,20-40k,Less than HS,Retired,2,True,True,English,,None,2021-10-15 00:00:00
+PAT000186,1938,Female,White,36.141049616782816,-79.88293831733071,27401,37081001100,Medicare,20-40k,Some College,Unemployed,2,True,False,English,Asthma,None,2022-06-27 00:00:00
+PAT000187,1972,Male,Hispanic,35.07912960082589,-80.85480576839659,28202,37119006800,Medicaid,<20k,Graduate,Employed,4,False,True,English,"COPD,Chronic Kidney Disease,Heart Disease",Hearing,2020-07-18 00:00:00
+PAT000188,1980,Female,Hispanic,35.99675667380237,-79.73423255601462,27401,37081001100,Private,40-60k,Some College,Disabled,4,True,False,English,"Depression,Arthritis",None,2022-08-02 00:00:00
+PAT000189,1963,Female,Black,35.90690294756872,-78.95915382310021,27701,37063001600,Private,>100k,Bachelor's,Disabled,2,True,True,English,,Hearing,2020-05-15 00:00:00
+PAT000190,1954,Female,White,35.98319525832508,-80.16657605574439,27101,37067003800,Dual Eligible,60-100k,Graduate,Disabled,3,True,True,Spanish,"COPD,Hypertension",None,2022-04-11 00:00:00
+PAT000191,1965,Other,Other,,,27601,37183050100,Uninsured,20-40k,Less than HS,Unemployed,2,True,True,English,,None,2022-07-04 00:00:00
+PAT000192,1946,Male,Asian,35.477364672760714,-82.40052985895694,28801,37021010300,Dual Eligible,>100k,Less than HS,Retired,5,True,True,English,"Hypertension,Diabetes Type 2,Heart Disease",None,2022-01-05 00:00:00
+PAT000193,1943,Male,Black,35.92409913585845,-78.491928145268,27601,37183050100,Dual Eligible,60-100k,Some College,Disabled,2,True,True,Spanish,"Arthritis,Cancer,Heart Disease,Hypertension",None,2020-01-24 00:00:00
+PAT000194,2000,Female,Asian,35.8389556970826,-78.78060164541799,27601,37183050100,Private,40-60k,Graduate,Disabled,5,False,True,English,,None,2022-07-10 00:00:00
+PAT000195,1966,Female,Hispanic,,,28301,,Private,40-60k,Less than HS,Disabled,1,True,False,English,"Arthritis,Depression",Vision,2022-08-10 00:00:00
+PAT000196,1935,Other,Other,34.918793840775955,-83.87893380867817,28906,37039960100,Dual Eligible,20-40k,Graduate,Retired,4,True,True,Arabic,"Diabetes Type 2,Depression,Heart Disease",None,2020-12-09 00:00:00
+PAT000197,1947,Female,Black,35.305120465144114,-80.80404539240175,28202,37119006800,Dual Eligible,20-40k,High School,Employed,3,True,True,English,"Diabetes Type 2,Heart Disease",None,2021-06-10 00:00:00
+PAT000198,2004,Other,White,35.32367166633472,-80.80157138412413,28202,37119006800,Uninsured,40-60k,High School,Employed,3,True,True,Chinese,,None,2020-11-11 00:00:00
+PAT000199,1951,Female,White,36.173704518752054,-79.82682084938774,27401,,Dual Eligible,40-60k,Some College,Disabled,5,True,True,English,"Diabetes Type 2,Heart Disease,Arthritis",None,2021-06-21 00:00:00
+PAT000200,1946,Female,Black,36.00617685303175,-78.92470626813214,27701,37063001600,Dual Eligible,>100k,Some College,Retired,3,True,True,English,Hypertension,None,2022-03-12 00:00:00
+PAT000201,1977,Male,White,36.18186040612248,-79.69236363529623,27401,37081001100,Private,40-60k,Less than HS,Employed,4,True,True,English,Depression,None,2020-03-10 00:00:00
+PAT000202,1965,Other,White,35.27485888947231,-81.02034723536222,28202,37119006800,Uninsured,<20k,Graduate,Unemployed,1,True,True,English,,None,2020-06-04 00:00:00
+PAT000203,1954,Female,Other,36.24167815633788,-79.8814465751369,27401,37081001100,Dual Eligible,60-100k,Some College,Retired,2,True,True,English,Heart Disease,Cognitive,2022-03-15 00:00:00
+PAT000204,1960,Female,Hispanic,,,27701,37063001600,Private,20-40k,Less than HS,Disabled,2,True,True,English,"Hypertension,Diabetes Type 2",None,2022-03-10 00:00:00
+PAT000205,1952,Female,White,34.08634298957603,-78.01276765227134,28401,37129000600,Medicare,>100k,Graduate,Retired,3,True,True,English,"Hypertension,Asthma,Diabetes Type 2,Chronic Kidney Disease",None,2020-07-04 00:00:00
+PAT000206,1934,Female,Hispanic,36.11375051862401,-80.05982979119997,27101,37067003800,Dual Eligible,60-100k,Less than HS,Retired,4,True,False,English,"Cancer,Diabetes Type 2",Mobility,2020-03-14 00:00:00
+PAT000207,1943,Other,White,,,28801,,Dual Eligible,20-40k,Less than HS,Unemployed,5,True,True,English,"Chronic Kidney Disease,Cancer,Diabetes Type 2",Mobility,2023-04-01 00:00:00
+PAT000208,1938,Male,Black,35.76502632470141,-82.7367489330308,28801,37021010300,Medicare,>100k,Some College,Employed,4,True,True,Spanish,Asthma,None,2020-08-05 00:00:00
+PAT000209,1942,Male,Hispanic,35.77845739861422,-78.51852991106621,27601,37183050100,Medicare,>100k,Graduate,Unemployed,3,True,False,English,"Depression,Hypertension,Cancer,Heart Disease",Mobility,2022-01-27 00:00:00
+PAT000210,1964,Male,White,34.95350245070058,-84.13744215620257,28906,37039960100,Medicaid,20-40k,Less than HS,Retired,4,True,True,English,,None,2020-09-16 00:00:00
+PAT000211,1955,Male,Black,35.45233514449545,-82.64312010096585,28801,37021010300,Medicare,40-60k,Some College,Retired,4,True,False,English,COPD,None,2022-12-21 00:00:00
+PAT000212,2017,Male,White,35.82716837595076,-78.49310757596156,27601,37183050100,Private,>100k,High School,Disabled,4,True,True,English,,None,2022-01-15 00:00:00
+PAT000213,1967,Male,Black,34.10953590112529,-78.04414728811295,28401,37129000600,Uninsured,20-40k,Less than HS,Employed,2,False,True,English,,None,2021-02-11 00:00:00
+PAT000214,1942,Male,White,35.991925294241234,-80.40014685278496,27101,37067003800,Medicare,>100k,Graduate,Disabled,2,True,True,English,"Asthma,Hypertension,Cancer,Heart Disease",Vision,2021-07-06 00:00:00
+PAT000215,1963,Other,White,35.529456534860174,-82.7386621617907,28801,37021010300,Private,20-40k,Graduate,Unemployed,5,True,True,Spanish,"Arthritis,COPD,Cancer",None,2022-12-04 00:00:00
+PAT000216,1956,Other,Other,36.2174796212544,-79.9054229582799,27401,37081001100,Dual Eligible,60-100k,Graduate,Employed,4,False,True,English,"Asthma,Cancer,COPD,Chronic Kidney Disease",None,2022-10-29 00:00:00
+PAT000217,1987,Male,Hispanic,35.19737905741668,-80.8853719374917,28202,37119006800,Private,20-40k,Bachelor's,Unemployed,2,True,True,English,,None,2022-09-09 00:00:00
+PAT000218,1963,Other,Black,34.09042113342078,-77.96098686530017,28401,37129000600,Private,>100k,Less than HS,Employed,4,True,True,English,Arthritis,None,2022-05-22 00:00:00
+PAT000219,1963,Female,Black,34.304921993524125,-77.89969950485695,28401,37129000600,Private,20-40k,Less than HS,Retired,3,True,True,English,"Diabetes Type 2,Depression",None,2021-02-23 00:00:00
+PAT000220,1936,Female,White,36.186500648900655,-79.00314691785684,27701,37063001600,Dual Eligible,40-60k,Less than HS,Retired,3,True,True,English,"Depression,Cancer",Hearing,2022-12-25 00:00:00
+PAT000221,1950,Male,White,35.24728047934849,-84.05410864695027,28906,37039960100,Medicare,40-60k,Less than HS,Unemployed,4,True,True,English,"Hypertension,Cancer,Asthma,Chronic Kidney Disease",None,2021-08-23 00:00:00
+PAT000222,1937,Male,Asian,35.24052984221698,-78.86182601677262,28301,,Dual Eligible,>100k,Graduate,Retired,4,True,True,English,Heart Disease,Hearing,2022-12-21 00:00:00
+PAT000223,1937,Male,White,35.06560252147319,-84.11326706469282,28906,37039960100,Dual Eligible,40-60k,Some College,Disabled,2,True,True,English,"Chronic Kidney Disease,Depression",None,2021-01-08 00:00:00
+PAT000224,1971,Other,Hispanic,36.12973267074857,-78.82145629241255,27701,37063001600,Medicaid,<20k,Some College,Retired,2,False,True,English,"COPD,Chronic Kidney Disease",None,2021-09-09 00:00:00
+PAT000225,1958,Female,Other,35.947773590376755,-78.67637506751099,27601,37183050100,Medicare,>100k,Graduate,Unemployed,5,True,True,Vietnamese,"Diabetes Type 2,Depression",None,2020-08-18 00:00:00
+PAT000226,1961,Other,Black,36.23266978762174,-79.9362306826174,27401,37081001100,Private,>100k,Graduate,Unemployed,3,True,True,English,Chronic Kidney Disease,None,2022-11-14 00:00:00
+PAT000227,1966,Female,White,34.930480015738205,-78.9512968751336,28301,37051020500,Uninsured,40-60k,Some College,Disabled,5,True,False,English,Arthritis,None,2022-05-01 00:00:00
+PAT000228,2014,Male,White,35.988053607332084,-79.66973088595867,27401,37081001100,Private,>100k,Graduate,Retired,1,True,True,English,,None,2020-01-14 00:00:00
+PAT000229,1939,Other,Hispanic,35.10822239988569,-78.96906845651115,28301,37051020500,Dual Eligible,40-60k,High School,Employed,1,False,True,English,"Heart Disease,Chronic Kidney Disease,Diabetes Type 2,COPD",None,2022-08-25 00:00:00
+PAT000230,1953,Other,Black,35.8411251888809,-78.48112538974378,27601,37183050100,Dual Eligible,40-60k,Some College,Disabled,1,False,True,English,"Chronic Kidney Disease,Hypertension,Heart Disease",None,2021-06-15 00:00:00
+PAT000231,1956,Female,White,36.02666179877075,-79.04014515171146,27701,37063001600,Medicare,60-100k,Less than HS,Unemployed,2,True,True,English,"Depression,Arthritis,Cancer",None,2021-10-22 00:00:00
+PAT000232,1947,Female,Black,36.23062879864274,-80.17021313948669,27101,37067003800,Dual Eligible,20-40k,High School,Employed,2,True,True,English,"COPD,Diabetes Type 2,Hypertension",None,2023-02-18 00:00:00
+PAT000233,1993,Male,White,,,28607,37189950100,Uninsured,40-60k,High School,Employed,4,True,True,English,,None,2022-06-24 00:00:00
+PAT000234,1939,Other,White,,,28607,37189950100,Dual Eligible,20-40k,High School,Unemployed,2,True,True,English,Asthma,None,2020-06-08 00:00:00
+PAT000235,1932,Male,White,,,28202,37119006800,Medicare,20-40k,Less than HS,Employed,1,True,True,English,Chronic Kidney Disease,Mobility,2021-12-20 00:00:00
+PAT000236,2010,Other,White,35.063411725215786,-80.704755391019,28202,37119006800,Uninsured,20-40k,Graduate,Employed,1,True,True,English,,None,2021-01-27 00:00:00
+PAT000237,1930,Female,Other,34.094409385101976,-77.84309285154006,28401,37129000600,Medicare,40-60k,Bachelor's,Unemployed,5,True,True,English,"Depression,COPD,Asthma,Cancer",None,2022-08-12 00:00:00
+PAT000238,1950,Female,White,35.787491032504775,-78.63987359184542,27601,37183050100,Dual Eligible,20-40k,Bachelor's,Retired,4,False,True,English,"Hypertension,Arthritis,COPD,Asthma",Hearing,2022-01-22 00:00:00
+PAT000239,1972,Male,White,35.79911433779813,-78.82893643516407,27701,37063001600,Private,20-40k,High School,Retired,2,True,True,Arabic,"Arthritis,Hypertension,Depression",None,2022-05-19 00:00:00
+PAT000240,1964,Female,Black,35.984007332911546,-79.70660247705587,27401,37081001100,Private,>100k,High School,Unemployed,1,True,False,English,"Chronic Kidney Disease,Heart Disease,Hypertension",None,2020-02-24 00:00:00
+PAT000241,1938,Other,White,35.94705319310601,-78.82691825516535,27701,37063001600,Medicare,20-40k,Graduate,Employed,1,True,True,Spanish,"Chronic Kidney Disease,Asthma,COPD,Depression",None,2022-07-10 00:00:00
+PAT000242,1932,Female,Hispanic,,,27101,37067003800,Medicare,60-100k,Graduate,Disabled,5,True,True,English,"Chronic Kidney Disease,Arthritis",None,2020-11-16 00:00:00
+PAT000243,1965,Female,White,,,28906,,Private,60-100k,Graduate,Employed,3,True,True,English,"Depression,Diabetes Type 2",Hearing,2021-12-20 00:00:00
+PAT000244,1970,Female,White,35.29159600232908,-80.94405442761594,28202,,Private,20-40k,Bachelor's,Disabled,3,True,False,English,,None,2021-10-10 00:00:00
+PAT000245,1935,Female,White,35.08084141628236,-78.94943145249921,28301,37051020500,Dual Eligible,20-40k,Some College,Retired,4,True,True,English,"Depression,Chronic Kidney Disease",None,2023-01-02 00:00:00
+PAT000246,2019,Other,White,35.51004222362386,-82.73248745555485,28801,37021010300,Private,40-60k,Some College,Retired,1,True,True,English,,None,2021-12-12 00:00:00
+PAT000247,1986,Female,Hispanic,35.840214725422086,-78.71746119415569,27601,37183050100,Private,60-100k,Graduate,Unemployed,1,True,True,English,,None,2022-10-19 00:00:00
+PAT000248,2009,Male,White,35.65942248640692,-82.4219368002945,28801,,Private,>100k,High School,Unemployed,2,True,True,English,,Hearing,2021-10-14 00:00:00
+PAT000249,1945,Male,Hispanic,,,27601,37183050100,Dual Eligible,40-60k,Some College,Disabled,4,True,True,English,"Arthritis,Asthma",None,2020-03-16 00:00:00
+PAT000250,1944,Male,White,35.458843395426015,-82.69692774847407,28801,,Dual Eligible,40-60k,Some College,Employed,4,True,True,English,Chronic Kidney Disease,Hearing,2020-10-14 00:00:00
+PAT000251,2008,Female,White,,,28801,37021010300,Private,60-100k,Graduate,Disabled,2,True,True,English,,None,2021-03-14 00:00:00
+PAT000252,1965,Other,White,34.201490165091684,-78.0429776318106,28401,37129000600,Private,60-100k,Some College,Unemployed,3,True,True,English,,None,2020-03-12 00:00:00
+PAT000253,1943,Female,Other,35.30337298211293,-80.72757891571642,28202,,Dual Eligible,60-100k,Some College,Retired,1,True,True,English,"Hypertension,Asthma,Arthritis",None,2020-11-24 00:00:00
+PAT000254,1980,Female,Hispanic,36.12514108106251,-79.6402131009929,27401,37081001100,Private,20-40k,Some College,Disabled,1,True,True,English,,None,2021-12-21 00:00:00
+PAT000255,1977,Female,White,35.093546376804206,-78.75302878063998,28301,37051020500,Private,20-40k,Some College,Retired,5,True,False,English,Chronic Kidney Disease,None,2020-09-23 00:00:00
+PAT000256,1948,Female,Other,36.29110135133956,-81.55754308203632,28607,37189950100,Dual Eligible,40-60k,Graduate,Unemployed,1,False,True,Vietnamese,"Heart Disease,Asthma,Diabetes Type 2",None,2021-04-13 00:00:00
+PAT000257,1974,Other,White,35.96925102869995,-78.75889351893132,27601,37183050100,Medicaid,20-40k,Graduate,Disabled,4,True,True,English,"COPD,Hypertension",None,2021-02-20 00:00:00
+PAT000258,1945,Male,Black,35.773520930689386,-82.42613502948845,28801,37021010300,Dual Eligible,>100k,High School,Employed,3,False,True,English,"Asthma,Heart Disease",None,2021-05-23 00:00:00
+PAT000259,1934,Male,Black,36.13306123093446,-80.18530577267956,27101,37067003800,Dual Eligible,40-60k,Less than HS,Retired,2,True,True,English,"Asthma,Arthritis,Depression,Cancer",None,2020-04-03 00:00:00
+PAT000260,1947,Female,Asian,35.12856275313062,-80.79523684922178,28202,37119006800,Dual Eligible,60-100k,High School,Employed,3,True,True,English,COPD,None,2021-10-03 00:00:00
+PAT000261,2015,Other,Asian,35.41850664079151,-80.8434157530079,28202,37119006800,Private,60-100k,Some College,Retired,4,True,True,English,,Mobility,2023-02-12 00:00:00
+PAT000262,1943,Other,Black,35.8938888753084,-79.93255167718361,27401,37081001100,Medicare,>100k,Bachelor's,Employed,2,True,False,English,"Arthritis,Hypertension,Asthma,Diabetes Type 2",Mobility,2020-12-10 00:00:00
+PAT000263,1971,Female,Hispanic,35.216528702595205,-84.00960104428859,28906,37039960100,Private,20-40k,Some College,Employed,3,True,True,English,Arthritis,None,2020-08-05 00:00:00
+PAT000264,1991,Female,Other,35.96141018747352,-80.41177470530202,27101,37067003800,Private,>100k,Graduate,Disabled,3,True,True,Arabic,,Cognitive,2020-09-21 00:00:00
+PAT000265,1946,Female,White,35.74041153753007,-82.43087681483136,28801,37021010300,Medicare,20-40k,High School,Unemployed,4,True,True,English,"Hypertension,Arthritis,COPD,Cancer",Mobility,2020-09-03 00:00:00
+PAT000266,1987,Male,Black,,,28401,37129000600,Private,40-60k,Bachelor's,Disabled,3,True,True,English,,Vision,2021-01-16 00:00:00
+PAT000267,1959,Female,White,35.10497450259333,-79.04122101559508,28301,37051020500,Dual Eligible,40-60k,High School,Retired,2,True,True,English,"Chronic Kidney Disease,Hypertension",None,2020-06-05 00:00:00
+PAT000268,1953,Female,White,,,28202,37119006800,Dual Eligible,60-100k,High School,Disabled,1,True,False,Spanish,Cancer,None,2022-07-20 00:00:00
+PAT000269,2014,Female,Asian,,,27401,37081001100,Uninsured,<20k,Less than HS,Disabled,5,False,False,English,,None,2022-09-04 00:00:00
+PAT000270,2014,Other,Hispanic,36.14932249199477,-79.64448779160465,27401,37081001100,Private,>100k,Bachelor's,Retired,1,True,False,English,,None,2020-02-02 00:00:00
+PAT000271,1970,Female,Black,35.738704812105944,-82.6678082078662,28801,37021010300,Private,>100k,Less than HS,Unemployed,2,True,True,English,Hypertension,None,2020-02-10 00:00:00
+PAT000272,1963,Female,Asian,36.106690507753584,-79.9114646319901,27401,37081001100,Uninsured,<20k,Graduate,Retired,1,True,True,English,,None,2022-09-26 00:00:00
+PAT000273,1953,Other,Black,35.680816131510454,-82.54017647642189,28801,37021010300,Dual Eligible,20-40k,High School,Retired,2,False,True,English,"Chronic Kidney Disease,Hypertension,Asthma,Heart Disease",None,2021-11-25 00:00:00
+PAT000274,1956,Male,Hispanic,36.358181516583166,-81.58852033500385,28607,37189950100,Dual Eligible,>100k,High School,Unemployed,2,True,True,English,"Chronic Kidney Disease,COPD,Heart Disease",Hearing,2021-09-13 00:00:00
+PAT000275,1931,Male,Black,35.47887317654142,-82.73268026554805,28801,37021010300,Dual Eligible,60-100k,Less than HS,Unemployed,4,True,True,English,"Cancer,Diabetes Type 2",None,2020-04-05 00:00:00
+PAT000276,1973,Male,Asian,34.99449649422263,-84.17442865048227,28906,37039960100,Private,20-40k,Less than HS,Employed,2,True,True,Spanish,"Chronic Kidney Disease,Hypertension,Diabetes Type 2",Mobility,2021-08-21 00:00:00
+PAT000277,1997,Female,Other,,,27401,37081001100,Medicaid,20-40k,Less than HS,Unemployed,4,True,True,English,,None,2022-02-01 00:00:00
+PAT000278,1938,Male,Black,34.99695736257267,-78.81240189803407,28301,37051020500,Dual Eligible,40-60k,Less than HS,Employed,1,False,True,English,"Arthritis,Cancer,Asthma,Heart Disease",Hearing,2020-05-05 00:00:00
+PAT000279,1969,Female,Hispanic,35.15637695402233,-78.81432953108991,28301,37051020500,Uninsured,<20k,Some College,Retired,1,True,True,Vietnamese,"Arthritis,Cancer",None,2020-10-27 00:00:00
+PAT000280,1961,Other,White,35.03117562028134,-78.99634657144672,28301,37051020500,Uninsured,40-60k,High School,Retired,2,True,False,English,"Arthritis,Asthma",None,2020-11-23 00:00:00
+PAT000281,1965,Female,Black,35.038256490118265,-80.72446052030345,28202,37119006800,Private,60-100k,Some College,Employed,1,True,True,Chinese,,None,2023-03-18 00:00:00
+PAT000282,1986,Other,White,35.20835886422092,-80.64991977499695,28202,37119006800,Uninsured,40-60k,Some College,Retired,5,True,True,English,,None,2021-05-22 00:00:00
+PAT000283,1989,Male,White,35.710738785232465,-78.6052523816569,27601,37183050100,Private,20-40k,High School,Disabled,2,True,True,English,,None,2023-02-18 00:00:00
+PAT000284,1964,Female,White,35.19902988789911,-83.88609408290476,28906,37039960100,Private,>100k,Graduate,Employed,2,True,True,English,"Arthritis,COPD,Hypertension",None,2023-02-18 00:00:00
+PAT000285,1994,Female,White,,,27101,37067003800,Medicaid,20-40k,Some College,Retired,3,True,True,English,,None,2022-05-13 00:00:00
+PAT000286,1946,Female,Other,35.40182826210932,-80.92103441447897,28202,37119006800,Medicare,>100k,Bachelor's,Disabled,5,False,False,English,"Hypertension,Diabetes Type 2,Asthma",None,2022-07-10 00:00:00
+PAT000287,1935,Male,Hispanic,35.9321930363725,-79.7008543375575,27401,37081001100,Dual Eligible,>100k,Graduate,Retired,5,True,True,English,"Depression,Diabetes Type 2,Cancer,Asthma",None,2023-01-14 00:00:00
+PAT000288,1959,Other,Asian,36.3198460657265,-81.4916828772478,28607,37189950100,Dual Eligible,20-40k,Graduate,Disabled,1,False,True,English,"Diabetes Type 2,Heart Disease",None,2020-04-02 00:00:00
+PAT000289,1954,Male,White,,,27401,37081001100,Dual Eligible,20-40k,High School,Retired,1,True,True,Chinese,"Arthritis,Heart Disease,Diabetes Type 2",None,2020-04-30 00:00:00
+PAT000290,1975,Male,White,36.40124933392194,-81.80201686395654,28607,37189950100,Private,20-40k,Graduate,Unemployed,4,True,True,English,"Depression,Heart Disease,Asthma",Vision,2020-05-04 00:00:00
+PAT000291,1957,Male,White,36.08582941329813,-80.28136941456361,27101,37067003800,Dual Eligible,40-60k,Graduate,Unemployed,3,True,True,English,Heart Disease,Cognitive,2021-02-20 00:00:00
+PAT000292,1982,Female,Hispanic,35.94332208818328,-78.70447651381437,27701,37063001600,Private,>100k,High School,Employed,1,True,True,English,"Diabetes Type 2,Cancer,Arthritis",None,2022-02-17 00:00:00
+PAT000293,1992,Female,Hispanic,36.23687546908917,-80.35909834611071,27101,37067003800,Private,40-60k,High School,Retired,4,True,True,English,,Vision,2021-06-19 00:00:00
+PAT000294,1948,Male,Other,35.9818052556453,-79.72708918886477,27401,37081001100,Medicare,>100k,High School,Disabled,5,True,True,English,"Diabetes Type 2,COPD,Depression",Cognitive,2020-06-15 00:00:00
+PAT000295,1988,Female,White,35.79505973131343,-78.48117112276529,27601,37183050100,Private,20-40k,Less than HS,Employed,4,True,True,English,,None,2020-02-10 00:00:00
+PAT000296,1940,Male,White,34.297921740846036,-77.86102088912182,28401,37129000600,Dual Eligible,40-60k,Bachelor's,Employed,3,True,True,English,"Depression,Diabetes Type 2,COPD,Asthma",None,2023-03-04 00:00:00
+PAT000297,1937,Other,Hispanic,36.24285609350064,-81.84845574999999,28607,37189950100,Medicare,40-60k,Graduate,Retired,5,False,True,English,"Cancer,Heart Disease",None,2020-04-16 00:00:00
+PAT000298,1945,Other,Black,,,27101,37067003800,Dual Eligible,>100k,Less than HS,Disabled,2,True,True,Spanish,Asthma,Mobility,2022-05-17 00:00:00
+PAT000299,1948,Female,Asian,35.94639808869953,-78.75944927292919,27601,37183050100,Medicare,20-40k,Some College,Unemployed,1,False,True,English,"Diabetes Type 2,Depression,Arthritis,COPD",Hearing,2023-03-31 00:00:00
+PAT000300,1931,Female,White,,,27601,37183050100,Dual Eligible,20-40k,Less than HS,Employed,3,True,True,English,Chronic Kidney Disease,None,2022-04-21 00:00:00
+PAT000301,1968,Male,Black,35.74093309769504,-82.43651007658326,28801,37021010300,Private,>100k,Some College,Unemployed,1,True,False,English,,None,2021-01-31 00:00:00
+PAT000302,1950,Other,Other,,,28607,37189950100,Dual Eligible,>100k,Some College,Retired,5,False,True,English,"Diabetes Type 2,Cancer",None,2021-09-24 00:00:00
+PAT000303,1930,Other,Other,36.15396012624223,-81.7270680019311,28607,37189950100,Medicare,20-40k,Less than HS,Retired,2,False,True,English,Arthritis,Cognitive,2021-11-09 00:00:00
+PAT000304,1946,Male,Hispanic,36.2432387636276,-81.74033580617873,28607,,Dual Eligible,40-60k,Bachelor's,Unemployed,2,False,True,English,Chronic Kidney Disease,Hearing,2021-02-24 00:00:00
+PAT000305,1950,Other,Other,34.926397804886356,-78.68244878256701,28301,37051020500,Medicare,60-100k,Some College,Employed,1,False,True,English,COPD,None,2021-06-20 00:00:00
+PAT000306,1940,Other,Hispanic,35.929926997207204,-78.87679801793705,27701,37063001600,Medicare,40-60k,Less than HS,Retired,2,True,True,English,Diabetes Type 2,Mobility,2022-12-15 00:00:00
+PAT000307,1933,Female,Other,36.3694655180267,-81.52324486542064,28607,37189950100,Medicare,40-60k,High School,Employed,5,True,True,Spanish,"Cancer,Arthritis",None,2020-10-31 00:00:00
+PAT000308,1945,Male,Black,35.998768659297404,-80.19241634353516,27101,37067003800,Medicare,>100k,Graduate,Retired,4,True,True,English,Chronic Kidney Disease,Cognitive,2022-09-16 00:00:00
+PAT000309,1969,Male,White,36.06210326224666,-79.75952532601075,27401,37081001100,Uninsured,40-60k,Bachelor's,Unemployed,3,False,True,English,Asthma,Vision,2022-06-29 00:00:00
+PAT000310,1956,Male,Black,35.02812998065405,-84.00131511010783,28906,37039960100,Dual Eligible,>100k,Some College,Employed,3,True,True,English,"Arthritis,Depression,Cancer,Asthma",None,2023-01-24 00:00:00
+PAT000311,1935,Other,Asian,35.893949318374474,-78.46755763231593,27601,37183050100,Medicare,60-100k,Some College,Unemployed,5,False,True,Arabic,"Depression,Asthma",Cognitive,2021-06-18 00:00:00
+PAT000312,1949,Male,Asian,35.335130436335426,-80.93036189189462,28202,37119006800,Dual Eligible,>100k,High School,Unemployed,2,True,True,English,Chronic Kidney Disease,Hearing,2022-08-02 00:00:00
+PAT000313,1940,Female,Other,,,27101,37067003800,Dual Eligible,40-60k,Less than HS,Disabled,3,True,True,English,Depression,None,2022-04-06 00:00:00
+PAT000314,1963,Other,White,35.007354883331296,-84.00011796577202,28906,37039960100,Medicare,40-60k,Bachelor's,Employed,3,False,True,English,"Arthritis,Cancer",None,2020-12-17 00:00:00
+PAT000315,1990,Female,White,,,27601,37183050100,Private,20-40k,Some College,Employed,4,True,False,English,,None,2022-04-21 00:00:00
+PAT000316,1960,Other,Hispanic,34.91551418201207,-79.03410242068428,28301,37051020500,Private,20-40k,High School,Retired,5,True,True,English,COPD,None,2021-02-17 00:00:00
+PAT000317,1990,Female,Black,35.42353404526321,-80.86480736770639,28202,37119006800,Private,40-60k,Less than HS,Employed,3,True,True,Vietnamese,,None,2021-09-01 00:00:00
+PAT000318,1939,Other,Other,35.097911004684654,-78.75440609406876,28301,37051020500,Medicare,40-60k,High School,Unemployed,3,True,True,English,"Chronic Kidney Disease,Arthritis,Depression,Hypertension",None,2020-05-16 00:00:00
+PAT000319,1979,Female,Black,35.75859458841529,-82.58698873665217,28801,37021010300,Medicaid,20-40k,Some College,Unemployed,5,False,False,English,,None,2022-08-03 00:00:00
+PAT000320,1941,Other,Hispanic,34.99016308608638,-78.91866326580116,28301,,Medicare,20-40k,Bachelor's,Unemployed,4,False,True,Spanish,"Depression,Chronic Kidney Disease",None,2020-02-06 00:00:00
+PAT000321,1960,Female,White,36.057006048420774,-81.75694213851645,28607,37189950100,Private,20-40k,Less than HS,Unemployed,4,True,True,Spanish,,None,2022-03-10 00:00:00
+PAT000322,1932,Male,White,,,28401,,Dual Eligible,40-60k,High School,Employed,2,True,True,English,"Asthma,Cancer,Diabetes Type 2",Mobility,2020-12-08 00:00:00
+PAT000323,1948,Male,Black,,,28202,37119006800,Medicare,40-60k,Some College,Employed,4,True,True,English,"Arthritis,Hypertension,Chronic Kidney Disease,Cancer",None,2021-07-24 00:00:00
+PAT000324,1942,Other,White,36.164391984402954,-81.84766749258799,28607,37189950100,Dual Eligible,>100k,Less than HS,Retired,4,True,True,Arabic,Cancer,None,2021-11-11 00:00:00
+PAT000325,1948,Male,Black,36.0481413806728,-78.74501318712346,27701,,Dual Eligible,20-40k,Less than HS,Retired,2,True,True,English,"Arthritis,Asthma,Heart Disease,Cancer",None,2020-05-02 00:00:00
+PAT000326,1938,Other,Hispanic,35.943809451397435,-78.97995410785076,27701,37063001600,Medicare,20-40k,Bachelor's,Retired,1,True,True,English,"Depression,COPD,Chronic Kidney Disease,Arthritis",None,2021-02-25 00:00:00
+PAT000327,2018,Female,White,34.90912959249804,-83.86782873005566,28906,37039960100,Uninsured,40-60k,Less than HS,Employed,4,True,False,English,,None,2020-10-16 00:00:00
+PAT000328,1961,Male,Hispanic,35.44532439984012,-82.68202967014125,28801,37021010300,Uninsured,<20k,High School,Disabled,2,False,True,English,,None,2021-02-16 00:00:00
+PAT000329,2011,Other,Black,34.37067021073487,-77.95223171718115,28401,37129000600,Private,>100k,High School,Disabled,1,True,True,English,,None,2021-09-06 00:00:00
+PAT000330,1939,Male,White,36.23167907216787,-81.65345914526388,28607,37189950100,Dual Eligible,>100k,High School,Employed,1,True,True,English,"Arthritis,Chronic Kidney Disease,Diabetes Type 2",None,2022-04-08 00:00:00
+PAT000331,1951,Male,White,35.22881399410561,-78.6902029453093,28301,37051020500,Dual Eligible,60-100k,Graduate,Unemployed,2,True,True,Chinese,Arthritis,Vision,2022-11-09 00:00:00
+PAT000332,1933,Other,Hispanic,36.12659189796594,-79.84472778363093,27401,37081001100,Dual Eligible,>100k,High School,Retired,5,True,True,English,"Chronic Kidney Disease,Diabetes Type 2",None,2023-03-30 00:00:00
+PAT000333,1969,Female,White,35.79893495499113,-78.79021112579017,27701,37063001600,Uninsured,20-40k,Bachelor's,Retired,3,True,True,English,,Cognitive,2021-09-22 00:00:00
+PAT000334,1997,Other,White,35.15368490082145,-78.70867176342114,28301,37051020500,Medicaid,20-40k,Some College,Employed,2,True,True,English,,None,2022-05-05 00:00:00
+PAT000335,1954,Female,Black,35.05423692957914,-84.11956389556812,28906,37039960100,Medicare,60-100k,High School,Unemployed,2,False,False,English,"Asthma,Chronic Kidney Disease",Vision,2022-04-17 00:00:00
+PAT000336,1997,Male,Black,,,27401,,Medicaid,20-40k,Bachelor's,Disabled,1,False,False,English,,Cognitive,2020-03-26 00:00:00
+PAT000337,1951,Female,Asian,35.66402734337549,-78.52148538534861,27601,37183050100,Dual Eligible,>100k,Some College,Disabled,4,True,True,Arabic,"Arthritis,Depression,COPD",None,2020-01-07 00:00:00
+PAT000338,1992,Other,Hispanic,36.22081660428735,-79.83127665732735,27401,37081001100,Uninsured,<20k,High School,Retired,4,True,True,English,,None,2022-04-26 00:00:00
+PAT000339,2010,Other,Black,35.39635164385492,-82.49627069688574,28801,37021010300,Private,60-100k,Graduate,Disabled,4,True,True,English,,None,2022-09-02 00:00:00
+PAT000340,1941,Female,White,35.87331109719533,-78.72065481071718,27601,37183050100,Medicare,20-40k,Bachelor's,Employed,4,True,True,English,Heart Disease,None,2020-07-02 00:00:00
+PAT000341,1939,Other,White,35.75355736275125,-78.55189393757217,27601,37183050100,Dual Eligible,>100k,Graduate,Disabled,1,True,True,English,"Heart Disease,Chronic Kidney Disease",None,2023-03-25 00:00:00
+PAT000342,2004,Female,Asian,36.04266681140657,-81.73730968801674,28607,37189950100,Uninsured,40-60k,High School,Retired,1,True,True,English,,None,2021-01-20 00:00:00
+PAT000343,1947,Other,Other,35.80873560380857,-78.78723301342329,27601,37183050100,Dual Eligible,20-40k,High School,Unemployed,1,True,True,English,"Arthritis,Cancer",None,2020-10-23 00:00:00
+PAT000344,1955,Male,White,34.3605866618243,-77.94476693398958,28401,37129000600,Dual Eligible,40-60k,Graduate,Disabled,2,True,True,English,Depression,None,2021-11-13 00:00:00
+PAT000345,1977,Other,Other,36.1251538777255,-79.01435476572493,27701,37063001600,Uninsured,40-60k,High School,Employed,5,True,True,English,Chronic Kidney Disease,None,2021-12-14 00:00:00
+PAT000346,1946,Female,Hispanic,35.00912523786969,-78.86726222622765,28301,37051020500,Medicare,>100k,Some College,Unemployed,2,False,True,English,"Diabetes Type 2,Heart Disease,Asthma",None,2022-01-11 00:00:00
+PAT000347,1995,Female,Other,36.0575791366527,-81.56040029908274,28607,,Private,>100k,High School,Employed,1,True,True,English,,None,2020-10-31 00:00:00
+PAT000348,1952,Female,White,34.950700401359775,-79.03087898328049,28301,37051020500,Dual Eligible,40-60k,Less than HS,Employed,1,True,False,English,"Hypertension,Chronic Kidney Disease,Arthritis,Depression",Mobility,2020-02-17 00:00:00
+PAT000349,1945,Other,White,,,28607,37189950100,Medicare,40-60k,Less than HS,Disabled,5,True,True,English,"Heart Disease,COPD,Diabetes Type 2,Chronic Kidney Disease",None,2020-05-10 00:00:00
+PAT000350,1989,Other,Hispanic,35.222357575847866,-84.01930728570893,28906,37039960100,Private,40-60k,Less than HS,Disabled,3,True,False,English,,None,2020-11-26 00:00:00
+PAT000351,1931,Other,Other,35.804598483827,-78.49761995753923,27601,,Medicare,60-100k,Some College,Disabled,2,True,True,English,"Arthritis,Diabetes Type 2",None,2021-12-22 00:00:00
+PAT000352,1935,Male,Black,36.23208379473266,-81.79066419775506,28607,37189950100,Medicare,40-60k,Some College,Unemployed,5,False,True,English,"Heart Disease,Asthma",None,2020-11-30 00:00:00
+PAT000353,1972,Other,Hispanic,35.03512709959523,-78.70050380657261,28301,37051020500,Uninsured,<20k,High School,Retired,5,True,True,Spanish,,None,2022-05-09 00:00:00
+PAT000354,1951,Male,White,35.92054413578644,-78.78348637377731,27701,37063001600,Medicare,20-40k,Some College,Retired,2,True,True,English,Cancer,None,2022-02-11 00:00:00
+PAT000355,2007,Female,Hispanic,35.54655294055874,-82.70949890821358,28801,37021010300,Medicaid,20-40k,Some College,Retired,5,True,False,English,,None,2022-03-08 00:00:00
+PAT000356,2014,Other,Hispanic,,,27701,,Private,>100k,High School,Unemployed,4,True,True,English,,Vision,2021-05-25 00:00:00
+PAT000357,1954,Female,Black,36.18409749949809,-81.69148536350994,28607,37189950100,Dual Eligible,>100k,Some College,Employed,1,True,False,English,"Arthritis,Asthma,COPD",None,2023-03-24 00:00:00
+PAT000358,2008,Other,White,35.06093404834095,-80.92875965427709,28202,37119006800,Uninsured,<20k,Bachelor's,Employed,4,True,False,English,,None,2022-05-20 00:00:00
+PAT000359,1977,Other,Other,35.187367181018175,-84.13720950118832,28906,37039960100,Uninsured,40-60k,Graduate,Unemployed,2,True,False,Spanish,,None,2020-04-14 00:00:00
+PAT000360,2014,Female,White,35.05090314460723,-79.01020641420698,28301,37051020500,Private,40-60k,Some College,Retired,2,True,False,English,,None,2021-09-16 00:00:00
+PAT000361,1956,Male,Black,,,28906,37039960100,Dual Eligible,20-40k,Less than HS,Employed,4,True,True,English,"Depression,Heart Disease,COPD,Diabetes Type 2",None,2020-11-10 00:00:00
+PAT000362,1938,Female,White,34.90223705940577,-78.88343513810959,28301,37051020500,Dual Eligible,40-60k,Bachelor's,Disabled,2,True,False,English,"Heart Disease,Depression,Asthma",None,2021-02-10 00:00:00
+PAT000363,1952,Female,Hispanic,,,27601,37183050100,Dual Eligible,20-40k,High School,Retired,4,True,True,Vietnamese,"Chronic Kidney Disease,Heart Disease",Hearing,2020-09-26 00:00:00
+PAT000364,1937,Male,Black,35.96267143779957,-78.52111481727017,27601,37183050100,Dual Eligible,20-40k,Some College,Retired,4,True,False,English,"Diabetes Type 2,Depression",None,2022-11-13 00:00:00
+PAT000365,1996,Male,Hispanic,35.89378671455723,-78.79190895806843,27701,37063001600,Uninsured,<20k,Graduate,Unemployed,2,True,True,English,,None,2021-04-14 00:00:00
+PAT000366,2018,Female,Black,35.63251832507039,-78.82285342738074,27601,37183050100,Uninsured,20-40k,Some College,Unemployed,2,False,True,English,,None,2020-04-15 00:00:00
+PAT000367,2010,Male,Hispanic,,,28401,,Uninsured,<20k,Some College,Unemployed,3,True,True,Vietnamese,,None,2021-01-13 00:00:00
+PAT000368,1947,Other,Black,34.40503127430465,-77.9992675029329,28401,37129000600,Medicare,20-40k,Some College,Unemployed,3,True,True,English,"Depression,Cancer",Mobility,2020-09-03 00:00:00
+PAT000369,1970,Female,Hispanic,35.26172458243469,-80.6782292673229,28202,37119006800,Medicaid,20-40k,High School,Unemployed,1,True,False,English,,Cognitive,2021-12-12 00:00:00
+PAT000370,2004,Male,Black,36.07929288803894,-80.15726965018085,27101,37067003800,Medicaid,20-40k,High School,Retired,1,True,True,English,,Mobility,2022-03-25 00:00:00
+PAT000371,2015,Male,White,36.14647771169087,-79.64389771201168,27401,37081001100,Medicaid,20-40k,High School,Unemployed,5,True,True,Spanish,,Hearing,2022-10-28 00:00:00
+PAT000372,1946,Male,Other,34.991033847044136,-83.8939099685778,28906,,Dual Eligible,20-40k,Some College,Unemployed,3,False,True,English,Cancer,Mobility,2022-12-30 00:00:00
+PAT000373,1966,Male,Black,35.58015998459055,-78.69921524045263,27601,37183050100,Private,20-40k,Less than HS,Retired,2,True,True,English,"COPD,Arthritis",None,2020-02-02 00:00:00
+PAT000374,2009,Other,Black,35.1504270374142,-83.8877072244579,28906,37039960100,Private,>100k,Bachelor's,Unemployed,3,True,True,English,,Hearing,2020-11-14 00:00:00
+PAT000375,1950,Other,White,35.96528925705496,-79.70148555042176,27401,37081001100,Dual Eligible,20-40k,Some College,Unemployed,2,True,True,English,"COPD,Cancer,Hypertension,Heart Disease",None,2020-10-20 00:00:00
+PAT000376,1969,Male,White,35.750158012262744,-78.65619033609292,27601,37183050100,Private,40-60k,Less than HS,Employed,2,True,True,English,,None,2020-01-28 00:00:00
+PAT000377,1977,Male,Black,35.41014707643885,-81.00056442215929,28202,37119006800,Private,20-40k,Some College,Employed,1,True,True,English,"Chronic Kidney Disease,COPD,Cancer",None,2022-11-13 00:00:00
+PAT000378,1931,Male,Black,34.90943401058081,-78.71353321511653,28301,37051020500,Dual Eligible,>100k,Less than HS,Unemployed,1,False,True,English,"Asthma,Arthritis,Depression",None,2021-11-14 00:00:00
+PAT000379,1934,Other,Asian,35.72379740415609,-78.46831910939254,27601,37183050100,Medicare,40-60k,Some College,Employed,3,True,True,English,"COPD,Arthritis,Hypertension",None,2020-01-05 00:00:00
+PAT000380,1938,Male,White,36.105113615798516,-79.03996436486167,27701,37063001600,Dual Eligible,>100k,High School,Unemployed,4,True,True,English,Arthritis,None,2022-04-27 00:00:00
+PAT000381,1986,Female,Black,36.33420063618602,-81.74121394197279,28607,37189950100,Private,40-60k,High School,Disabled,1,True,True,English,,None,2021-03-25 00:00:00
+PAT000382,2018,Female,White,35.673677227597565,-78.83705355769611,27601,,Medicare,>100k,High School,Retired,4,True,False,Spanish,,Hearing,2021-05-11 00:00:00
+PAT000383,1937,Other,Asian,35.7262287230986,-82.72915373364987,28801,,Medicare,>100k,Less than HS,Unemployed,3,True,False,English,"Depression,Diabetes Type 2,Cancer,Chronic Kidney Disease",None,2022-05-02 00:00:00
+PAT000384,1937,Other,White,,,27701,,Dual Eligible,>100k,High School,Unemployed,1,True,True,English,"Chronic Kidney Disease,Diabetes Type 2,COPD",Hearing,2023-02-08 00:00:00
+PAT000385,1975,Male,Hispanic,34.393360092032154,-77.94395102500309,28401,37129000600,Private,40-60k,Bachelor's,Employed,2,True,True,Spanish,,Cognitive,2020-06-07 00:00:00
+PAT000386,1952,Other,Hispanic,,,27401,,Dual Eligible,40-60k,Some College,Employed,2,False,True,English,"Arthritis,Asthma,COPD",None,2020-01-23 00:00:00
+PAT000387,2007,Female,White,34.10079752378372,-78.06400963206771,28401,37129000600,Private,20-40k,Some College,Employed,3,True,False,English,,None,2022-03-26 00:00:00
+PAT000388,1976,Male,Black,34.965453482611395,-83.93416309171127,28906,37039960100,Uninsured,40-60k,Bachelor's,Disabled,5,True,True,English,"Arthritis,Hypertension",None,2022-08-06 00:00:00
+PAT000389,1976,Other,Black,35.93368154912577,-78.8008836539721,27601,37183050100,Uninsured,40-60k,Some College,Disabled,2,True,True,English,Cancer,Hearing,2020-03-22 00:00:00
+PAT000390,1966,Male,Black,34.94834425113446,-78.67959620081668,28301,37051020500,Uninsured,40-60k,Bachelor's,Retired,2,True,True,English,"Hypertension,Diabetes Type 2,Cancer",None,2022-01-14 00:00:00
+PAT000391,1981,Female,Black,35.93559169661741,-80.37252549896641,27101,37067003800,Private,>100k,Graduate,Unemployed,4,True,True,Spanish,"COPD,Hypertension,Heart Disease",Vision,2020-06-19 00:00:00
+PAT000392,1998,Male,White,35.05507697199015,-78.97326902690706,28301,37051020500,Private,20-40k,Less than HS,Retired,4,True,True,English,,None,2022-03-06 00:00:00
+PAT000393,1956,Female,White,36.14026022471638,-79.85242481522,27401,37081001100,Dual Eligible,20-40k,Some College,Disabled,2,False,True,English,Arthritis,None,2020-03-19 00:00:00
+PAT000394,1969,Male,White,34.94979644700447,-84.0469129819348,28906,37039960100,Private,20-40k,Less than HS,Disabled,3,True,True,English,"Diabetes Type 2,Depression,Arthritis",None,2021-07-14 00:00:00
+PAT000395,1955,Female,White,34.885383644587804,-78.72888964407382,28301,37051020500,Dual Eligible,40-60k,Some College,Disabled,4,True,True,English,"COPD,Diabetes Type 2,Chronic Kidney Disease",None,2022-06-13 00:00:00
+PAT000396,1989,Female,Hispanic,36.26493912714988,-80.2160732524242,27101,37067003800,Private,40-60k,Some College,Employed,2,False,True,Chinese,,None,2021-10-10 00:00:00
+PAT000397,1944,Male,Black,,,27601,37183050100,Medicare,>100k,Graduate,Unemployed,5,True,True,English,"Chronic Kidney Disease,Hypertension",Cognitive,2020-01-30 00:00:00
+PAT000398,2002,Female,White,36.22541173974214,-80.43772349250929,27101,37067003800,Private,20-40k,Graduate,Disabled,5,True,True,English,,Hearing,2022-05-27 00:00:00
+PAT000399,1961,Male,White,35.97065806424842,-80.20624327594443,27101,37067003800,Private,>100k,Less than HS,Disabled,1,True,True,English,,None,2022-06-28 00:00:00
+PAT000400,1946,Female,Other,35.11999343277773,-84.22184578508224,28906,37039960100,Dual Eligible,40-60k,Bachelor's,Disabled,4,False,False,English,"Cancer,Arthritis,Diabetes Type 2,Hypertension",None,2021-08-03 00:00:00
+PAT000401,1992,Male,White,,,28401,37129000600,Uninsured,20-40k,High School,Retired,5,True,True,English,,None,2023-03-17 00:00:00
+PAT000402,1940,Male,Black,34.94943244522732,-78.68900387077521,28301,37051020500,Dual Eligible,20-40k,Less than HS,Unemployed,5,True,False,English,"COPD,Arthritis,Depression,Hypertension",None,2021-06-16 00:00:00
+PAT000403,1935,Other,White,34.95112126752347,-84.10593814719985,28906,,Medicare,>100k,Bachelor's,Retired,2,False,True,Spanish,"Diabetes Type 2,Hypertension",None,2023-01-01 00:00:00
+PAT000404,1951,Male,White,,,28801,37021010300,Dual Eligible,20-40k,Some College,Retired,2,False,False,English,"Diabetes Type 2,Hypertension",None,2021-03-01 00:00:00
+PAT000405,1953,Male,Other,34.89296868787717,-78.76022341747893,28301,37051020500,Dual Eligible,20-40k,Graduate,Employed,1,False,True,Arabic,"Arthritis,Depression,Chronic Kidney Disease,Asthma",None,2023-01-24 00:00:00
+PAT000406,2007,Male,Asian,35.090455307345835,-80.74642126839608,28202,37119006800,Medicaid,<20k,Less than HS,Unemployed,1,True,True,English,,Mobility,2021-07-02 00:00:00
+PAT000407,1949,Other,White,34.21832994885218,-77.76340825561294,28401,37129000600,Dual Eligible,>100k,Bachelor's,Employed,5,True,True,English,"Arthritis,Cancer,Hypertension,COPD",None,2021-02-25 00:00:00
+PAT000408,1965,Male,Black,36.045988668545654,-79.81353690629084,27401,37081001100,Private,60-100k,Less than HS,Retired,5,True,True,English,"Arthritis,Asthma,Heart Disease",Cognitive,2021-12-22 00:00:00
+PAT000409,1948,Male,White,,,28301,37051020500,Medicare,60-100k,Less than HS,Retired,2,False,True,English,"Depression,Cancer",Cognitive,2020-05-15 00:00:00
+PAT000410,1942,Female,Black,34.96614570100844,-78.99352993417006,28301,,Dual Eligible,20-40k,Some College,Disabled,1,True,False,English,"Arthritis,Depression,Cancer,COPD",None,2022-02-23 00:00:00
+PAT000411,1969,Other,White,,,28801,37021010300,Uninsured,<20k,Less than HS,Employed,4,True,False,Spanish,"COPD,Arthritis",Vision,2021-10-11 00:00:00
+PAT000412,1947,Male,White,36.06003773703505,-80.22161991944726,27101,37067003800,Medicare,>100k,Less than HS,Unemployed,1,True,True,Spanish,"Chronic Kidney Disease,Hypertension,Arthritis,COPD",Mobility,2020-12-14 00:00:00
+PAT000413,1950,Female,White,,,27601,37183050100,Medicare,20-40k,Graduate,Disabled,3,True,True,Vietnamese,Hypertension,None,2020-09-02 00:00:00
+PAT000414,1964,Female,Hispanic,35.92173307222693,-79.03939940690687,27701,37063001600,Uninsured,20-40k,Some College,Retired,4,True,True,English,,None,2020-06-18 00:00:00
+PAT000415,1971,Male,Hispanic,36.12330609382254,-80.09505106717833,27101,,Uninsured,<20k,Bachelor's,Disabled,2,True,True,English,,Cognitive,2022-11-18 00:00:00
+PAT000416,1955,Other,White,36.20409518334979,-80.31946982811537,27101,37067003800,Medicare,20-40k,Bachelor's,Unemployed,1,True,True,English,"Depression,Arthritis",None,2023-03-28 00:00:00
+PAT000417,1978,Female,White,35.63851589361714,-78.48772150551326,27601,37183050100,Private,>100k,Graduate,Employed,3,True,True,English,,None,2022-11-06 00:00:00
+PAT000418,1935,Female,Black,35.921162828830894,-80.33516445331044,27101,37067003800,Dual Eligible,>100k,Less than HS,Employed,2,True,True,English,"Arthritis,COPD",None,2020-03-14 00:00:00
+PAT000419,1935,Female,Black,36.12327129785647,-81.84826104563435,28607,37189950100,Medicare,>100k,High School,Unemployed,3,True,True,English,Asthma,None,2020-01-07 00:00:00
+PAT000420,1967,Male,Other,35.6536315303303,-78.47508702374556,27601,37183050100,Uninsured,40-60k,Bachelor's,Disabled,3,True,False,Arabic,"Hypertension,COPD",Mobility,2020-01-20 00:00:00
+PAT000421,1930,Male,Hispanic,36.15765745802385,-81.68506793585074,28607,37189950100,Medicare,>100k,Less than HS,Employed,3,False,True,English,Heart Disease,None,2021-12-19 00:00:00
+PAT000422,1950,Other,White,34.990435804913666,-84.04030267451543,28906,37039960100,Medicare,60-100k,Bachelor's,Unemployed,2,True,True,English,"Cancer,Chronic Kidney Disease,Diabetes Type 2",None,2022-06-01 00:00:00
+PAT000423,2006,Female,Other,35.98242300841917,-80.40849040672231,27101,37067003800,Private,20-40k,Graduate,Unemployed,3,True,True,English,,None,2022-05-04 00:00:00
+PAT000424,1959,Female,Hispanic,34.14942931894831,-78.12826000906372,28401,37129000600,Dual Eligible,20-40k,Graduate,Retired,5,True,True,English,"Depression,Heart Disease,Diabetes Type 2,Arthritis",None,2020-05-12 00:00:00
+PAT000425,1946,Male,White,34.03193695985633,-78.1283187624415,28401,37129000600,Medicare,20-40k,Some College,Retired,5,True,True,English,Arthritis,None,2020-06-25 00:00:00
+PAT000426,1954,Male,Asian,34.08275770252918,-77.85147874625704,28401,37129000600,Medicare,60-100k,Some College,Retired,2,True,True,English,"Depression,Asthma,Arthritis,Cancer",None,2023-03-30 00:00:00
+PAT000427,1937,Male,White,36.06732847347158,-79.01879733414049,27701,37063001600,Medicare,60-100k,Bachelor's,Retired,5,True,True,English,"Chronic Kidney Disease,COPD,Asthma",None,2022-05-25 00:00:00
+PAT000428,1931,Other,Black,36.04080226598217,-79.82789655023431,27401,37081001100,Medicare,>100k,Graduate,Retired,1,False,True,English,"Heart Disease,Asthma",None,2020-01-13 00:00:00
+PAT000429,1956,Other,Black,36.19559241054951,-79.64203565097449,27401,37081001100,Medicare,20-40k,Some College,Employed,1,False,True,English,Depression,None,2021-02-23 00:00:00
+PAT000430,1958,Male,White,34.94516076017037,-83.93873035252308,28906,37039960100,Medicare,40-60k,Less than HS,Employed,2,True,True,English,"Diabetes Type 2,Chronic Kidney Disease,Heart Disease",Hearing,2022-03-11 00:00:00
+PAT000431,1957,Male,Asian,,,28202,,Medicare,40-60k,High School,Unemployed,5,True,True,English,"Chronic Kidney Disease,Hypertension,Asthma",None,2021-08-16 00:00:00
+PAT000432,1957,Male,White,34.292714211714326,-77.761063434229,28401,37129000600,Dual Eligible,>100k,Less than HS,Disabled,1,True,True,English,Chronic Kidney Disease,None,2022-06-29 00:00:00
+PAT000433,1937,Female,Black,35.39034333520847,-80.9012092507756,28202,37119006800,Dual Eligible,60-100k,High School,Unemployed,3,False,True,English,"Depression,Asthma",None,2020-10-13 00:00:00
+PAT000434,2006,Other,Hispanic,34.33968437548461,-77.88132242203078,28401,37129000600,Medicaid,20-40k,Graduate,Retired,2,True,True,English,,None,2023-04-12 00:00:00
+PAT000435,1931,Male,Other,36.34875450724296,-81.84757201143226,28607,37189950100,Medicare,40-60k,High School,Employed,2,False,True,English,Chronic Kidney Disease,None,2020-05-06 00:00:00
+PAT000436,1978,Other,Black,36.11699353960297,-81.85963269002795,28607,37189950100,Private,60-100k,High School,Unemployed,2,True,True,English,,None,2021-02-16 00:00:00
+PAT000437,1984,Male,White,35.96762520341229,-78.88718822045126,27701,37063001600,Medicaid,<20k,Bachelor's,Employed,3,True,True,English,,Cognitive,2022-10-13 00:00:00
+PAT000438,1956,Male,Black,35.72806116354309,-82.52335197225936,28801,37021010300,Dual Eligible,60-100k,High School,Retired,1,True,False,English,"Hypertension,Chronic Kidney Disease",None,2021-11-08 00:00:00
+PAT000439,2006,Male,Black,35.11670848993459,-80.66685299248131,28202,37119006800,Private,60-100k,High School,Retired,4,False,True,English,,Cognitive,2022-08-22 00:00:00
+PAT000440,1953,Female,Other,34.28699280039662,-78.13179010977136,28401,37129000600,Medicare,60-100k,Less than HS,Unemployed,4,True,False,Chinese,COPD,None,2021-12-09 00:00:00
+PAT000441,1967,Other,White,,,27601,37183050100,Medicaid,20-40k,Bachelor's,Retired,2,True,False,English,"Diabetes Type 2,Hypertension",Mobility,2022-12-30 00:00:00
+PAT000442,1977,Female,White,36.36091778861102,-81.60182351347329,28607,37189950100,Private,20-40k,Graduate,Retired,3,True,True,English,"COPD,Arthritis,Depression",None,2021-04-20 00:00:00
+PAT000443,1978,Male,White,35.81504698956624,-78.747349645528,27601,37183050100,Uninsured,40-60k,High School,Disabled,2,True,True,English,,None,2021-05-15 00:00:00
+PAT000444,1970,Male,Black,34.07758649775423,-77.98557253964334,28401,37129000600,Private,20-40k,Some College,Retired,5,True,True,English,Chronic Kidney Disease,None,2021-07-01 00:00:00
+PAT000445,1933,Male,White,36.179008674947674,-80.24282183897384,27101,37067003800,Dual Eligible,>100k,High School,Employed,2,True,True,English,"COPD,Asthma",None,2020-08-21 00:00:00
+PAT000446,1945,Female,White,35.22666299613811,-81.02959752655536,28202,37119006800,Dual Eligible,60-100k,Bachelor's,Disabled,4,True,False,English,Diabetes Type 2,None,2022-06-01 00:00:00
+PAT000447,1961,Other,Black,34.908403860510596,-84.11284077089039,28906,37039960100,Private,20-40k,Bachelor's,Employed,1,True,True,Chinese,"Heart Disease,Asthma",Vision,2022-12-31 00:00:00
+PAT000448,1980,Other,Other,36.042134008421314,-79.7043119218102,27401,37081001100,Private,>100k,Less than HS,Unemployed,5,True,True,English,COPD,None,2021-07-15 00:00:00
+PAT000449,1970,Male,Black,36.00739893980989,-80.34399468946927,27101,,Uninsured,<20k,Some College,Disabled,5,False,True,English,"Heart Disease,COPD",Vision,2023-02-03 00:00:00
+PAT000450,1944,Male,White,,,27101,37067003800,Dual Eligible,60-100k,Less than HS,Unemployed,5,True,True,English,"Asthma,COPD",None,2021-04-11 00:00:00
+PAT000451,2015,Male,White,,,28202,37119006800,Medicare,60-100k,Bachelor's,Employed,5,True,False,English,,None,2022-05-01 00:00:00
+PAT000452,1938,Female,Other,,,27601,37183050100,Dual Eligible,60-100k,Graduate,Employed,1,True,True,Spanish,"Depression,Chronic Kidney Disease,COPD,Heart Disease",None,2022-11-06 00:00:00
+PAT000453,1951,Other,Black,36.30193609571472,-81.49862406568865,28607,37189950100,Medicare,40-60k,Graduate,Disabled,5,True,True,Spanish,Hypertension,None,2020-04-15 00:00:00
+PAT000454,1954,Male,Black,36.20573166380881,-81.66482077166934,28607,37189950100,Dual Eligible,40-60k,Less than HS,Unemployed,4,True,True,Spanish,"Asthma,Depression,Hypertension",None,2021-12-21 00:00:00
+PAT000455,1970,Female,Hispanic,35.089757377137076,-83.86904579521925,28906,37039960100,Private,>100k,High School,Retired,3,True,True,English,COPD,None,2022-10-31 00:00:00
+PAT000456,1981,Other,Other,36.024404700321554,-78.84554809352922,27701,37063001600,Uninsured,20-40k,Less than HS,Unemployed,1,False,True,English,,None,2020-05-29 00:00:00
+PAT000457,1951,Female,Black,35.99995883687401,-78.8868761272233,27701,37063001600,Dual Eligible,60-100k,Graduate,Employed,1,True,False,Vietnamese,"Heart Disease,Hypertension",Hearing,2022-07-10 00:00:00
+PAT000458,1937,Female,Black,34.96841645664472,-78.88755758103099,28301,37051020500,Medicare,20-40k,Graduate,Retired,1,False,True,English,Depression,None,2022-11-26 00:00:00
+PAT000459,1954,Other,White,35.11943128260442,-83.89727382910237,28906,37039960100,Dual Eligible,>100k,Graduate,Retired,5,True,True,English,"COPD,Diabetes Type 2",None,2020-12-05 00:00:00
+PAT000460,1942,Other,Asian,35.694737264948635,-78.64354570980394,27601,37183050100,Medicare,60-100k,High School,Employed,5,True,True,Chinese,"Hypertension,Asthma,Depression",None,2021-02-03 00:00:00
+PAT000461,1950,Male,Black,35.22244635791929,-80.7141407166905,28202,37119006800,Dual Eligible,>100k,Bachelor's,Disabled,3,True,False,English,"Chronic Kidney Disease,Heart Disease",None,2020-08-26 00:00:00
+PAT000462,1942,Male,Hispanic,36.22135643257817,-80.14648898586834,27101,37067003800,Medicare,60-100k,Some College,Employed,4,True,False,English,"Heart Disease,Chronic Kidney Disease,Depression",None,2021-01-24 00:00:00
+PAT000463,1932,Other,Black,35.151952170841795,-83.88387058717583,28906,37039960100,Medicare,40-60k,High School,Unemployed,1,False,True,Spanish,"Asthma,Cancer,COPD,Chronic Kidney Disease",None,2022-06-08 00:00:00
+PAT000464,1975,Male,Asian,35.77587646076005,-78.59371312503652,27601,37183050100,Medicare,60-100k,High School,Retired,4,True,True,English,Depression,None,2023-01-17 00:00:00
+PAT000465,2013,Female,White,35.99076688804786,-79.90442778863797,27401,37081001100,Uninsured,20-40k,Bachelor's,Retired,1,True,True,English,,None,2022-09-17 00:00:00
+PAT000466,1931,Female,Black,36.1130235166669,-79.71711122752768,27401,37081001100,Dual Eligible,40-60k,Some College,Employed,3,True,True,English,"Diabetes Type 2,Depression,COPD,Chronic Kidney Disease",None,2020-04-03 00:00:00
+PAT000467,1998,Other,Black,34.20475453863684,-78.05617598155585,28401,37129000600,Private,20-40k,Less than HS,Disabled,1,True,True,English,,None,2023-02-06 00:00:00
+PAT000468,1950,Male,Black,35.84157263315086,-78.63074040059308,27601,37183050100,Medicare,40-60k,High School,Employed,1,True,True,English,"Asthma,Heart Disease,Arthritis,Hypertension",None,2022-10-24 00:00:00
+PAT000469,1946,Female,Hispanic,35.16923738464386,-79.06148593285994,28301,37051020500,Medicare,40-60k,High School,Retired,1,True,False,English,"Diabetes Type 2,Heart Disease",Hearing,2020-02-11 00:00:00
+PAT000470,2006,Female,Black,35.32416079313234,-80.82642081852892,28202,37119006800,Medicaid,20-40k,Less than HS,Retired,3,True,True,English,,Cognitive,2022-08-23 00:00:00
+PAT000471,2014,Female,White,34.96919546155195,-79.04117504199071,28301,37051020500,Private,>100k,Bachelor's,Disabled,3,False,True,English,,None,2023-03-29 00:00:00
+PAT000472,1950,Female,Black,35.18603944731714,-80.95025378091609,28202,37119006800,Medicare,60-100k,Less than HS,Unemployed,4,True,True,English,Hypertension,Cognitive,2021-04-21 00:00:00
+PAT000473,1947,Other,Black,35.334063391582426,-80.94229046040816,28202,37119006800,Dual Eligible,40-60k,High School,Retired,4,False,True,English,"Diabetes Type 2,Heart Disease,Depression,Hypertension",None,2020-08-03 00:00:00
+PAT000474,1979,Other,Black,35.13240222555847,-78.92812557983612,28301,37051020500,Medicaid,<20k,Graduate,Disabled,4,False,False,English,"Hypertension,Diabetes Type 2,Asthma",Vision,2022-12-06 00:00:00
+PAT000475,1970,Female,Other,36.145940194897484,-80.29554727488814,27101,37067003800,Medicaid,<20k,High School,Unemployed,5,True,True,English,"Cancer,Heart Disease",None,2021-01-02 00:00:00
+PAT000476,1930,Female,Black,35.98219737454369,-78.70127587310976,27701,37063001600,Medicare,40-60k,High School,Retired,1,True,True,English,"Depression,Hypertension,Diabetes Type 2,Heart Disease",Hearing,2023-04-11 00:00:00
+PAT000477,2008,Female,White,34.172609921242305,-77.83790446430662,28401,37129000600,Private,40-60k,Graduate,Employed,2,False,True,English,,Vision,2023-03-24 00:00:00
+PAT000478,1977,Male,Other,36.258710082928054,-81.48793644447535,28607,37189950100,Private,>100k,Graduate,Unemployed,2,False,True,Spanish,,None,2020-04-16 00:00:00
+PAT000479,1971,Other,White,35.99868210520516,-78.92272439159929,27701,37063001600,Private,20-40k,Less than HS,Unemployed,2,True,True,Spanish,"Arthritis,Cancer,Depression",Hearing,2023-02-21 00:00:00
+PAT000480,1973,Other,White,36.06863740184039,-79.6764139777108,27401,37081001100,Private,>100k,Bachelor's,Unemployed,5,True,True,Arabic,Diabetes Type 2,Hearing,2022-02-05 00:00:00
+PAT000481,1941,Male,Black,36.16727697797903,-78.70042463225522,27701,37063001600,Dual Eligible,40-60k,Less than HS,Retired,4,False,True,Arabic,"Depression,Hypertension,COPD",Vision,2020-04-27 00:00:00
+PAT000482,2007,Other,Hispanic,36.34613028349408,-81.52932587133041,28607,37189950100,Uninsured,40-60k,Less than HS,Employed,3,True,False,Spanish,,None,2020-12-28 00:00:00
+PAT000483,1936,Female,Asian,35.82712984830014,-78.76497422786414,27701,37063001600,Dual Eligible,20-40k,High School,Retired,5,True,False,English,"Asthma,Diabetes Type 2,COPD",None,2020-05-05 00:00:00
+PAT000484,1938,Female,White,35.65677597432449,-78.53368277109406,27601,37183050100,Dual Eligible,20-40k,Less than HS,Retired,3,True,True,English,Heart Disease,None,2020-06-25 00:00:00
+PAT000485,2006,Male,Hispanic,36.38890914034547,-81.83933521853608,28607,37189950100,Medicaid,<20k,High School,Retired,4,False,False,English,,None,2021-01-26 00:00:00
+PAT000486,1946,Other,Black,35.91819482485454,-78.94687581731704,27701,37063001600,Dual Eligible,40-60k,Less than HS,Disabled,3,True,True,English,"Asthma,Cancer,COPD,Hypertension",None,2022-07-09 00:00:00
+PAT000487,1951,Other,Hispanic,35.80869243749876,-78.76471032311552,27701,37063001600,Medicare,>100k,Less than HS,Unemployed,3,True,True,English,"Asthma,Depression,Chronic Kidney Disease",Cognitive,2021-01-16 00:00:00
+PAT000488,1951,Female,Black,35.92852611273303,-79.75727169548574,27401,,Dual Eligible,20-40k,Some College,Employed,2,True,True,English,Depression,None,2021-01-16 00:00:00
+PAT000489,1965,Female,Hispanic,35.20270348453886,-80.79645506958829,28202,37119006800,Private,>100k,Some College,Employed,2,True,True,Vietnamese,Heart Disease,None,2022-05-12 00:00:00
+PAT000490,1952,Female,Hispanic,35.16232897917438,-78.69680722388777,28301,37051020500,Medicare,40-60k,Less than HS,Employed,3,True,True,English,"Cancer,Asthma,Heart Disease",None,2022-03-21 00:00:00
+PAT000491,1941,Male,Hispanic,35.97823509001983,-78.83515655936155,27701,37063001600,Medicare,60-100k,Some College,Employed,4,True,True,English,"Asthma,Cancer",None,2022-03-18 00:00:00
+PAT000492,1991,Female,Hispanic,35.760233218384705,-82.4841252598277,28801,37021010300,Uninsured,<20k,Some College,Disabled,5,True,True,English,,None,2020-02-25 00:00:00
+PAT000493,1943,Male,Black,35.74933525157131,-82.68023598704384,28801,37021010300,Dual Eligible,60-100k,Less than HS,Unemployed,3,True,True,English,Arthritis,None,2022-05-21 00:00:00
+PAT000494,1989,Male,Black,35.90798564967839,-78.94387379371145,27701,37063001600,Medicare,>100k,Less than HS,Retired,1,True,True,English,,Mobility,2021-10-15 00:00:00
+PAT000495,1955,Male,Black,36.02387288387707,-78.9450038858226,27701,37063001600,Dual Eligible,>100k,Bachelor's,Retired,4,True,True,Spanish,Heart Disease,None,2021-01-01 00:00:00
+PAT000496,1972,Male,White,35.06538465149287,-78.92501127069498,28301,37051020500,Medicaid,20-40k,Bachelor's,Disabled,3,True,False,English,"Asthma,Chronic Kidney Disease",None,2022-05-21 00:00:00
+PAT000497,1931,Female,Hispanic,36.169898512554596,-80.13746649958144,27101,37067003800,Dual Eligible,40-60k,Graduate,Disabled,2,True,True,English,"Diabetes Type 2,Chronic Kidney Disease,COPD,Arthritis",None,2020-10-23 00:00:00
+PAT000498,2015,Other,Black,36.04504021860575,-79.88212150661532,27401,37081001100,Private,40-60k,Less than HS,Employed,3,True,True,English,,None,2022-02-21 00:00:00
+PAT000499,2007,Other,Hispanic,35.27960659481704,-84.20339405366846,28906,37039960100,Uninsured,20-40k,Less than HS,Disabled,1,True,True,English,,Cognitive,2022-11-18 00:00:00
+PAT000500,1985,Other,Hispanic,35.22919745979823,-84.13739903889221,28906,37039960100,Private,>100k,Some College,Employed,5,False,True,English,,None,2020-01-11 00:00:00

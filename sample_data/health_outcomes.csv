@@ -1,0 +1,1087 @@
+outcome_id,patient_id,outcome_date,outcome_type,outcome_value,outcome_unit,is_controlled,hospitalization,er_visit,preventable_hospitalization,notes
+1,PAT000123,2023-02-14,Generic Health Score,28.34,score,False,False,False,False,Routine monitoring of Arthritis
+4,PAT000410,2023-07-03,Generic Health Score,41.38,score,False,False,False,False,Routine monitoring of Arthritis
+8,PAT000104,2023-03-30,Diastolic BP,108.4,mmHg,False,False,True,False,Routine monitoring of Hypertension
+9,PAT000391,2023-09-14,Generic Health Score,45.37,score,False,False,False,False,Routine monitoring of COPD
+10,PAT000234,2023-02-25,Generic Health Score,67.45,score,True,False,False,False,Routine monitoring of Asthma
+11,PAT000383,2023-05-28,Generic Health Score,45.47,score,False,False,True,False,Routine monitoring of Depression
+14,PAT000183,2024-03-23,Generic Health Score,54.99,score,False,True,False,True,Hospital admission
+15,PAT000490,2023-03-14,Generic Health Score,97.15,score,True,False,False,False,Routine monitoring of Cancer
+16,PAT000435,2024-04-09,Generic Health Score,86.95,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+18,PAT000124,2023-07-12,Generic Health Score,57.43,score,False,False,False,False,Routine monitoring of COPD
+19,PAT000119,2024-10-06,Generic Health Score,86.5,score,True,False,False,False,Routine monitoring of Asthma
+20,PAT000299,2023-03-25,Generic Health Score,87.09,score,True,False,False,False,Routine monitoring of Arthritis
+21,PAT000029,2024-08-18,Generic Health Score,29.68,score,False,False,True,False,Routine monitoring of Heart Disease
+22,PAT000271,2023-02-02,Systolic BP,129.0,mmHg,True,False,False,False,Routine monitoring of Hypertension
+23,PAT000384,2023-12-09,Generic Health Score,62.81,score,True,False,False,False,Routine monitoring of COPD
+24,PAT000294,2023-05-27,HbA1c,9.46,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+25,PAT000335,2023-11-27,Generic Health Score,71.01,score,True,False,True,False,Routine monitoring of Asthma
+26,PAT000162,2023-02-21,Generic Health Score,60.68,score,True,False,False,False,Routine monitoring of COPD
+27,PAT000187,2023-09-11,Generic Health Score,22.43,score,False,False,False,False,Routine monitoring of Heart Disease
+28,PAT000004,2024-05-08,Generic Health Score,70.87,score,True,False,False,False,Routine monitoring of COPD
+29,PAT000239,2023-02-24,Generic Health Score,0.29,score,False,False,False,False,Routine monitoring of Depression
+30,PAT000062,2023-09-27,Generic Health Score,23.33,score,False,False,True,False,Routine monitoring of Cancer
+31,PAT000332,2023-04-09,Generic Health Score,78.63,score,True,True,False,True,Hospital admission
+34,PAT000420,2023-12-16,Systolic BP,148.63,mmHg,False,False,False,False,Routine monitoring of Hypertension
+35,PAT000442,2024-10-04,Generic Health Score,81.98,score,True,False,True,False,Routine monitoring of COPD
+37,PAT000431,2024-01-19,Generic Health Score,38.07,score,False,False,False,False,Routine monitoring of Asthma
+39,PAT000192,2023-12-30,Systolic BP,144.55,mmHg,False,False,False,False,Routine monitoring of Hypertension
+40,PAT000397,2023-02-01,Generic Health Score,76.35,score,True,True,True,True,Hospital admission
+41,PAT000186,2024-01-23,Generic Health Score,60.66,score,True,False,False,False,Routine monitoring of Asthma
+43,PAT000038,2024-08-25,Generic Health Score,21.19,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+44,PAT000256,2024-06-15,Generic Health Score,60.22,score,True,False,False,False,Routine monitoring of Heart Disease
+48,PAT000361,2023-12-30,Generic Health Score,82.8,score,True,False,False,False,Routine monitoring of COPD
+49,PAT000104,2024-04-23,Systolic BP,156.48,mmHg,False,False,False,False,Routine monitoring of Hypertension
+52,PAT000004,2024-02-06,Generic Health Score,17.99,score,False,True,False,False,Hospital admission
+53,PAT000218,2023-07-06,Generic Health Score,45.02,score,False,False,False,False,Routine monitoring of Arthritis
+54,PAT000211,2023-05-12,Generic Health Score,97.82,score,True,False,False,False,Routine monitoring of COPD
+55,PAT000404,2023-05-05,HbA1c,8.59,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+56,PAT000379,2023-01-28,Generic Health Score,98.99,score,True,False,False,False,Routine monitoring of COPD
+57,PAT000224,2024-08-24,Generic Health Score,64.94,score,True,False,False,False,Routine monitoring of COPD
+58,PAT000002,2024-04-23,Generic Health Score,4.9,score,False,False,False,False,Routine monitoring of Depression
+59,PAT000256,2024-02-20,HbA1c,9.17,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+60,PAT000433,2024-04-21,Generic Health Score,82.33,score,True,False,False,False,Routine monitoring of Asthma
+61,PAT000044,2024-08-25,Generic Health Score,46.41,score,False,False,False,False,Routine monitoring of Asthma
+62,PAT000452,2023-04-18,Generic Health Score,56.32,score,False,False,False,False,Routine monitoring of Depression
+63,PAT000377,2024-02-15,Generic Health Score,30.59,score,False,True,False,True,Hospital admission
+64,PAT000163,2024-02-04,Generic Health Score,69.54,score,True,False,True,False,Routine monitoring of Heart Disease
+65,PAT000304,2023-06-02,Generic Health Score,3.69,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+66,PAT000062,2024-01-13,Generic Health Score,40.13,score,False,False,False,False,Routine monitoring of Cancer
+67,PAT000292,2024-04-15,Generic Health Score,79.71,score,True,False,False,False,Routine monitoring of Arthritis
+68,PAT000313,2023-12-27,Generic Health Score,4.49,score,False,False,True,False,Routine monitoring of Depression
+69,PAT000240,2023-09-30,Diastolic BP,91.95,mmHg,False,False,False,False,Routine monitoring of Hypertension
+71,PAT000067,2024-05-16,Generic Health Score,72.69,score,True,False,False,False,Routine monitoring of Heart Disease
+73,PAT000256,2024-09-13,Generic Health Score,23.88,score,False,False,False,False,Routine monitoring of Asthma
+76,PAT000348,2024-07-17,Generic Health Score,30.69,score,False,False,False,False,Routine monitoring of Arthritis
+77,PAT000310,2023-05-08,Generic Health Score,17.74,score,False,False,True,False,Routine monitoring of Asthma
+78,PAT000042,2023-03-05,Generic Health Score,69.7,score,True,False,False,False,Routine monitoring of Depression
+79,PAT000296,2023-06-02,Generic Health Score,38.15,score,False,False,False,False,Routine monitoring of Depression
+80,PAT000292,2024-08-22,Generic Health Score,57.52,score,False,False,False,False,Routine monitoring of Cancer
+81,PAT000020,2024-10-04,Generic Health Score,7.63,score,False,False,False,False,Routine monitoring of Heart Disease
+82,PAT000111,2023-11-25,Generic Health Score,64.14,score,True,False,False,False,Routine monitoring of Cancer
+83,PAT000378,2024-05-03,Generic Health Score,37.39,score,False,False,False,False,Routine monitoring of Depression
+84,PAT000092,2023-06-25,Generic Health Score,5.33,score,False,False,False,False,Routine monitoring of COPD
+86,PAT000490,2023-09-17,Generic Health Score,48.01,score,False,False,False,False,Routine monitoring of Asthma
+87,PAT000081,2024-08-28,Generic Health Score,85.45,score,True,False,False,False,Routine monitoring of COPD
+89,PAT000063,2023-08-25,Generic Health Score,57.06,score,False,False,False,False,Routine monitoring of Arthritis
+90,PAT000297,2023-03-26,Generic Health Score,44.05,score,False,False,False,False,Routine monitoring of Cancer
+91,PAT000464,2023-09-08,Generic Health Score,56.77,score,False,False,False,False,Routine monitoring of Depression
+92,PAT000433,2024-01-18,Generic Health Score,83.65,score,True,False,True,False,Routine monitoring of Asthma
+94,PAT000495,2024-05-21,Generic Health Score,72.48,score,True,False,False,False,Routine monitoring of Heart Disease
+95,PAT000235,2023-07-28,Generic Health Score,7.42,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+98,PAT000164,2023-12-25,Generic Health Score,24.76,score,False,False,True,False,Routine monitoring of Heart Disease
+99,PAT000354,2024-05-21,Generic Health Score,35.17,score,False,False,False,False,Routine monitoring of Cancer
+100,PAT000496,2023-06-11,Generic Health Score,5.02,score,False,False,True,False,Routine monitoring of Chronic Kidney Disease
+101,PAT000404,2024-01-25,HbA1c,8.75,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+102,PAT000181,2023-07-10,Generic Health Score,88.21,score,True,False,False,False,Routine monitoring of COPD
+103,PAT000052,2024-07-02,Generic Health Score,37.76,score,False,False,False,False,Routine monitoring of Arthritis
+105,PAT000413,2023-11-29,Systolic BP,137.98,mmHg,True,False,False,False,Routine monitoring of Hypertension
+106,PAT000473,2023-09-30,Generic Health Score,80.19,score,True,True,False,True,Hospital admission
+107,PAT000075,2024-08-30,Generic Health Score,47.39,score,False,False,False,False,Routine monitoring of Depression
+108,PAT000431,2023-06-03,Generic Health Score,11.47,score,False,False,True,False,Routine monitoring of Asthma
+110,PAT000410,2024-06-01,Generic Health Score,54.57,score,False,False,False,False,Routine monitoring of Arthritis
+111,PAT000458,2023-08-08,Generic Health Score,95.94,score,True,False,False,False,Routine monitoring of Depression
+113,PAT000126,2024-04-04,Generic Health Score,97.11,score,True,False,False,False,Routine monitoring of Depression
+114,PAT000408,2024-10-11,Generic Health Score,7.76,score,False,False,False,False,Routine monitoring of Heart Disease
+115,PAT000020,2023-11-03,Generic Health Score,45.81,score,False,False,False,False,Routine monitoring of Heart Disease
+116,PAT000446,2023-10-21,HbA1c,10.13,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+117,PAT000096,2023-12-09,Generic Health Score,90.86,score,True,False,False,False,Routine monitoring of Arthritis
+118,PAT000002,2023-05-07,Generic Health Score,83.05,score,True,False,False,False,Routine monitoring of Depression
+119,PAT000200,2023-05-28,Systolic BP,149.87,mmHg,False,True,False,True,Hospital admission
+121,PAT000127,2023-08-23,Generic Health Score,27.62,score,False,False,True,False,Routine monitoring of Cancer
+122,PAT000488,2023-09-23,Generic Health Score,47.23,score,False,True,False,False,Hospital admission
+123,PAT000408,2024-08-07,Generic Health Score,52.55,score,False,False,True,False,Routine monitoring of Arthritis
+124,PAT000296,2023-04-21,Generic Health Score,39.12,score,False,False,True,False,Routine monitoring of COPD
+125,PAT000324,2023-07-01,Generic Health Score,0.05,score,False,False,False,False,Routine monitoring of Cancer
+126,PAT000055,2023-12-13,Generic Health Score,39.94,score,False,False,True,False,Routine monitoring of Asthma
+127,PAT000311,2024-03-22,Generic Health Score,25.31,score,False,False,False,False,Routine monitoring of Asthma
+128,PAT000489,2023-10-04,Generic Health Score,12.18,score,False,False,False,False,Routine monitoring of Heart Disease
+129,PAT000201,2023-01-13,Generic Health Score,14.05,score,False,False,False,False,Routine monitoring of Depression
+130,PAT000410,2023-12-03,Generic Health Score,90.48,score,True,False,False,False,Routine monitoring of Arthritis
+132,PAT000060,2024-09-19,Generic Health Score,9.89,score,False,False,False,False,Routine monitoring of Depression
+133,PAT000088,2023-12-04,Generic Health Score,17.77,score,False,False,False,False,Routine monitoring of Cancer
+134,PAT000088,2024-08-21,Generic Health Score,86.28,score,True,False,True,False,Routine monitoring of Cancer
+136,PAT000082,2024-05-30,Generic Health Score,11.29,score,False,False,True,False,Routine monitoring of Asthma
+137,PAT000044,2024-06-09,Diastolic BP,94.67,mmHg,False,False,False,False,Routine monitoring of Hypertension
+139,PAT000298,2023-10-19,Generic Health Score,85.47,score,True,False,False,False,Routine monitoring of Asthma
+140,PAT000464,2023-06-16,Generic Health Score,82.08,score,True,True,False,False,Hospital admission
+141,PAT000078,2024-09-26,Diastolic BP,95.09,mmHg,False,False,False,False,Routine monitoring of Hypertension
+142,PAT000263,2024-02-17,Generic Health Score,36.4,score,False,False,True,False,Routine monitoring of Arthritis
+143,PAT000278,2024-04-19,Generic Health Score,18.66,score,False,False,False,False,Routine monitoring of Cancer
+146,PAT000235,2024-09-13,Generic Health Score,95.16,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+147,PAT000140,2023-11-17,Generic Health Score,19.14,score,False,False,True,False,Routine monitoring of Arthritis
+149,PAT000014,2023-04-11,Generic Health Score,19.07,score,False,False,False,False,Routine monitoring of Asthma
+151,PAT000053,2024-02-17,Systolic BP,172.1,mmHg,False,False,False,False,Routine monitoring of Hypertension
+152,PAT000129,2023-05-09,Generic Health Score,14.76,score,False,False,False,False,Routine monitoring of COPD
+153,PAT000129,2023-06-28,Generic Health Score,94.27,score,True,False,True,False,Routine monitoring of COPD
+154,PAT000125,2023-01-11,HbA1c,10.97,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+155,PAT000496,2023-06-12,Generic Health Score,24.17,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+157,PAT000230,2024-01-30,Systolic BP,131.77,mmHg,True,False,False,False,Routine monitoring of Hypertension
+158,PAT000102,2024-10-17,Generic Health Score,70.61,score,True,False,False,False,Routine monitoring of Cancer
+159,PAT000466,2023-11-06,Generic Health Score,5.18,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+161,PAT000256,2023-05-18,Generic Health Score,7.5,score,False,False,False,False,Routine monitoring of Asthma
+162,PAT000407,2023-02-23,Systolic BP,126.88,mmHg,True,False,True,False,Routine monitoring of Hypertension
+164,PAT000190,2023-01-20,Generic Health Score,68.79,score,True,False,False,False,Routine monitoring of COPD
+166,PAT000442,2023-05-29,Generic Health Score,28.37,score,False,False,False,False,Routine monitoring of Arthritis
+167,PAT000177,2023-07-07,Generic Health Score,43.23,score,False,False,True,False,Routine monitoring of Heart Disease
+169,PAT000416,2024-08-30,Generic Health Score,17.79,score,False,False,False,False,Routine monitoring of Depression
+171,PAT000489,2024-08-17,Generic Health Score,55.09,score,False,False,False,False,Routine monitoring of Heart Disease
+172,PAT000337,2024-07-18,Generic Health Score,16.93,score,False,False,False,False,Routine monitoring of Arthritis
+174,PAT000196,2023-07-16,Generic Health Score,97.02,score,True,False,False,False,Routine monitoring of Heart Disease
+178,PAT000219,2024-05-04,HbA1c,10.37,percent,False,False,True,False,Routine monitoring of Diabetes Type 2
+179,PAT000093,2023-12-27,Generic Health Score,90.38,score,True,False,False,False,Routine monitoring of Asthma
+180,PAT000041,2024-08-15,Generic Health Score,23.53,score,False,False,False,False,Routine monitoring of Heart Disease
+182,PAT000297,2023-03-24,Generic Health Score,65.08,score,True,False,False,False,Routine monitoring of Cancer
+183,PAT000240,2023-02-28,Diastolic BP,60.34,mmHg,True,False,False,False,Routine monitoring of Hypertension
+185,PAT000002,2024-05-05,Generic Health Score,37.5,score,False,False,False,False,Routine monitoring of Asthma
+186,PAT000397,2024-08-02,Diastolic BP,92.93,mmHg,False,False,False,False,Routine monitoring of Hypertension
+187,PAT000205,2023-12-21,Generic Health Score,45.61,score,False,False,False,False,Routine monitoring of Asthma
+189,PAT000065,2023-09-01,Generic Health Score,54.68,score,False,True,False,False,Hospital admission
+190,PAT000038,2024-07-19,Generic Health Score,27.95,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+191,PAT000084,2024-08-19,HbA1c,7.33,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+193,PAT000097,2023-12-02,HbA1c,8.87,percent,False,False,True,False,Routine monitoring of Diabetes Type 2
+195,PAT000107,2023-04-23,Generic Health Score,92.07,score,True,False,False,False,Routine monitoring of Depression
+196,PAT000014,2024-05-24,Generic Health Score,30.86,score,False,False,False,False,Routine monitoring of Asthma
+197,PAT000441,2023-08-23,Diastolic BP,97.82,mmHg,False,False,True,False,Routine monitoring of Hypertension
+199,PAT000172,2023-02-01,Diastolic BP,63.24,mmHg,True,False,False,False,Routine monitoring of Hypertension
+200,PAT000464,2023-05-25,Generic Health Score,23.73,score,False,False,False,False,Routine monitoring of Depression
+201,PAT000250,2023-02-10,Generic Health Score,99.3,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+202,PAT000348,2023-08-10,Generic Health Score,63.33,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+203,PAT000042,2023-03-06,Generic Health Score,88.68,score,True,False,False,False,Routine monitoring of Arthritis
+204,PAT000335,2023-12-28,Generic Health Score,94.45,score,True,False,False,False,Routine monitoring of Asthma
+207,PAT000384,2023-05-23,HbA1c,10.75,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+208,PAT000226,2024-08-18,Generic Health Score,42.31,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+209,PAT000419,2023-03-14,Generic Health Score,8.77,score,False,False,False,False,Routine monitoring of Asthma
+210,PAT000123,2023-01-17,Generic Health Score,99.63,score,True,False,False,False,Routine monitoring of Arthritis
+211,PAT000124,2024-03-18,Generic Health Score,73.2,score,True,False,False,False,Routine monitoring of Asthma
+212,PAT000455,2023-01-27,Generic Health Score,2.68,score,False,False,False,False,Routine monitoring of COPD
+214,PAT000411,2023-09-07,Generic Health Score,70.5,score,True,False,False,False,Routine monitoring of COPD
+216,PAT000048,2023-02-15,Generic Health Score,12.9,score,False,False,False,False,Routine monitoring of Heart Disease
+217,PAT000362,2023-01-25,Generic Health Score,54.4,score,False,False,False,False,Routine monitoring of Depression
+218,PAT000135,2023-03-06,Generic Health Score,42.46,score,False,False,False,False,Routine monitoring of Arthritis
+221,PAT000324,2023-07-08,Generic Health Score,75.95,score,True,False,False,False,Routine monitoring of Cancer
+222,PAT000245,2023-08-03,Generic Health Score,66.47,score,True,False,False,False,Routine monitoring of Depression
+223,PAT000330,2024-05-22,Generic Health Score,25.58,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+224,PAT000067,2023-02-14,Generic Health Score,41.14,score,False,True,True,True,Hospital admission
+225,PAT000432,2023-01-02,Generic Health Score,6.56,score,False,False,True,False,Routine monitoring of Chronic Kidney Disease
+226,PAT000063,2023-12-11,Generic Health Score,36.64,score,False,False,False,False,Routine monitoring of Arthritis
+227,PAT000156,2023-02-18,Diastolic BP,97.99,mmHg,False,False,False,False,Routine monitoring of Hypertension
+228,PAT000066,2024-09-03,Diastolic BP,81.16,mmHg,True,False,False,False,Routine monitoring of Hypertension
+229,PAT000067,2024-05-15,Generic Health Score,37.78,score,False,False,False,False,Routine monitoring of Heart Disease
+230,PAT000410,2024-07-21,Generic Health Score,90.62,score,True,False,False,False,Routine monitoring of COPD
+232,PAT000377,2024-01-15,Generic Health Score,86.48,score,True,False,False,False,Routine monitoring of COPD
+233,PAT000337,2023-05-12,Generic Health Score,78.98,score,True,False,True,False,Routine monitoring of Arthritis
+235,PAT000294,2024-09-21,HbA1c,8.01,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+236,PAT000143,2023-08-19,Generic Health Score,3.88,score,False,False,False,False,Routine monitoring of Asthma
+237,PAT000164,2024-05-28,Generic Health Score,40.99,score,False,False,False,False,Routine monitoring of Heart Disease
+238,PAT000331,2023-08-17,Generic Health Score,28.05,score,False,False,False,False,Routine monitoring of Arthritis
+239,PAT000016,2024-08-15,Generic Health Score,65.73,score,True,False,False,False,Routine monitoring of COPD
+240,PAT000021,2024-10-03,HbA1c,8.99,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+241,PAT000413,2024-06-06,Diastolic BP,90.99,mmHg,False,False,True,False,Routine monitoring of Hypertension
+245,PAT000123,2023-05-24,Generic Health Score,3.3,score,False,False,False,False,Routine monitoring of Cancer
+246,PAT000308,2023-08-30,Generic Health Score,58.35,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+247,PAT000162,2023-02-01,Generic Health Score,94.32,score,True,False,False,False,Routine monitoring of COPD
+248,PAT000216,2023-01-09,Generic Health Score,14.03,score,False,True,False,False,Hospital admission
+249,PAT000394,2023-07-21,Generic Health Score,45.86,score,False,False,False,False,Routine monitoring of Depression
+250,PAT000352,2024-01-03,Generic Health Score,68.24,score,True,False,False,False,Routine monitoring of Asthma
+251,PAT000113,2023-10-01,Generic Health Score,28.24,score,False,False,True,False,Routine monitoring of Depression
+252,PAT000389,2024-04-11,Generic Health Score,46.8,score,False,False,False,False,Routine monitoring of Cancer
+253,PAT000276,2023-06-18,HbA1c,9.04,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+255,PAT000410,2023-02-02,Generic Health Score,74.03,score,True,False,False,False,Routine monitoring of Arthritis
+257,PAT000005,2023-01-23,HbA1c,9.73,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+258,PAT000497,2023-05-08,HbA1c,9.8,percent,False,False,True,False,Routine monitoring of Diabetes Type 2
+260,PAT000188,2024-07-04,Generic Health Score,69.29,score,True,False,False,False,Routine monitoring of Arthritis
+261,PAT000483,2023-11-15,Generic Health Score,55.2,score,False,False,True,False,Routine monitoring of Asthma
+262,PAT000215,2023-10-07,Generic Health Score,14.89,score,False,False,False,False,Routine monitoring of COPD
+263,PAT000154,2023-03-02,Generic Health Score,69.57,score,True,False,False,False,Routine monitoring of Depression
+264,PAT000043,2023-01-17,Generic Health Score,97.97,score,True,False,False,False,Routine monitoring of Depression
+265,PAT000008,2023-09-06,Generic Health Score,15.7,score,False,False,True,False,Routine monitoring of Depression
+266,PAT000147,2023-08-18,Generic Health Score,78.58,score,True,True,False,True,Hospital admission
+267,PAT000193,2024-06-26,Diastolic BP,92.86,mmHg,False,False,False,False,Routine monitoring of Hypertension
+268,PAT000348,2023-08-07,Systolic BP,128.25,mmHg,True,False,False,False,Routine monitoring of Hypertension
+269,PAT000052,2024-03-28,Generic Health Score,62.43,score,True,False,False,False,Routine monitoring of Arthritis
+270,PAT000303,2023-09-25,Generic Health Score,40.39,score,False,False,False,False,Routine monitoring of Arthritis
+271,PAT000012,2024-06-24,Generic Health Score,12.12,score,False,False,False,False,Routine monitoring of Cancer
+273,PAT000048,2023-10-23,Generic Health Score,24.51,score,False,False,False,False,Routine monitoring of Cancer
+274,PAT000473,2024-01-24,Generic Health Score,81.56,score,True,False,False,False,Routine monitoring of Depression
+275,PAT000086,2024-01-12,Generic Health Score,59.47,score,False,False,False,False,Routine monitoring of Depression
+276,PAT000012,2023-10-05,Generic Health Score,24.2,score,False,False,False,False,Routine monitoring of Depression
+278,PAT000432,2023-12-29,Generic Health Score,88.83,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+279,PAT000015,2023-12-05,Generic Health Score,21.0,score,False,False,True,False,Routine monitoring of Cancer
+281,PAT000344,2023-07-30,Generic Health Score,12.35,score,False,False,False,False,Routine monitoring of Depression
+283,PAT000035,2024-08-29,Generic Health Score,83.6,score,True,False,False,False,Routine monitoring of Cancer
+284,PAT000015,2023-01-12,Generic Health Score,48.88,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+285,PAT000299,2023-02-24,Generic Health Score,78.41,score,True,False,False,False,Routine monitoring of Depression
+287,PAT000346,2023-09-29,Generic Health Score,16.4,score,False,False,False,False,Routine monitoring of Heart Disease
+288,PAT000225,2024-01-10,HbA1c,9.99,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+289,PAT000162,2023-05-03,Generic Health Score,12.37,score,False,False,False,False,Routine monitoring of COPD
+290,PAT000161,2023-10-04,HbA1c,9.54,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+291,PAT000274,2023-12-04,Generic Health Score,31.46,score,False,False,False,False,Routine monitoring of COPD
+292,PAT000450,2024-07-02,Generic Health Score,97.12,score,True,False,False,False,Routine monitoring of COPD
+294,PAT000320,2023-03-03,Generic Health Score,53.39,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+295,PAT000419,2023-02-02,Generic Health Score,18.3,score,False,False,False,False,Routine monitoring of Asthma
+297,PAT000190,2023-12-23,Generic Health Score,51.12,score,False,False,False,False,Routine monitoring of COPD
+298,PAT000378,2023-12-08,Generic Health Score,87.59,score,True,False,False,False,Routine monitoring of Depression
+300,PAT000015,2023-11-20,Generic Health Score,4.56,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+301,PAT000046,2023-08-05,Generic Health Score,36.07,score,False,False,False,False,Routine monitoring of Cancer
+303,PAT000068,2023-07-05,Generic Health Score,28.05,score,False,False,False,False,Routine monitoring of Heart Disease
+305,PAT000130,2023-10-08,Diastolic BP,73.23,mmHg,True,False,True,False,Routine monitoring of Hypertension
+306,PAT000219,2023-02-24,Generic Health Score,4.88,score,False,True,False,False,Hospital admission
+307,PAT000474,2024-02-04,Diastolic BP,87.32,mmHg,True,False,False,False,Routine monitoring of Hypertension
+308,PAT000235,2024-01-09,Generic Health Score,80.23,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+309,PAT000403,2023-10-25,Diastolic BP,61.03,mmHg,True,False,False,False,Routine monitoring of Hypertension
+310,PAT000454,2023-01-25,Generic Health Score,46.78,score,False,False,False,False,Routine monitoring of Depression
+311,PAT000182,2024-09-09,Generic Health Score,43.51,score,False,False,False,False,Routine monitoring of Cancer
+312,PAT000294,2023-08-16,Generic Health Score,14.13,score,False,False,False,False,Routine monitoring of Depression
+313,PAT000016,2024-07-31,Generic Health Score,14.33,score,False,False,False,False,Routine monitoring of COPD
+314,PAT000481,2024-05-03,Generic Health Score,29.66,score,False,False,False,False,Routine monitoring of Depression
+315,PAT000030,2023-05-15,Generic Health Score,37.17,score,False,False,False,False,Routine monitoring of Depression
+316,PAT000349,2023-09-10,HbA1c,9.21,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+317,PAT000133,2023-06-08,Generic Health Score,45.99,score,False,False,False,False,Routine monitoring of Depression
+318,PAT000474,2024-03-13,Systolic BP,165.05,mmHg,False,False,False,False,Routine monitoring of Hypertension
+319,PAT000292,2023-09-26,Generic Health Score,33.61,score,False,False,False,False,Routine monitoring of Cancer
+320,PAT000384,2024-09-30,HbA1c,7.45,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+321,PAT000060,2024-04-04,Generic Health Score,72.51,score,True,False,False,False,Routine monitoring of Arthritis
+322,PAT000448,2023-05-28,Generic Health Score,43.94,score,False,False,False,False,Routine monitoring of COPD
+324,PAT000075,2023-01-25,Generic Health Score,16.14,score,False,False,False,False,Routine monitoring of Depression
+325,PAT000442,2023-05-13,Generic Health Score,47.58,score,False,False,False,False,Routine monitoring of Depression
+326,PAT000418,2023-02-01,Generic Health Score,76.64,score,True,False,True,False,Routine monitoring of COPD
+327,PAT000373,2023-12-11,Generic Health Score,66.38,score,True,False,False,False,Routine monitoring of Arthritis
+329,PAT000119,2023-05-06,Generic Health Score,96.48,score,True,False,False,False,Routine monitoring of Asthma
+330,PAT000363,2024-06-28,Generic Health Score,71.85,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+332,PAT000150,2024-08-24,Generic Health Score,35.65,score,False,False,False,False,Routine monitoring of COPD
+333,PAT000368,2024-03-28,Generic Health Score,77.98,score,True,False,False,False,Routine monitoring of Depression
+334,PAT000407,2023-07-06,Systolic BP,153.75,mmHg,False,False,False,False,Routine monitoring of Hypertension
+336,PAT000386,2024-10-16,Generic Health Score,99.48,score,True,False,False,False,Routine monitoring of Arthritis
+339,PAT000226,2024-09-14,Generic Health Score,41.82,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+341,PAT000491,2023-05-03,Generic Health Score,4.11,score,False,False,True,False,Routine monitoring of Cancer
+342,PAT000226,2023-03-11,Generic Health Score,25.75,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+343,PAT000489,2024-08-05,Generic Health Score,66.65,score,True,False,False,False,Routine monitoring of Heart Disease
+344,PAT000426,2023-08-10,Generic Health Score,87.46,score,True,True,False,False,Hospital admission
+345,PAT000058,2023-12-31,HbA1c,6.5,percent,True,False,False,False,Routine monitoring of Diabetes Type 2
+346,PAT000034,2024-04-09,HbA1c,6.72,percent,True,False,False,False,Routine monitoring of Diabetes Type 2
+347,PAT000186,2024-05-02,Generic Health Score,62.27,score,True,False,False,False,Routine monitoring of Asthma
+349,PAT000425,2023-04-18,Generic Health Score,98.24,score,True,False,False,False,Routine monitoring of Arthritis
+352,PAT000141,2023-11-15,Generic Health Score,51.72,score,False,True,False,True,Hospital admission
+353,PAT000354,2024-01-18,Generic Health Score,60.65,score,True,False,False,False,Routine monitoring of Cancer
+355,PAT000077,2024-07-11,Generic Health Score,71.62,score,True,True,True,True,Hospital admission
+356,PAT000015,2024-10-05,Generic Health Score,47.76,score,False,False,False,False,Routine monitoring of Cancer
+357,PAT000063,2023-12-22,Generic Health Score,18.0,score,False,False,False,False,Routine monitoring of Arthritis
+359,PAT000292,2023-02-08,Generic Health Score,13.14,score,False,False,False,False,Routine monitoring of Cancer
+360,PAT000416,2023-12-26,Generic Health Score,11.5,score,False,False,False,False,Routine monitoring of Arthritis
+361,PAT000016,2023-06-21,Generic Health Score,19.66,score,False,False,False,False,Routine monitoring of COPD
+362,PAT000276,2024-03-20,Generic Health Score,86.37,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+363,PAT000035,2023-12-11,Systolic BP,121.85,mmHg,True,False,False,False,Routine monitoring of Hypertension
+368,PAT000025,2024-06-09,Generic Health Score,62.53,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+369,PAT000265,2023-11-29,Generic Health Score,34.07,score,False,False,False,False,Routine monitoring of Cancer
+374,PAT000386,2023-11-07,Generic Health Score,33.53,score,False,False,False,False,Routine monitoring of Arthritis
+375,PAT000225,2023-09-12,HbA1c,7.65,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+376,PAT000066,2023-07-02,Generic Health Score,50.17,score,False,False,True,False,Routine monitoring of Cancer
+378,PAT000064,2023-05-18,Generic Health Score,3.94,score,False,False,False,False,Routine monitoring of Arthritis
+380,PAT000284,2023-11-28,Generic Health Score,91.33,score,True,False,False,False,Routine monitoring of COPD
+382,PAT000206,2023-04-19,Generic Health Score,48.7,score,False,False,False,False,Routine monitoring of Cancer
+383,PAT000476,2024-09-11,HbA1c,10.28,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+384,PAT000055,2024-01-22,Generic Health Score,44.91,score,False,False,False,False,Routine monitoring of Asthma
+385,PAT000458,2024-07-31,Generic Health Score,51.07,score,False,False,False,False,Routine monitoring of Depression
+386,PAT000460,2024-06-29,Generic Health Score,31.47,score,False,False,True,False,Routine monitoring of Asthma
+388,PAT000045,2024-02-09,HbA1c,9.05,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+389,PAT000078,2023-10-24,Systolic BP,145.28,mmHg,False,False,False,False,Routine monitoring of Hypertension
+390,PAT000231,2024-09-17,Generic Health Score,89.28,score,True,False,False,False,Routine monitoring of Cancer
+391,PAT000038,2023-10-13,Generic Health Score,57.5,score,False,False,True,False,Routine monitoring of Chronic Kidney Disease
+392,PAT000380,2023-12-31,Generic Health Score,67.58,score,True,False,False,False,Routine monitoring of Arthritis
+393,PAT000475,2023-09-10,Generic Health Score,98.66,score,True,False,True,False,Routine monitoring of Heart Disease
+394,PAT000226,2023-10-27,Generic Health Score,3.93,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+395,PAT000177,2024-06-05,Generic Health Score,83.8,score,True,False,False,False,Routine monitoring of COPD
+396,PAT000092,2024-08-26,Generic Health Score,13.96,score,False,True,False,False,Hospital admission
+398,PAT000113,2024-04-25,Generic Health Score,95.28,score,True,False,False,False,Routine monitoring of Asthma
+399,PAT000061,2024-01-08,Generic Health Score,38.94,score,False,False,False,False,Routine monitoring of Heart Disease
+400,PAT000038,2023-09-13,Generic Health Score,0.49,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+402,PAT000260,2024-08-24,Generic Health Score,11.51,score,False,False,False,False,Routine monitoring of COPD
+403,PAT000093,2024-02-02,Diastolic BP,60.99,mmHg,True,False,False,False,Routine monitoring of Hypertension
+404,PAT000438,2023-12-08,Diastolic BP,100.56,mmHg,False,False,False,False,Routine monitoring of Hypertension
+407,PAT000489,2023-02-01,Generic Health Score,20.22,score,False,False,True,False,Routine monitoring of Heart Disease
+410,PAT000126,2023-12-13,Generic Health Score,65.42,score,True,False,False,False,Routine monitoring of Depression
+411,PAT000223,2024-09-23,Generic Health Score,89.0,score,True,False,False,False,Routine monitoring of Depression
+412,PAT000444,2023-01-29,Generic Health Score,73.64,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+414,PAT000256,2024-01-22,Generic Health Score,9.93,score,False,False,False,False,Routine monitoring of Asthma
+415,PAT000447,2023-02-02,Generic Health Score,99.29,score,True,False,False,False,Routine monitoring of Asthma
+416,PAT000041,2023-11-13,Generic Health Score,89.17,score,True,False,False,False,Routine monitoring of Heart Disease
+417,PAT000225,2024-10-14,HbA1c,10.04,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+420,PAT000235,2023-07-10,Generic Health Score,87.5,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+421,PAT000363,2023-11-05,Generic Health Score,83.24,score,True,False,False,False,Routine monitoring of Heart Disease
+422,PAT000192,2024-03-23,Generic Health Score,42.91,score,False,False,False,False,Routine monitoring of Heart Disease
+425,PAT000256,2023-03-10,Generic Health Score,27.41,score,False,False,False,False,Routine monitoring of Asthma
+427,PAT000322,2023-09-14,Generic Health Score,10.88,score,False,False,False,False,Routine monitoring of Asthma
+428,PAT000241,2024-03-04,Generic Health Score,20.72,score,False,False,False,False,Routine monitoring of Asthma
+429,PAT000043,2023-05-20,Generic Health Score,20.5,score,False,False,False,False,Routine monitoring of Depression
+430,PAT000428,2023-05-06,Generic Health Score,31.4,score,False,False,True,False,Routine monitoring of Heart Disease
+432,PAT000421,2023-08-05,Generic Health Score,86.12,score,True,False,False,False,Routine monitoring of Heart Disease
+433,PAT000149,2024-06-07,Generic Health Score,25.86,score,False,False,False,False,Routine monitoring of Cancer
+434,PAT000473,2023-03-14,Diastolic BP,101.5,mmHg,False,False,True,False,Routine monitoring of Hypertension
+435,PAT000487,2024-01-24,Generic Health Score,39.06,score,False,False,False,False,Routine monitoring of Depression
+436,PAT000302,2024-08-13,HbA1c,5.96,percent,True,False,False,False,Routine monitoring of Diabetes Type 2
+437,PAT000379,2024-01-15,Generic Health Score,44.02,score,False,False,False,False,Routine monitoring of Arthritis
+438,PAT000420,2024-02-14,Generic Health Score,93.22,score,True,False,False,False,Routine monitoring of COPD
+440,PAT000206,2024-05-07,HbA1c,10.85,percent,False,True,False,True,Hospital admission
+441,PAT000344,2024-10-18,Generic Health Score,13.97,score,False,False,False,False,Routine monitoring of Depression
+442,PAT000165,2023-03-14,Generic Health Score,49.1,score,False,True,False,False,Hospital admission
+444,PAT000271,2024-08-30,Diastolic BP,109.8,mmHg,False,False,False,False,Routine monitoring of Hypertension
+446,PAT000073,2023-01-06,Generic Health Score,43.11,score,False,False,False,False,Routine monitoring of COPD
+448,PAT000021,2024-09-13,Generic Health Score,17.02,score,False,False,False,False,Routine monitoring of Cancer
+449,PAT000348,2024-10-22,Generic Health Score,52.62,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+451,PAT000195,2023-05-24,Generic Health Score,30.53,score,False,False,False,False,Routine monitoring of Depression
+452,PAT000300,2023-09-09,Generic Health Score,16.22,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+453,PAT000029,2023-04-02,HbA1c,8.49,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+454,PAT000460,2023-09-05,Systolic BP,172.78,mmHg,False,False,True,False,Routine monitoring of Hypertension
+455,PAT000445,2023-01-22,Generic Health Score,40.05,score,False,False,False,False,Routine monitoring of Asthma
+456,PAT000176,2023-11-24,HbA1c,7.54,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+457,PAT000292,2023-04-17,Generic Health Score,34.36,score,False,False,False,False,Routine monitoring of Cancer
+458,PAT000235,2023-12-21,Generic Health Score,45.48,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+459,PAT000038,2024-08-08,Generic Health Score,87.97,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+461,PAT000474,2023-09-05,Diastolic BP,77.45,mmHg,True,False,False,False,Routine monitoring of Hypertension
+463,PAT000222,2023-07-28,Generic Health Score,80.79,score,True,False,False,False,Routine monitoring of Heart Disease
+464,PAT000182,2023-09-14,HbA1c,5.88,percent,True,False,False,False,Routine monitoring of Diabetes Type 2
+465,PAT000168,2024-02-01,Generic Health Score,90.4,score,True,False,False,False,Routine monitoring of Asthma
+466,PAT000384,2023-04-24,Generic Health Score,77.49,score,True,False,False,False,Routine monitoring of COPD
+468,PAT000441,2024-09-09,Diastolic BP,91.69,mmHg,False,False,False,False,Routine monitoring of Hypertension
+469,PAT000304,2024-02-07,Generic Health Score,80.17,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+470,PAT000071,2024-06-21,Generic Health Score,86.0,score,True,False,False,False,Routine monitoring of Depression
+471,PAT000303,2023-07-15,Generic Health Score,43.41,score,False,False,False,False,Routine monitoring of Arthritis
+472,PAT000454,2023-04-03,Generic Health Score,81.27,score,True,True,False,False,Hospital admission
+473,PAT000435,2023-03-20,Generic Health Score,60.67,score,True,True,False,False,Hospital admission
+476,PAT000380,2023-01-10,Generic Health Score,18.79,score,False,False,False,False,Routine monitoring of Arthritis
+477,PAT000052,2023-05-08,Generic Health Score,77.58,score,True,False,False,False,Routine monitoring of Arthritis
+480,PAT000325,2023-12-27,Generic Health Score,73.1,score,True,False,False,False,Routine monitoring of Heart Disease
+481,PAT000418,2024-03-03,Generic Health Score,68.86,score,True,False,True,False,Routine monitoring of COPD
+483,PAT000218,2023-08-11,Generic Health Score,63.22,score,True,False,False,False,Routine monitoring of Arthritis
+484,PAT000348,2023-02-07,Generic Health Score,52.19,score,False,False,False,False,Routine monitoring of Arthritis
+485,PAT000197,2023-11-27,HbA1c,6.82,percent,True,False,False,False,Routine monitoring of Diabetes Type 2
+486,PAT000008,2023-02-24,Generic Health Score,64.32,score,True,False,False,False,Routine monitoring of Depression
+487,PAT000305,2023-03-09,Generic Health Score,67.26,score,True,False,True,False,Routine monitoring of COPD
+488,PAT000453,2024-06-25,Diastolic BP,69.48,mmHg,True,False,True,False,Routine monitoring of Hypertension
+491,PAT000008,2023-09-10,Generic Health Score,94.17,score,True,False,False,False,Routine monitoring of Depression
+494,PAT000452,2023-01-26,Generic Health Score,13.97,score,False,False,False,False,Routine monitoring of Heart Disease
+495,PAT000404,2023-03-30,HbA1c,5.63,percent,True,False,False,False,Routine monitoring of Diabetes Type 2
+497,PAT000343,2023-08-30,Generic Health Score,67.77,score,True,False,False,False,Routine monitoring of Arthritis
+498,PAT000476,2024-05-15,Diastolic BP,91.48,mmHg,False,False,False,False,Routine monitoring of Hypertension
+499,PAT000176,2024-03-27,Generic Health Score,39.78,score,False,False,False,False,Routine monitoring of Asthma
+502,PAT000116,2023-11-25,Generic Health Score,31.0,score,False,False,False,False,Routine monitoring of Arthritis
+503,PAT000481,2023-07-04,Generic Health Score,90.91,score,True,False,True,False,Routine monitoring of Depression
+504,PAT000457,2024-08-17,Generic Health Score,21.72,score,False,False,False,False,Routine monitoring of Heart Disease
+505,PAT000066,2023-07-03,Generic Health Score,46.27,score,False,True,False,True,Hospital admission
+507,PAT000479,2023-04-11,Generic Health Score,20.77,score,False,False,False,False,Routine monitoring of Depression
+508,PAT000326,2024-08-06,Generic Health Score,5.05,score,False,False,False,False,Routine monitoring of COPD
+509,PAT000380,2024-05-31,Generic Health Score,18.09,score,False,False,False,False,Routine monitoring of Arthritis
+510,PAT000097,2024-08-01,HbA1c,5.88,percent,True,False,False,False,Routine monitoring of Diabetes Type 2
+514,PAT000231,2024-09-06,Generic Health Score,10.96,score,False,False,False,False,Routine monitoring of Depression
+515,PAT000125,2023-11-19,HbA1c,8.04,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+516,PAT000411,2023-03-28,Generic Health Score,78.98,score,True,False,False,False,Routine monitoring of COPD
+517,PAT000096,2023-02-04,Diastolic BP,102.82,mmHg,False,False,False,False,Routine monitoring of Hypertension
+518,PAT000046,2023-01-04,Generic Health Score,71.71,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+519,PAT000129,2024-02-06,Generic Health Score,26.7,score,False,False,False,False,Routine monitoring of COPD
+520,PAT000384,2024-03-04,Generic Health Score,58.82,score,False,False,False,False,Routine monitoring of COPD
+521,PAT000390,2023-01-08,Generic Health Score,63.15,score,True,False,False,False,Routine monitoring of Cancer
+524,PAT000491,2024-02-12,Generic Health Score,71.78,score,True,False,False,False,Routine monitoring of Cancer
+526,PAT000025,2024-07-12,Generic Health Score,31.96,score,False,False,True,False,Routine monitoring of Chronic Kidney Disease
+527,PAT000469,2023-07-12,HbA1c,8.47,percent,False,False,True,False,Routine monitoring of Diabetes Type 2
+529,PAT000302,2023-03-03,HbA1c,9.16,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+530,PAT000176,2024-10-22,HbA1c,10.77,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+531,PAT000146,2024-01-14,Generic Health Score,55.15,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+532,PAT000337,2024-04-18,Generic Health Score,65.42,score,True,False,False,False,Routine monitoring of Depression
+533,PAT000216,2023-08-14,Generic Health Score,18.38,score,False,False,False,False,Routine monitoring of Cancer
+535,PAT000404,2024-06-25,Diastolic BP,106.91,mmHg,False,False,False,False,Routine monitoring of Hypertension
+536,PAT000384,2023-07-25,HbA1c,7.33,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+537,PAT000161,2024-06-11,Generic Health Score,36.65,score,False,False,False,False,Routine monitoring of COPD
+538,PAT000256,2024-08-05,Generic Health Score,67.46,score,True,False,False,False,Routine monitoring of Asthma
+540,PAT000468,2023-12-02,Diastolic BP,60.63,mmHg,True,False,False,False,Routine monitoring of Hypertension
+541,PAT000394,2023-08-13,HbA1c,7.96,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+542,PAT000432,2023-10-06,Generic Health Score,51.58,score,False,False,True,False,Routine monitoring of Chronic Kidney Disease
+543,PAT000289,2023-07-08,Generic Health Score,97.08,score,True,False,True,False,Routine monitoring of Arthritis
+546,PAT000181,2024-08-24,Generic Health Score,63.39,score,True,False,False,False,Routine monitoring of COPD
+548,PAT000067,2024-05-11,Generic Health Score,39.65,score,False,True,True,True,Hospital admission
+549,PAT000220,2023-08-08,Generic Health Score,5.74,score,False,False,False,False,Routine monitoring of Cancer
+550,PAT000280,2023-08-14,Generic Health Score,79.01,score,True,False,False,False,Routine monitoring of Arthritis
+551,PAT000074,2023-01-17,Generic Health Score,61.99,score,True,False,False,False,Routine monitoring of Cancer
+552,PAT000077,2023-07-14,Generic Health Score,60.61,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+553,PAT000017,2023-11-09,Generic Health Score,56.78,score,False,False,False,False,Routine monitoring of Cancer
+554,PAT000014,2024-03-18,Generic Health Score,67.69,score,True,False,False,False,Routine monitoring of Asthma
+555,PAT000102,2024-07-12,Generic Health Score,46.78,score,False,False,False,False,Routine monitoring of Cancer
+556,PAT000337,2024-05-25,Generic Health Score,40.29,score,False,False,True,False,Routine monitoring of Depression
+557,PAT000487,2024-06-01,Generic Health Score,15.58,score,False,False,False,False,Routine monitoring of Depression
+558,PAT000201,2024-09-14,Generic Health Score,30.86,score,False,False,False,False,Routine monitoring of Depression
+559,PAT000351,2024-08-01,Generic Health Score,63.38,score,True,False,False,False,Routine monitoring of Arthritis
+560,PAT000082,2023-01-17,Generic Health Score,52.94,score,False,False,False,False,Routine monitoring of Asthma
+561,PAT000404,2023-06-19,Diastolic BP,99.64,mmHg,False,False,False,False,Routine monitoring of Hypertension
+563,PAT000075,2023-05-27,Generic Health Score,32.74,score,False,False,False,False,Routine monitoring of Depression
+564,PAT000126,2024-02-27,Generic Health Score,92.18,score,True,False,False,False,Routine monitoring of Depression
+565,PAT000085,2023-02-26,Generic Health Score,72.77,score,True,False,False,False,Routine monitoring of Heart Disease
+566,PAT000400,2023-09-17,Generic Health Score,63.8,score,True,False,False,False,Routine monitoring of Arthritis
+567,PAT000214,2023-04-18,Generic Health Score,4.6,score,False,False,False,False,Routine monitoring of Heart Disease
+568,PAT000307,2023-03-31,Generic Health Score,54.68,score,False,False,False,False,Routine monitoring of Arthritis
+569,PAT000203,2024-05-29,Generic Health Score,81.38,score,True,False,False,False,Routine monitoring of Heart Disease
+570,PAT000267,2024-09-22,Systolic BP,129.03,mmHg,True,False,False,False,Routine monitoring of Hypertension
+573,PAT000010,2024-09-29,Generic Health Score,36.02,score,False,False,False,False,Routine monitoring of Arthritis
+574,PAT000363,2024-03-03,Generic Health Score,80.0,score,True,False,False,False,Routine monitoring of Heart Disease
+575,PAT000025,2023-08-29,Generic Health Score,86.88,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+576,PAT000063,2024-08-16,Generic Health Score,74.12,score,True,False,False,False,Routine monitoring of Arthritis
+577,PAT000035,2024-10-22,Generic Health Score,83.26,score,True,False,False,False,Routine monitoring of Cancer
+578,PAT000253,2023-09-11,Generic Health Score,63.16,score,True,False,False,False,Routine monitoring of Arthritis
+579,PAT000047,2023-06-13,Systolic BP,115.37,mmHg,True,False,False,False,Routine monitoring of Hypertension
+580,PAT000188,2023-02-01,Generic Health Score,0.59,score,False,False,False,False,Routine monitoring of Depression
+581,PAT000187,2023-08-10,Generic Health Score,7.32,score,False,False,False,False,Routine monitoring of COPD
+582,PAT000203,2023-03-10,Generic Health Score,29.11,score,False,True,False,True,Hospital admission
+583,PAT000249,2023-07-07,Generic Health Score,24.44,score,False,False,False,False,Routine monitoring of Arthritis
+585,PAT000096,2023-04-26,Generic Health Score,18.29,score,False,False,True,False,Routine monitoring of COPD
+586,PAT000435,2023-04-11,Generic Health Score,66.31,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+587,PAT000205,2023-01-08,Systolic BP,158.32,mmHg,False,False,False,False,Routine monitoring of Hypertension
+589,PAT000384,2024-04-19,Generic Health Score,37.62,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+590,PAT000109,2023-10-29,Generic Health Score,84.99,score,True,False,False,False,Routine monitoring of Arthritis
+592,PAT000402,2023-04-27,Diastolic BP,105.66,mmHg,False,False,False,False,Routine monitoring of Hypertension
+593,PAT000156,2024-09-25,Systolic BP,117.95,mmHg,True,False,True,False,Routine monitoring of Hypertension
+595,PAT000354,2023-01-12,Generic Health Score,13.34,score,False,False,False,False,Routine monitoring of Cancer
+596,PAT000464,2023-09-18,Generic Health Score,5.32,score,False,False,False,False,Routine monitoring of Depression
+599,PAT000267,2024-07-12,Generic Health Score,93.31,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+600,PAT000291,2023-07-03,Generic Health Score,83.74,score,True,False,False,False,Routine monitoring of Heart Disease
+601,PAT000349,2023-01-26,Generic Health Score,37.47,score,False,False,False,False,Routine monitoring of Heart Disease
+602,PAT000092,2023-03-19,Generic Health Score,54.64,score,False,False,False,False,Routine monitoring of COPD
+604,PAT000096,2024-01-29,Generic Health Score,16.02,score,False,False,False,False,Routine monitoring of Heart Disease
+605,PAT000453,2023-04-01,Systolic BP,117.82,mmHg,True,False,False,False,Routine monitoring of Hypertension
+606,PAT000372,2023-06-19,Generic Health Score,52.91,score,False,False,False,False,Routine monitoring of Cancer
+609,PAT000253,2023-01-28,Generic Health Score,10.15,score,False,False,False,False,Routine monitoring of Arthritis
+610,PAT000259,2023-04-26,Generic Health Score,80.32,score,True,False,False,False,Routine monitoring of Asthma
+611,PAT000425,2023-05-19,Generic Health Score,95.31,score,True,True,False,True,Hospital admission
+612,PAT000260,2023-09-20,Generic Health Score,75.4,score,True,False,False,False,Routine monitoring of COPD
+614,PAT000088,2023-02-11,Generic Health Score,61.48,score,True,False,False,False,Routine monitoring of Cancer
+617,PAT000483,2023-08-02,HbA1c,9.02,percent,False,True,False,True,Hospital admission
+619,PAT000102,2024-09-14,Generic Health Score,52.19,score,False,False,True,False,Routine monitoring of Cancer
+620,PAT000176,2024-04-03,Generic Health Score,32.24,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+621,PAT000257,2023-06-17,Diastolic BP,80.64,mmHg,True,False,True,False,Routine monitoring of Hypertension
+623,PAT000255,2024-03-22,Generic Health Score,45.21,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+624,PAT000287,2023-01-25,HbA1c,9.08,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+625,PAT000426,2023-12-14,Generic Health Score,93.38,score,True,False,False,False,Routine monitoring of Depression
+626,PAT000459,2023-03-28,Generic Health Score,49.76,score,False,False,False,False,Routine monitoring of COPD
+628,PAT000305,2023-09-06,Generic Health Score,92.98,score,True,False,False,False,Routine monitoring of COPD
+629,PAT000014,2024-07-14,Generic Health Score,90.78,score,True,False,False,False,Routine monitoring of Asthma
+630,PAT000047,2023-03-06,Systolic BP,127.89,mmHg,True,False,False,False,Routine monitoring of Hypertension
+631,PAT000197,2023-03-16,HbA1c,10.37,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+632,PAT000092,2023-02-12,Generic Health Score,40.12,score,False,True,False,False,Hospital admission
+633,PAT000426,2024-05-01,Generic Health Score,80.2,score,True,False,False,False,Routine monitoring of Arthritis
+634,PAT000343,2023-10-06,Generic Health Score,54.08,score,False,False,False,False,Routine monitoring of Cancer
+635,PAT000291,2024-06-06,Generic Health Score,55.62,score,False,False,False,False,Routine monitoring of Heart Disease
+636,PAT000046,2023-09-18,Generic Health Score,82.95,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+638,PAT000158,2023-11-01,Generic Health Score,54.3,score,False,False,False,False,Routine monitoring of Depression
+639,PAT000337,2023-05-04,Generic Health Score,57.75,score,False,False,True,False,Routine monitoring of COPD
+640,PAT000386,2023-12-10,Generic Health Score,69.87,score,True,False,False,False,Routine monitoring of Asthma
+641,PAT000238,2024-03-02,Generic Health Score,90.21,score,True,False,False,False,Routine monitoring of Asthma
+642,PAT000138,2023-01-30,HbA1c,6.03,percent,True,True,False,True,Hospital admission
+644,PAT000157,2023-03-18,Generic Health Score,93.2,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+645,PAT000389,2023-05-13,Generic Health Score,88.43,score,True,False,False,False,Routine monitoring of Cancer
+646,PAT000129,2023-08-24,Generic Health Score,30.53,score,False,False,False,False,Routine monitoring of COPD
+648,PAT000337,2023-11-27,Generic Health Score,86.2,score,True,False,True,False,Routine monitoring of Arthritis
+650,PAT000181,2024-06-28,Generic Health Score,26.78,score,False,False,False,False,Routine monitoring of COPD
+651,PAT000121,2024-05-29,Generic Health Score,49.89,score,False,False,False,False,Routine monitoring of Heart Disease
+652,PAT000318,2023-08-09,Generic Health Score,62.86,score,True,False,False,False,Routine monitoring of Arthritis
+653,PAT000351,2023-06-17,Generic Health Score,70.0,score,True,False,False,False,Routine monitoring of Arthritis
+654,PAT000314,2024-08-12,Generic Health Score,50.3,score,False,False,False,False,Routine monitoring of Arthritis
+655,PAT000311,2024-01-29,Generic Health Score,28.62,score,False,False,False,False,Routine monitoring of Asthma
+658,PAT000300,2023-11-23,Generic Health Score,72.28,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+659,PAT000068,2023-09-03,Systolic BP,148.72,mmHg,False,False,False,False,Routine monitoring of Hypertension
+660,PAT000208,2023-06-09,Generic Health Score,47.33,score,False,False,False,False,Routine monitoring of Asthma
+661,PAT000116,2023-11-16,Generic Health Score,89.5,score,True,False,False,False,Routine monitoring of COPD
+662,PAT000029,2024-02-25,Generic Health Score,42.41,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+663,PAT000060,2023-05-17,Generic Health Score,9.19,score,False,False,False,False,Routine monitoring of Depression
+664,PAT000452,2023-07-01,Generic Health Score,97.23,score,True,False,False,False,Routine monitoring of COPD
+665,PAT000410,2023-07-06,Generic Health Score,88.69,score,True,False,False,False,Routine monitoring of COPD
+666,PAT000146,2023-09-30,Generic Health Score,36.38,score,False,False,True,False,Routine monitoring of Chronic Kidney Disease
+668,PAT000453,2023-07-28,Diastolic BP,103.56,mmHg,False,False,True,False,Routine monitoring of Hypertension
+669,PAT000054,2023-12-14,Diastolic BP,104.47,mmHg,False,False,False,False,Routine monitoring of Hypertension
+670,PAT000171,2024-10-18,Diastolic BP,68.34,mmHg,True,False,False,False,Routine monitoring of Hypertension
+671,PAT000273,2023-07-03,Generic Health Score,85.63,score,True,False,False,False,Routine monitoring of Asthma
+672,PAT000259,2024-01-11,Generic Health Score,7.46,score,False,False,False,False,Routine monitoring of Asthma
+673,PAT000466,2023-10-07,Generic Health Score,75.24,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+674,PAT000129,2023-10-23,Generic Health Score,17.8,score,False,False,False,False,Routine monitoring of COPD
+675,PAT000227,2023-09-17,Generic Health Score,44.09,score,False,False,False,False,Routine monitoring of Arthritis
+679,PAT000271,2024-01-19,Systolic BP,135.21,mmHg,True,False,True,False,Routine monitoring of Hypertension
+680,PAT000162,2023-09-25,Generic Health Score,36.86,score,False,False,True,False,Routine monitoring of COPD
+681,PAT000271,2023-10-12,Diastolic BP,104.17,mmHg,False,False,False,False,Routine monitoring of Hypertension
+682,PAT000121,2023-12-14,Generic Health Score,95.79,score,True,False,False,False,Routine monitoring of Heart Disease
+685,PAT000379,2023-03-20,Generic Health Score,2.57,score,False,False,False,False,Routine monitoring of COPD
+686,PAT000208,2023-09-02,Generic Health Score,74.28,score,True,False,False,False,Routine monitoring of Asthma
+687,PAT000197,2023-11-12,HbA1c,6.63,percent,True,True,False,True,Hospital admission
+688,PAT000138,2023-01-14,HbA1c,7.84,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+689,PAT000059,2023-01-28,Generic Health Score,37.76,score,False,False,False,False,Routine monitoring of Arthritis
+690,PAT000125,2023-11-13,HbA1c,8.84,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+691,PAT000440,2024-06-15,Generic Health Score,91.29,score,True,False,False,False,Routine monitoring of COPD
+692,PAT000019,2023-12-13,HbA1c,5.55,percent,True,True,False,False,Hospital admission
+694,PAT000298,2023-04-15,Generic Health Score,10.75,score,False,False,True,False,Routine monitoring of Asthma
+695,PAT000373,2023-03-25,Generic Health Score,41.53,score,False,True,False,True,Hospital admission
+698,PAT000085,2024-06-07,Generic Health Score,96.19,score,True,False,True,False,Routine monitoring of Heart Disease
+699,PAT000089,2024-07-21,Generic Health Score,39.11,score,False,True,False,False,Hospital admission
+700,PAT000152,2024-01-16,Generic Health Score,3.67,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+701,PAT000195,2024-06-01,Generic Health Score,87.51,score,True,False,False,False,Routine monitoring of Depression
+702,PAT000332,2023-10-20,Generic Health Score,8.48,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+703,PAT000201,2024-10-19,Generic Health Score,47.57,score,False,False,False,False,Routine monitoring of Depression
+704,PAT000362,2024-03-09,Generic Health Score,6.77,score,False,False,False,False,Routine monitoring of Asthma
+705,PAT000087,2024-09-05,HbA1c,9.4,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+708,PAT000241,2023-08-07,Generic Health Score,89.54,score,True,False,False,False,Routine monitoring of Depression
+709,PAT000312,2024-08-30,Generic Health Score,22.96,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+711,PAT000241,2024-02-04,Generic Health Score,44.36,score,False,True,False,False,Hospital admission
+712,PAT000021,2024-08-23,Generic Health Score,21.84,score,False,False,False,False,Routine monitoring of Cancer
+713,PAT000053,2023-01-05,Diastolic BP,100.87,mmHg,False,False,True,False,Routine monitoring of Hypertension
+714,PAT000122,2024-03-20,HbA1c,9.58,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+715,PAT000393,2024-09-25,Generic Health Score,63.27,score,True,False,False,False,Routine monitoring of Arthritis
+716,PAT000438,2023-08-05,Generic Health Score,35.72,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+720,PAT000249,2023-03-25,Generic Health Score,79.72,score,True,False,True,False,Routine monitoring of Asthma
+721,PAT000149,2024-02-03,Generic Health Score,16.52,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+723,PAT000147,2024-06-23,Generic Health Score,2.33,score,False,False,False,False,Routine monitoring of Asthma
+724,PAT000177,2023-03-04,Generic Health Score,50.17,score,False,False,False,False,Routine monitoring of Heart Disease
+726,PAT000165,2024-01-18,HbA1c,6.82,percent,True,False,False,False,Routine monitoring of Diabetes Type 2
+727,PAT000126,2024-04-09,Generic Health Score,76.38,score,True,False,False,False,Routine monitoring of Depression
+728,PAT000422,2024-03-03,Generic Health Score,92.11,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+730,PAT000235,2024-05-12,Generic Health Score,87.55,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+731,PAT000410,2023-06-08,Generic Health Score,33.03,score,False,False,False,False,Routine monitoring of Cancer
+732,PAT000481,2024-07-18,Generic Health Score,82.94,score,True,False,False,False,Routine monitoring of COPD
+733,PAT000433,2023-03-26,Generic Health Score,65.97,score,True,False,False,False,Routine monitoring of Depression
+735,PAT000081,2024-08-26,Generic Health Score,75.15,score,True,False,False,False,Routine monitoring of COPD
+736,PAT000289,2024-03-14,HbA1c,7.3,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+737,PAT000204,2023-09-18,HbA1c,9.23,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+738,PAT000316,2023-05-26,Generic Health Score,6.02,score,False,False,False,False,Routine monitoring of COPD
+739,PAT000138,2024-03-24,HbA1c,5.51,percent,True,False,False,False,Routine monitoring of Diabetes Type 2
+740,PAT000176,2023-05-12,Generic Health Score,28.29,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+741,PAT000241,2023-08-15,Generic Health Score,83.72,score,True,False,True,False,Routine monitoring of COPD
+742,PAT000104,2024-01-20,Systolic BP,133.36,mmHg,True,False,False,False,Routine monitoring of Hypertension
+743,PAT000160,2024-03-20,HbA1c,9.61,percent,False,True,True,True,Hospital admission
+744,PAT000012,2023-09-09,Systolic BP,128.44,mmHg,True,False,True,False,Routine monitoring of Hypertension
+745,PAT000307,2024-06-22,Generic Health Score,49.6,score,False,False,False,False,Routine monitoring of Arthritis
+747,PAT000196,2024-09-09,Generic Health Score,89.31,score,True,False,False,False,Routine monitoring of Depression
+748,PAT000260,2023-10-21,Generic Health Score,10.24,score,False,False,True,False,Routine monitoring of COPD
+749,PAT000044,2023-02-19,Generic Health Score,99.24,score,True,False,False,False,Routine monitoring of Asthma
+750,PAT000412,2023-03-04,Diastolic BP,74.59,mmHg,True,False,False,False,Routine monitoring of Hypertension
+752,PAT000215,2024-03-16,Generic Health Score,5.42,score,False,False,True,False,Routine monitoring of Cancer
+753,PAT000310,2023-03-31,Generic Health Score,22.25,score,False,False,False,False,Routine monitoring of Depression
+754,PAT000375,2023-03-10,Generic Health Score,3.14,score,False,False,False,False,Routine monitoring of Cancer
+755,PAT000372,2024-05-25,Generic Health Score,93.95,score,True,False,False,False,Routine monitoring of Cancer
+757,PAT000214,2024-04-12,Generic Health Score,37.75,score,False,False,False,False,Routine monitoring of Cancer
+759,PAT000454,2023-08-02,Generic Health Score,25.02,score,False,False,True,False,Routine monitoring of Asthma
+760,PAT000170,2023-07-26,Generic Health Score,35.82,score,False,False,True,False,Routine monitoring of Chronic Kidney Disease
+761,PAT000462,2023-05-24,Generic Health Score,38.18,score,False,False,False,False,Routine monitoring of Heart Disease
+762,PAT000106,2023-02-20,Generic Health Score,53.74,score,False,False,False,False,Routine monitoring of COPD
+763,PAT000354,2023-07-13,Generic Health Score,65.28,score,True,False,False,False,Routine monitoring of Cancer
+764,PAT000348,2023-11-15,Diastolic BP,76.82,mmHg,True,False,False,False,Routine monitoring of Hypertension
+765,PAT000074,2023-09-14,Generic Health Score,1.74,score,False,False,False,False,Routine monitoring of Arthritis
+766,PAT000008,2024-03-26,Generic Health Score,28.14,score,False,False,False,False,Routine monitoring of Cancer
+767,PAT000064,2023-11-10,Generic Health Score,81.5,score,True,False,False,False,Routine monitoring of Arthritis
+769,PAT000480,2023-10-20,HbA1c,8.59,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+771,PAT000070,2024-08-15,Generic Health Score,45.36,score,False,True,False,True,Hospital admission
+772,PAT000291,2024-05-04,Generic Health Score,91.82,score,True,False,False,False,Routine monitoring of Heart Disease
+773,PAT000081,2024-01-05,HbA1c,8.29,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+774,PAT000058,2024-01-19,HbA1c,8.5,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+775,PAT000393,2024-08-28,Generic Health Score,66.99,score,True,False,False,False,Routine monitoring of Arthritis
+777,PAT000154,2023-03-26,Generic Health Score,38.41,score,False,False,False,False,Routine monitoring of Depression
+778,PAT000035,2024-08-20,Generic Health Score,27.63,score,False,False,False,False,Routine monitoring of Heart Disease
+779,PAT000151,2024-03-18,Generic Health Score,25.14,score,False,False,False,False,Routine monitoring of Cancer
+780,PAT000300,2023-01-31,Generic Health Score,25.78,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+781,PAT000447,2024-06-22,Generic Health Score,37.57,score,False,False,False,False,Routine monitoring of Heart Disease
+782,PAT000253,2023-03-12,Diastolic BP,98.1,mmHg,False,False,False,False,Routine monitoring of Hypertension
+784,PAT000064,2024-01-20,Generic Health Score,45.14,score,False,True,False,False,Hospital admission
+785,PAT000117,2024-05-16,Generic Health Score,14.33,score,False,False,False,False,Routine monitoring of Arthritis
+788,PAT000066,2023-02-28,Generic Health Score,79.75,score,True,False,True,False,Routine monitoring of COPD
+790,PAT000461,2024-10-12,Generic Health Score,49.53,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+792,PAT000345,2023-04-19,Generic Health Score,41.36,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+793,PAT000383,2024-08-24,Generic Health Score,61.81,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+795,PAT000454,2023-12-25,Generic Health Score,48.14,score,False,False,False,False,Routine monitoring of Depression
+796,PAT000148,2023-07-03,Generic Health Score,71.76,score,True,False,False,False,Routine monitoring of Depression
+797,PAT000104,2024-07-29,Generic Health Score,75.44,score,True,False,False,False,Routine monitoring of Depression
+799,PAT000472,2023-12-30,Systolic BP,139.6,mmHg,True,False,False,False,Routine monitoring of Hypertension
+801,PAT000036,2024-01-03,Generic Health Score,74.27,score,True,False,False,False,Routine monitoring of COPD
+802,PAT000428,2024-03-02,Generic Health Score,8.1,score,False,False,False,False,Routine monitoring of Asthma
+803,PAT000299,2023-02-14,Generic Health Score,56.57,score,False,False,False,False,Routine monitoring of Arthritis
+804,PAT000199,2024-02-22,Generic Health Score,63.92,score,True,False,False,False,Routine monitoring of Heart Disease
+805,PAT000161,2024-02-28,Generic Health Score,11.66,score,False,False,False,False,Routine monitoring of COPD
+807,PAT000172,2023-07-12,HbA1c,6.53,percent,True,False,False,False,Routine monitoring of Diabetes Type 2
+809,PAT000262,2024-01-18,Diastolic BP,90.35,mmHg,False,True,False,False,Hospital admission
+811,PAT000364,2024-08-04,Generic Health Score,45.1,score,False,False,False,False,Routine monitoring of Depression
+812,PAT000430,2024-02-02,Generic Health Score,57.97,score,False,False,False,False,Routine monitoring of Heart Disease
+814,PAT000386,2024-10-04,Generic Health Score,60.65,score,True,False,False,False,Routine monitoring of COPD
+816,PAT000218,2023-03-01,Generic Health Score,34.75,score,False,False,True,False,Routine monitoring of Arthritis
+817,PAT000363,2024-02-03,Generic Health Score,57.07,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+818,PAT000391,2024-07-30,Systolic BP,139.54,mmHg,True,False,True,False,Routine monitoring of Hypertension
+819,PAT000062,2024-05-09,Generic Health Score,28.16,score,False,False,False,False,Routine monitoring of Cancer
+820,PAT000006,2024-05-14,Generic Health Score,39.05,score,False,False,False,False,Routine monitoring of Depression
+821,PAT000047,2023-09-07,Generic Health Score,46.67,score,False,False,True,False,Routine monitoring of Chronic Kidney Disease
+823,PAT000186,2023-08-20,Generic Health Score,81.23,score,True,True,False,True,Hospital admission
+824,PAT000007,2023-07-13,Generic Health Score,34.83,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+825,PAT000181,2024-04-10,Generic Health Score,37.37,score,False,False,False,False,Routine monitoring of COPD
+826,PAT000393,2023-03-08,Generic Health Score,0.19,score,False,False,True,False,Routine monitoring of Arthritis
+828,PAT000364,2023-08-11,HbA1c,10.2,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+830,PAT000386,2023-11-12,Generic Health Score,76.7,score,True,False,False,False,Routine monitoring of Arthritis
+833,PAT000196,2023-11-29,HbA1c,6.2,percent,True,False,False,False,Routine monitoring of Diabetes Type 2
+834,PAT000430,2023-03-24,Generic Health Score,11.59,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+835,PAT000007,2024-07-07,Generic Health Score,0.33,score,False,False,False,False,Routine monitoring of Heart Disease
+836,PAT000345,2024-06-01,Generic Health Score,66.62,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+837,PAT000035,2023-12-09,Generic Health Score,19.99,score,False,False,False,False,Routine monitoring of Heart Disease
+838,PAT000033,2023-04-07,HbA1c,9.11,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+839,PAT000239,2024-09-09,Systolic BP,166.67,mmHg,False,False,False,False,Routine monitoring of Hypertension
+842,PAT000118,2024-09-23,Generic Health Score,30.37,score,False,False,True,False,Routine monitoring of Chronic Kidney Disease
+843,PAT000127,2024-02-29,Generic Health Score,95.17,score,True,False,False,False,Routine monitoring of Cancer
+845,PAT000006,2023-07-25,Generic Health Score,97.72,score,True,False,True,False,Routine monitoring of Depression
+846,PAT000089,2023-02-01,Generic Health Score,83.26,score,True,False,False,False,Routine monitoring of Heart Disease
+847,PAT000325,2023-04-21,Generic Health Score,66.02,score,True,False,False,False,Routine monitoring of Asthma
+848,PAT000176,2024-04-03,Generic Health Score,95.29,score,True,False,False,False,Routine monitoring of Arthritis
+850,PAT000299,2023-02-18,Generic Health Score,81.33,score,True,False,False,False,Routine monitoring of Arthritis
+851,PAT000028,2024-02-17,Generic Health Score,50.13,score,False,False,False,False,Routine monitoring of Cancer
+852,PAT000035,2024-02-12,Generic Health Score,32.98,score,False,False,False,False,Routine monitoring of Cancer
+853,PAT000150,2024-05-27,Generic Health Score,35.55,score,False,False,False,False,Routine monitoring of Depression
+854,PAT000259,2024-06-03,Generic Health Score,50.28,score,False,False,True,False,Routine monitoring of Arthritis
+856,PAT000038,2023-05-04,Generic Health Score,27.65,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+857,PAT000138,2023-09-09,HbA1c,7.7,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+858,PAT000226,2023-12-21,Generic Health Score,13.77,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+860,PAT000361,2023-04-22,HbA1c,10.12,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+861,PAT000363,2023-05-15,Generic Health Score,56.27,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+863,PAT000152,2023-09-20,Generic Health Score,74.04,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+867,PAT000203,2023-09-01,Generic Health Score,91.86,score,True,False,False,False,Routine monitoring of Heart Disease
+872,PAT000378,2024-08-19,Generic Health Score,85.08,score,True,False,False,False,Routine monitoring of Asthma
+874,PAT000205,2024-06-11,Generic Health Score,18.75,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+877,PAT000380,2024-08-28,Generic Health Score,75.66,score,True,False,True,False,Routine monitoring of Arthritis
+878,PAT000060,2023-03-31,Generic Health Score,15.42,score,False,False,False,False,Routine monitoring of Depression
+879,PAT000055,2023-08-24,Generic Health Score,40.98,score,False,False,False,False,Routine monitoring of Asthma
+881,PAT000480,2023-05-20,HbA1c,5.5,percent,True,False,False,False,Routine monitoring of Diabetes Type 2
+882,PAT000463,2024-10-11,Generic Health Score,71.2,score,True,False,False,False,Routine monitoring of Cancer
+883,PAT000484,2023-06-11,Generic Health Score,1.14,score,False,False,False,False,Routine monitoring of Heart Disease
+884,PAT000203,2024-03-14,Generic Health Score,97.85,score,True,False,False,False,Routine monitoring of Heart Disease
+886,PAT000332,2023-08-17,HbA1c,7.12,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+887,PAT000459,2024-01-06,HbA1c,7.81,percent,False,True,False,False,Hospital admission
+888,PAT000357,2023-12-22,Generic Health Score,40.56,score,False,False,False,False,Routine monitoring of Arthritis
+889,PAT000147,2024-08-26,Generic Health Score,40.8,score,False,False,False,False,Routine monitoring of Heart Disease
+890,PAT000201,2023-07-26,Generic Health Score,60.1,score,True,True,False,False,Hospital admission
+891,PAT000303,2023-10-05,Generic Health Score,98.77,score,True,False,False,False,Routine monitoring of Arthritis
+893,PAT000383,2023-02-21,HbA1c,9.65,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+894,PAT000274,2023-03-01,Generic Health Score,84.98,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+895,PAT000070,2024-03-08,Generic Health Score,83.91,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+899,PAT000459,2023-02-03,Generic Health Score,56.36,score,False,False,False,False,Routine monitoring of COPD
+900,PAT000435,2023-10-28,Generic Health Score,38.61,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+901,PAT000240,2023-01-14,Systolic BP,111.79,mmHg,True,False,False,False,Routine monitoring of Hypertension
+902,PAT000495,2024-04-06,Generic Health Score,20.96,score,False,False,False,False,Routine monitoring of Heart Disease
+903,PAT000201,2023-08-26,Generic Health Score,63.08,score,True,False,False,False,Routine monitoring of Depression
+904,PAT000433,2024-08-09,Generic Health Score,23.2,score,False,False,False,False,Routine monitoring of Asthma
+905,PAT000284,2023-10-10,Systolic BP,124.75,mmHg,True,False,False,False,Routine monitoring of Hypertension
+908,PAT000255,2024-06-20,Generic Health Score,21.9,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+910,PAT000151,2024-07-08,HbA1c,9.01,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+912,PAT000323,2023-04-17,Generic Health Score,8.66,score,False,False,False,False,Routine monitoring of Arthritis
+915,PAT000181,2023-01-15,Generic Health Score,57.78,score,False,False,False,False,Routine monitoring of COPD
+916,PAT000033,2023-11-18,HbA1c,8.61,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+917,PAT000302,2023-08-22,HbA1c,9.68,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+918,PAT000364,2024-03-04,Generic Health Score,98.73,score,True,False,False,False,Routine monitoring of Depression
+919,PAT000324,2023-06-19,Generic Health Score,84.15,score,True,False,False,False,Routine monitoring of Cancer
+920,PAT000459,2023-07-26,Generic Health Score,78.11,score,True,False,True,False,Routine monitoring of COPD
+921,PAT000109,2024-09-18,Generic Health Score,81.81,score,True,False,False,False,Routine monitoring of Heart Disease
+922,PAT000237,2023-10-25,Generic Health Score,66.91,score,True,False,True,False,Routine monitoring of Asthma
+923,PAT000052,2024-02-22,Generic Health Score,23.88,score,False,False,False,False,Routine monitoring of Arthritis
+925,PAT000325,2023-01-09,Generic Health Score,18.04,score,False,False,False,False,Routine monitoring of Cancer
+926,PAT000086,2024-04-28,Systolic BP,134.38,mmHg,True,False,True,False,Routine monitoring of Hypertension
+928,PAT000061,2023-08-17,Generic Health Score,82.49,score,True,False,False,False,Routine monitoring of Heart Disease
+931,PAT000029,2024-03-24,Generic Health Score,82.92,score,True,False,False,False,Routine monitoring of Cancer
+932,PAT000037,2024-07-26,Generic Health Score,55.27,score,False,False,True,False,Routine monitoring of Heart Disease
+933,PAT000117,2023-06-09,Generic Health Score,53.07,score,False,False,False,False,Routine monitoring of Asthma
+934,PAT000412,2023-10-04,Generic Health Score,3.35,score,False,False,False,False,Routine monitoring of COPD
+935,PAT000096,2023-01-14,Systolic BP,139.24,mmHg,True,False,False,False,Routine monitoring of Hypertension
+938,PAT000305,2023-09-30,Generic Health Score,75.96,score,True,False,False,False,Routine monitoring of COPD
+944,PAT000239,2023-07-13,Generic Health Score,92.34,score,True,False,False,False,Routine monitoring of Arthritis
+945,PAT000245,2024-01-08,Generic Health Score,9.47,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+946,PAT000232,2023-07-01,HbA1c,7.45,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+947,PAT000153,2023-11-27,Generic Health Score,13.95,score,False,False,False,False,Routine monitoring of Cancer
+948,PAT000310,2023-04-26,Generic Health Score,81.64,score,True,False,True,False,Routine monitoring of Arthritis
+949,PAT000474,2023-04-25,Diastolic BP,96.79,mmHg,False,False,False,False,Routine monitoring of Hypertension
+950,PAT000119,2023-03-18,Generic Health Score,31.98,score,False,False,False,False,Routine monitoring of Arthritis
+952,PAT000019,2023-03-03,Generic Health Score,66.1,score,True,False,False,False,Routine monitoring of Arthritis
+953,PAT000273,2024-09-15,Generic Health Score,54.46,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+954,PAT000035,2023-08-17,Generic Health Score,25.92,score,False,False,True,False,Routine monitoring of Heart Disease
+955,PAT000389,2023-11-24,Generic Health Score,50.91,score,False,False,False,False,Routine monitoring of Cancer
+957,PAT000154,2024-01-21,Generic Health Score,20.28,score,False,False,False,False,Routine monitoring of Depression
+959,PAT000296,2023-09-08,HbA1c,7.15,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+960,PAT000143,2024-04-07,Generic Health Score,5.36,score,False,True,False,False,Hospital admission
+962,PAT000241,2024-02-17,Generic Health Score,19.24,score,False,False,False,False,Routine monitoring of Asthma
+963,PAT000104,2023-10-03,Generic Health Score,99.54,score,True,False,False,False,Routine monitoring of Depression
+964,PAT000238,2024-01-22,Systolic BP,156.56,mmHg,False,False,False,False,Routine monitoring of Hypertension
+967,PAT000476,2024-08-16,Generic Health Score,93.55,score,True,False,False,False,Routine monitoring of Heart Disease
+968,PAT000214,2023-08-09,Diastolic BP,61.23,mmHg,True,False,False,False,Routine monitoring of Hypertension
+969,PAT000143,2024-07-27,Generic Health Score,75.74,score,True,False,False,False,Routine monitoring of Asthma
+974,PAT000445,2023-05-06,Generic Health Score,79.65,score,True,False,False,False,Routine monitoring of COPD
+975,PAT000488,2023-04-03,Generic Health Score,77.19,score,True,False,False,False,Routine monitoring of Depression
+976,PAT000493,2023-05-23,Generic Health Score,51.04,score,False,False,False,False,Routine monitoring of Arthritis
+978,PAT000438,2023-07-09,Generic Health Score,34.85,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+979,PAT000375,2024-05-28,Generic Health Score,36.05,score,False,False,False,False,Routine monitoring of COPD
+980,PAT000432,2023-11-22,Generic Health Score,53.88,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+981,PAT000123,2023-09-25,Generic Health Score,76.58,score,True,True,False,False,Hospital admission
+982,PAT000015,2023-06-12,Generic Health Score,50.51,score,False,False,False,False,Routine monitoring of COPD
+984,PAT000156,2023-11-12,Diastolic BP,88.98,mmHg,True,False,False,False,Routine monitoring of Hypertension
+986,PAT000227,2024-03-12,Generic Health Score,82.83,score,True,False,False,False,Routine monitoring of Arthritis
+987,PAT000335,2023-04-05,Generic Health Score,19.47,score,False,False,False,False,Routine monitoring of Asthma
+990,PAT000214,2024-07-06,Diastolic BP,105.36,mmHg,False,False,False,False,Routine monitoring of Hypertension
+992,PAT000108,2024-03-24,HbA1c,7.63,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+993,PAT000448,2023-08-04,Generic Health Score,2.03,score,False,False,False,False,Routine monitoring of COPD
+994,PAT000225,2024-06-17,HbA1c,8.79,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+995,PAT000240,2023-08-07,Diastolic BP,70.47,mmHg,True,False,False,False,Routine monitoring of Hypertension
+997,PAT000284,2024-02-01,Generic Health Score,4.19,score,False,False,False,False,Routine monitoring of COPD
+998,PAT000496,2024-06-10,Generic Health Score,76.95,score,True,False,False,False,Routine monitoring of Asthma
+1000,PAT000208,2024-09-15,Generic Health Score,4.91,score,False,False,False,False,Routine monitoring of Asthma
+1001,PAT000454,2024-05-26,Diastolic BP,88.55,mmHg,True,False,False,False,Routine monitoring of Hypertension
+1002,PAT000123,2023-08-16,Generic Health Score,85.84,score,True,False,False,False,Routine monitoring of Cancer
+1003,PAT000049,2023-04-11,Generic Health Score,38.82,score,False,False,False,False,Routine monitoring of Arthritis
+1004,PAT000092,2024-06-20,Generic Health Score,27.41,score,False,False,False,False,Routine monitoring of Heart Disease
+1005,PAT000149,2024-06-30,Diastolic BP,82.69,mmHg,True,False,False,False,Routine monitoring of Hypertension
+1007,PAT000078,2024-08-11,Diastolic BP,63.8,mmHg,True,False,False,False,Routine monitoring of Hypertension
+1008,PAT000262,2024-06-23,Generic Health Score,42.7,score,False,True,False,False,Hospital admission
+1009,PAT000383,2023-03-03,Generic Health Score,18.27,score,False,False,True,False,Routine monitoring of Depression
+1010,PAT000215,2023-01-19,Generic Health Score,63.71,score,True,False,False,False,Routine monitoring of Cancer
+1011,PAT000172,2024-06-07,Generic Health Score,82.93,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+1013,PAT000195,2023-11-16,Generic Health Score,27.75,score,False,False,False,False,Routine monitoring of Arthritis
+1016,PAT000280,2023-11-24,Generic Health Score,98.68,score,True,False,False,False,Routine monitoring of Asthma
+1017,PAT000424,2023-03-19,Generic Health Score,43.06,score,False,True,False,False,Hospital admission
+1018,PAT000079,2024-06-21,Systolic BP,134.26,mmHg,True,False,False,False,Routine monitoring of Hypertension
+1019,PAT000008,2023-03-20,Generic Health Score,80.03,score,True,False,True,False,Routine monitoring of Cancer
+1020,PAT000238,2024-09-23,Generic Health Score,51.58,score,False,True,False,False,Hospital admission
+1021,PAT000178,2024-03-11,Diastolic BP,82.23,mmHg,True,False,False,False,Routine monitoring of Hypertension
+1024,PAT000337,2023-05-05,Generic Health Score,49.96,score,False,False,False,False,Routine monitoring of Arthritis
+1025,PAT000390,2024-01-01,HbA1c,6.91,percent,True,False,False,False,Routine monitoring of Diabetes Type 2
+1027,PAT000410,2023-10-27,Generic Health Score,75.37,score,True,False,False,False,Routine monitoring of Depression
+1028,PAT000421,2024-06-03,Generic Health Score,95.82,score,True,False,True,False,Routine monitoring of Heart Disease
+1029,PAT000403,2023-02-18,HbA1c,8.3,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+1030,PAT000072,2024-03-27,Generic Health Score,87.29,score,True,False,False,False,Routine monitoring of Arthritis
+1031,PAT000418,2024-03-03,Generic Health Score,60.73,score,True,False,False,False,Routine monitoring of Arthritis
+1033,PAT000168,2024-05-03,Generic Health Score,73.67,score,True,False,False,False,Routine monitoring of Heart Disease
+1034,PAT000384,2023-03-06,Generic Health Score,23.17,score,False,False,False,False,Routine monitoring of COPD
+1035,PAT000127,2024-01-10,Generic Health Score,4.58,score,False,False,False,False,Routine monitoring of Cancer
+1036,PAT000308,2023-06-05,Generic Health Score,78.83,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+1039,PAT000152,2023-08-26,Generic Health Score,48.18,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+1040,PAT000306,2023-06-08,HbA1c,10.14,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+1042,PAT000010,2023-08-19,Generic Health Score,98.53,score,True,False,False,False,Routine monitoring of Arthritis
+1043,PAT000421,2023-10-22,Generic Health Score,55.66,score,False,False,False,False,Routine monitoring of Heart Disease
+1044,PAT000303,2024-06-11,Generic Health Score,31.93,score,False,True,False,False,Hospital admission
+1045,PAT000140,2023-04-19,Generic Health Score,33.46,score,False,True,False,False,Hospital admission
+1047,PAT000109,2024-05-14,Generic Health Score,17.04,score,False,True,True,True,Hospital admission
+1048,PAT000132,2024-08-09,HbA1c,9.3,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+1049,PAT000242,2024-05-11,Generic Health Score,93.97,score,True,False,True,False,Routine monitoring of Chronic Kidney Disease
+1051,PAT000364,2024-01-01,Generic Health Score,39.45,score,False,False,False,False,Routine monitoring of Depression
+1053,PAT000469,2023-12-04,Generic Health Score,67.42,score,True,False,False,False,Routine monitoring of Heart Disease
+1054,PAT000151,2024-09-05,Generic Health Score,37.84,score,False,False,True,False,Routine monitoring of Cancer
+1055,PAT000070,2024-02-08,Generic Health Score,37.84,score,False,True,False,False,Hospital admission
+1056,PAT000241,2023-04-17,Generic Health Score,14.8,score,False,False,False,False,Routine monitoring of COPD
+1057,PAT000099,2024-06-13,Generic Health Score,59.42,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+1058,PAT000431,2024-06-30,Generic Health Score,67.84,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+1059,PAT000157,2024-08-17,Generic Health Score,24.71,score,False,False,False,False,Routine monitoring of Depression
+1060,PAT000071,2024-09-14,Generic Health Score,77.42,score,True,False,False,False,Routine monitoring of Depression
+1061,PAT000192,2024-03-16,Diastolic BP,88.03,mmHg,True,False,False,False,Routine monitoring of Hypertension
+1064,PAT000380,2024-03-13,Generic Health Score,19.63,score,False,False,True,False,Routine monitoring of Arthritis
+1065,PAT000162,2023-09-25,Generic Health Score,83.42,score,True,False,False,False,Routine monitoring of COPD
+1066,PAT000125,2024-01-30,HbA1c,10.38,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+1069,PAT000118,2023-01-12,Generic Health Score,20.92,score,False,False,False,False,Routine monitoring of Cancer
+1070,PAT000124,2024-01-11,Systolic BP,161.83,mmHg,False,False,False,False,Routine monitoring of Hypertension
+1071,PAT000268,2023-07-12,Generic Health Score,18.08,score,False,False,False,False,Routine monitoring of Cancer
+1073,PAT000122,2023-01-31,HbA1c,6.01,percent,True,False,False,False,Routine monitoring of Diabetes Type 2
+1075,PAT000428,2024-04-11,Generic Health Score,97.83,score,True,False,False,False,Routine monitoring of Asthma
+1076,PAT000345,2024-04-19,Generic Health Score,3.69,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+1077,PAT000021,2024-04-14,Generic Health Score,53.4,score,False,False,False,False,Routine monitoring of Cancer
+1079,PAT000200,2024-08-11,Diastolic BP,107.29,mmHg,False,False,False,False,Routine monitoring of Hypertension
+1080,PAT000400,2023-07-25,Generic Health Score,77.33,score,True,False,False,False,Routine monitoring of Cancer
+1081,PAT000106,2024-07-08,Generic Health Score,90.39,score,True,False,True,False,Routine monitoring of Cancer
+1082,PAT000027,2023-01-21,HbA1c,7.11,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+1083,PAT000495,2024-03-15,Generic Health Score,62.49,score,True,False,False,False,Routine monitoring of Heart Disease
+1084,PAT000243,2023-04-17,Generic Health Score,89.78,score,True,False,False,False,Routine monitoring of Depression
+1085,PAT000234,2023-03-11,Generic Health Score,67.74,score,True,False,False,False,Routine monitoring of Asthma
+1086,PAT000302,2024-02-01,HbA1c,7.26,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+1087,PAT000127,2023-03-13,Generic Health Score,11.87,score,False,False,False,False,Routine monitoring of Cancer
+1088,PAT000226,2024-04-05,Generic Health Score,93.3,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+1089,PAT000168,2023-06-13,Generic Health Score,54.92,score,False,True,False,False,Hospital admission
+1091,PAT000431,2023-06-20,Generic Health Score,84.95,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+1092,PAT000435,2023-06-18,Generic Health Score,25.83,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+1093,PAT000320,2023-01-27,Generic Health Score,63.82,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+1094,PAT000179,2024-01-12,Generic Health Score,19.33,score,False,False,True,False,Routine monitoring of Depression
+1095,PAT000407,2023-08-08,Diastolic BP,104.96,mmHg,False,False,False,False,Routine monitoring of Hypertension
+1097,PAT000290,2024-05-20,Generic Health Score,2.18,score,False,False,False,False,Routine monitoring of Heart Disease
+1099,PAT000428,2023-09-19,Generic Health Score,54.74,score,False,False,True,False,Routine monitoring of Asthma
+1100,PAT000384,2023-01-03,HbA1c,5.53,percent,True,False,False,False,Routine monitoring of Diabetes Type 2
+1101,PAT000402,2024-01-14,Diastolic BP,62.26,mmHg,True,False,False,False,Routine monitoring of Hypertension
+1102,PAT000063,2024-03-08,Generic Health Score,31.23,score,False,False,False,False,Routine monitoring of Arthritis
+1103,PAT000311,2023-06-12,Generic Health Score,58.43,score,False,False,False,False,Routine monitoring of Asthma
+1105,PAT000288,2023-11-09,Generic Health Score,15.39,score,False,False,False,False,Routine monitoring of Heart Disease
+1106,PAT000133,2024-08-12,Generic Health Score,82.28,score,True,False,False,False,Routine monitoring of Depression
+1107,PAT000192,2024-10-19,Diastolic BP,94.48,mmHg,False,False,False,False,Routine monitoring of Hypertension
+1108,PAT000422,2023-10-10,Generic Health Score,44.54,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+1109,PAT000428,2024-07-27,Generic Health Score,70.22,score,True,False,False,False,Routine monitoring of Asthma
+1110,PAT000125,2023-03-10,HbA1c,10.51,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+1114,PAT000357,2023-12-30,Generic Health Score,64.76,score,True,False,False,False,Routine monitoring of Arthritis
+1116,PAT000413,2024-04-15,Systolic BP,149.08,mmHg,False,False,False,False,Routine monitoring of Hypertension
+1117,PAT000394,2023-04-20,Generic Health Score,47.55,score,False,False,False,False,Routine monitoring of Arthritis
+1118,PAT000132,2023-06-11,Generic Health Score,35.02,score,False,False,True,False,Routine monitoring of Asthma
+1119,PAT000151,2023-07-25,HbA1c,10.45,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+1121,PAT000239,2023-06-01,Diastolic BP,98.82,mmHg,False,True,True,True,Hospital admission
+1122,PAT000230,2024-04-24,Generic Health Score,10.26,score,False,False,False,False,Routine monitoring of Heart Disease
+1124,PAT000005,2023-10-30,HbA1c,6.48,percent,True,False,False,False,Routine monitoring of Diabetes Type 2
+1126,PAT000312,2023-10-29,Generic Health Score,21.07,score,False,False,True,False,Routine monitoring of Chronic Kidney Disease
+1127,PAT000466,2024-04-17,Generic Health Score,39.76,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+1128,PAT000453,2023-02-05,Systolic BP,161.68,mmHg,False,False,False,False,Routine monitoring of Hypertension
+1129,PAT000203,2024-08-11,Generic Health Score,6.67,score,False,False,False,False,Routine monitoring of Heart Disease
+1130,PAT000140,2023-05-10,Generic Health Score,33.55,score,False,True,False,False,Hospital admission
+1131,PAT000457,2023-02-15,Generic Health Score,68.21,score,True,False,True,False,Routine monitoring of Heart Disease
+1134,PAT000056,2023-12-26,Generic Health Score,3.28,score,False,False,False,False,Routine monitoring of Heart Disease
+1135,PAT000034,2023-09-21,Generic Health Score,2.95,score,False,False,False,False,Routine monitoring of Asthma
+1136,PAT000116,2023-05-19,Generic Health Score,15.47,score,False,False,True,False,Routine monitoring of COPD
+1139,PAT000222,2024-03-25,Generic Health Score,43.54,score,False,False,False,False,Routine monitoring of Heart Disease
+1143,PAT000377,2023-07-03,Generic Health Score,27.77,score,False,False,False,False,Routine monitoring of Cancer
+1145,PAT000442,2024-08-01,Generic Health Score,27.75,score,False,False,False,False,Routine monitoring of Arthritis
+1146,PAT000484,2023-03-17,Generic Health Score,46.64,score,False,False,False,False,Routine monitoring of Heart Disease
+1148,PAT000035,2024-06-15,Generic Health Score,3.2,score,False,False,False,False,Routine monitoring of Cancer
+1149,PAT000060,2024-01-23,Generic Health Score,77.58,score,True,False,False,False,Routine monitoring of Arthritis
+1150,PAT000479,2024-07-27,Generic Health Score,38.48,score,False,False,False,False,Routine monitoring of Depression
+1154,PAT000162,2023-01-31,Generic Health Score,44.05,score,False,False,False,False,Routine monitoring of COPD
+1155,PAT000188,2023-01-09,Generic Health Score,36.42,score,False,False,False,False,Routine monitoring of Arthritis
+1156,PAT000192,2024-07-29,Diastolic BP,86.58,mmHg,True,False,False,False,Routine monitoring of Hypertension
+1157,PAT000048,2023-07-15,Generic Health Score,34.37,score,False,False,False,False,Routine monitoring of Heart Disease
+1159,PAT000496,2023-06-27,Generic Health Score,93.28,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+1160,PAT000078,2023-09-10,Diastolic BP,81.54,mmHg,True,True,False,True,Hospital admission
+1161,PAT000178,2024-01-10,Systolic BP,143.78,mmHg,False,False,False,False,Routine monitoring of Hypertension
+1163,PAT000229,2023-03-19,HbA1c,10.26,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+1164,PAT000129,2023-08-12,Generic Health Score,6.69,score,False,False,False,False,Routine monitoring of COPD
+1165,PAT000102,2023-09-15,Generic Health Score,80.72,score,True,False,False,False,Routine monitoring of Cancer
+1166,PAT000343,2024-10-01,Generic Health Score,99.36,score,True,False,False,False,Routine monitoring of Arthritis
+1167,PAT000102,2024-03-02,Generic Health Score,76.33,score,True,False,False,False,Routine monitoring of Cancer
+1168,PAT000040,2023-06-02,Generic Health Score,93.85,score,True,False,False,False,Routine monitoring of Heart Disease
+1169,PAT000172,2023-06-04,Generic Health Score,81.24,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+1171,PAT000463,2023-02-10,Generic Health Score,74.15,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+1172,PAT000002,2023-10-04,Generic Health Score,52.8,score,False,False,False,False,Routine monitoring of Depression
+1173,PAT000227,2024-09-22,Generic Health Score,55.84,score,False,False,False,False,Routine monitoring of Arthritis
+1175,PAT000308,2023-09-10,Generic Health Score,44.74,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+1180,PAT000332,2023-05-20,Generic Health Score,89.42,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+1181,PAT000475,2023-01-09,Generic Health Score,72.78,score,True,False,True,False,Routine monitoring of Cancer
+1183,PAT000278,2023-12-04,Generic Health Score,85.28,score,True,False,False,False,Routine monitoring of Arthritis
+1184,PAT000280,2023-10-02,Generic Health Score,1.61,score,False,False,False,False,Routine monitoring of Arthritis
+1188,PAT000284,2023-04-26,Systolic BP,133.74,mmHg,True,False,False,False,Routine monitoring of Hypertension
+1190,PAT000491,2024-08-28,Generic Health Score,59.03,score,False,False,False,False,Routine monitoring of Cancer
+1192,PAT000121,2023-04-10,Generic Health Score,41.09,score,False,False,False,False,Routine monitoring of Heart Disease
+1193,PAT000012,2024-10-13,Generic Health Score,7.51,score,False,False,False,False,Routine monitoring of Depression
+1194,PAT000464,2024-04-03,Generic Health Score,82.95,score,True,False,False,False,Routine monitoring of Depression
+1195,PAT000059,2023-12-22,HbA1c,8.61,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+1196,PAT000082,2024-04-13,Generic Health Score,81.82,score,True,False,False,False,Routine monitoring of Asthma
+1197,PAT000287,2024-08-21,Generic Health Score,90.15,score,True,False,False,False,Routine monitoring of Cancer
+1199,PAT000089,2023-01-05,Generic Health Score,86.2,score,True,False,False,False,Routine monitoring of Heart Disease
+1200,PAT000041,2024-03-19,Generic Health Score,36.94,score,False,False,False,False,Routine monitoring of Heart Disease
+1202,PAT000462,2024-03-05,Generic Health Score,39.07,score,False,False,False,False,Routine monitoring of Heart Disease
+1203,PAT000263,2023-08-05,Generic Health Score,2.27,score,False,False,False,False,Routine monitoring of Arthritis
+1204,PAT000435,2023-11-07,Generic Health Score,23.51,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+1205,PAT000203,2023-04-13,Generic Health Score,39.79,score,False,False,False,False,Routine monitoring of Heart Disease
+1206,PAT000074,2024-07-31,HbA1c,10.33,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+1207,PAT000394,2023-08-20,HbA1c,5.63,percent,True,False,False,False,Routine monitoring of Diabetes Type 2
+1208,PAT000458,2024-01-30,Generic Health Score,25.47,score,False,False,False,False,Routine monitoring of Depression
+1209,PAT000458,2024-08-05,Generic Health Score,36.41,score,False,False,False,False,Routine monitoring of Depression
+1211,PAT000129,2024-07-11,Generic Health Score,39.69,score,False,False,True,False,Routine monitoring of COPD
+1213,PAT000438,2024-08-13,Systolic BP,131.86,mmHg,True,False,False,False,Routine monitoring of Hypertension
+1215,PAT000139,2023-10-13,Generic Health Score,84.04,score,True,False,False,False,Routine monitoring of Heart Disease
+1217,PAT000181,2024-08-26,Generic Health Score,17.2,score,False,False,False,False,Routine monitoring of COPD
+1218,PAT000196,2023-07-20,Generic Health Score,17.78,score,False,False,False,False,Routine monitoring of Heart Disease
+1220,PAT000073,2024-03-22,Systolic BP,119.72,mmHg,True,False,False,False,Routine monitoring of Hypertension
+1221,PAT000413,2024-04-26,Diastolic BP,71.53,mmHg,True,False,False,False,Routine monitoring of Hypertension
+1222,PAT000314,2023-12-14,Generic Health Score,63.48,score,True,False,False,False,Routine monitoring of Cancer
+1223,PAT000384,2023-06-14,Generic Health Score,90.51,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+1224,PAT000433,2024-06-10,Generic Health Score,1.77,score,False,False,False,False,Routine monitoring of Depression
+1225,PAT000348,2024-03-06,Systolic BP,149.48,mmHg,False,False,False,False,Routine monitoring of Hypertension
+1227,PAT000384,2024-08-08,HbA1c,7.07,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+1229,PAT000110,2023-04-08,Diastolic BP,94.83,mmHg,False,False,True,False,Routine monitoring of Hypertension
+1231,PAT000096,2023-05-07,Diastolic BP,101.9,mmHg,False,False,False,False,Routine monitoring of Hypertension
+1233,PAT000294,2023-02-21,Generic Health Score,88.84,score,True,False,False,False,Routine monitoring of Depression
+1235,PAT000132,2024-05-08,HbA1c,9.05,percent,False,False,True,False,Routine monitoring of Diabetes Type 2
+1236,PAT000475,2023-03-23,Generic Health Score,66.19,score,True,True,True,True,Hospital admission
+1237,PAT000129,2024-04-24,Generic Health Score,84.62,score,True,False,True,False,Routine monitoring of COPD
+1238,PAT000044,2024-04-25,Generic Health Score,71.16,score,True,False,False,False,Routine monitoring of Asthma
+1239,PAT000330,2023-07-12,Generic Health Score,86.65,score,True,False,False,False,Routine monitoring of Arthritis
+1242,PAT000109,2023-08-20,Generic Health Score,94.12,score,True,False,False,False,Routine monitoring of Heart Disease
+1244,PAT000454,2024-05-03,Generic Health Score,45.1,score,False,False,False,False,Routine monitoring of Depression
+1245,PAT000186,2023-12-14,Generic Health Score,4.79,score,False,False,False,False,Routine monitoring of Asthma
+1246,PAT000267,2023-07-11,Systolic BP,116.99,mmHg,True,False,False,False,Routine monitoring of Hypertension
+1247,PAT000222,2023-08-21,Generic Health Score,71.1,score,True,False,False,False,Routine monitoring of Heart Disease
+1248,PAT000424,2024-07-01,Generic Health Score,48.92,score,False,False,False,False,Routine monitoring of Arthritis
+1249,PAT000091,2023-10-20,Generic Health Score,46.21,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+1250,PAT000453,2024-01-13,Diastolic BP,82.35,mmHg,True,False,False,False,Routine monitoring of Hypertension
+1251,PAT000296,2024-08-26,HbA1c,6.48,percent,True,False,False,False,Routine monitoring of Diabetes Type 2
+1253,PAT000028,2023-11-21,Generic Health Score,31.05,score,False,False,False,False,Routine monitoring of COPD
+1254,PAT000341,2024-08-29,Generic Health Score,95.03,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+1255,PAT000331,2024-06-21,Generic Health Score,66.45,score,True,True,False,False,Hospital admission
+1256,PAT000404,2023-08-09,Diastolic BP,97.31,mmHg,False,True,False,False,Hospital admission
+1258,PAT000368,2024-10-14,Generic Health Score,32.8,score,False,False,False,False,Routine monitoring of Cancer
+1260,PAT000034,2024-07-27,Generic Health Score,33.53,score,False,False,False,False,Routine monitoring of Asthma
+1261,PAT000324,2024-10-07,Generic Health Score,5.17,score,False,False,False,False,Routine monitoring of Cancer
+1263,PAT000250,2023-05-21,Generic Health Score,40.1,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+1264,PAT000299,2023-12-28,Generic Health Score,29.21,score,False,False,False,False,Routine monitoring of COPD
+1265,PAT000450,2024-04-20,Generic Health Score,57.02,score,False,False,False,False,Routine monitoring of COPD
+1266,PAT000324,2023-05-19,Generic Health Score,2.03,score,False,False,False,False,Routine monitoring of Cancer
+1267,PAT000012,2023-04-10,Generic Health Score,74.24,score,True,False,False,False,Routine monitoring of Arthritis
+1269,PAT000214,2024-02-09,Generic Health Score,18.22,score,False,False,False,False,Routine monitoring of Asthma
+1272,PAT000056,2024-08-19,Generic Health Score,76.72,score,True,False,False,False,Routine monitoring of Heart Disease
+1273,PAT000204,2023-04-11,HbA1c,8.98,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+1274,PAT000008,2023-01-02,Generic Health Score,71.32,score,True,False,False,False,Routine monitoring of Depression
+1277,PAT000461,2023-10-07,Generic Health Score,15.66,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+1278,PAT000461,2024-08-26,Generic Health Score,95.86,score,True,False,False,False,Routine monitoring of Heart Disease
+1279,PAT000066,2024-06-12,Generic Health Score,19.84,score,False,True,False,True,Hospital admission
+1280,PAT000064,2023-06-09,Generic Health Score,74.29,score,True,True,False,False,Hospital admission
+1281,PAT000132,2023-08-29,Generic Health Score,32.75,score,False,False,False,False,Routine monitoring of Asthma
+1282,PAT000346,2024-05-10,Generic Health Score,49.77,score,False,False,False,False,Routine monitoring of Heart Disease
+1283,PAT000403,2024-02-02,HbA1c,9.9,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+1286,PAT000025,2023-03-13,Generic Health Score,0.91,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+1287,PAT000307,2023-09-20,Generic Health Score,0.1,score,False,False,True,False,Routine monitoring of Cancer
+1288,PAT000459,2024-06-06,Generic Health Score,2.98,score,False,False,True,False,Routine monitoring of COPD
+1290,PAT000296,2024-05-07,Generic Health Score,84.24,score,True,False,False,False,Routine monitoring of Depression
+1291,PAT000363,2024-09-10,Generic Health Score,76.29,score,True,False,False,False,Routine monitoring of Heart Disease
+1292,PAT000078,2024-04-15,Systolic BP,162.55,mmHg,False,False,False,False,Routine monitoring of Hypertension
+1294,PAT000200,2024-05-27,Systolic BP,164.78,mmHg,False,False,False,False,Routine monitoring of Hypertension
+1295,PAT000179,2024-02-01,Generic Health Score,93.02,score,True,False,False,False,Routine monitoring of Heart Disease
+1297,PAT000074,2023-11-30,Generic Health Score,53.2,score,False,False,False,False,Routine monitoring of Arthritis
+1299,PAT000106,2023-01-11,Generic Health Score,47.45,score,False,False,True,False,Routine monitoring of Cancer
+1300,PAT000029,2023-06-30,Generic Health Score,52.26,score,False,False,False,False,Routine monitoring of Heart Disease
+1301,PAT000416,2024-01-31,Generic Health Score,26.8,score,False,False,False,False,Routine monitoring of Arthritis
+1302,PAT000495,2023-07-07,Generic Health Score,67.99,score,True,False,False,False,Routine monitoring of Heart Disease
+1304,PAT000404,2024-02-19,HbA1c,9.19,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+1305,PAT000203,2024-03-27,Generic Health Score,33.37,score,False,False,False,False,Routine monitoring of Heart Disease
+1306,PAT000298,2024-08-20,Generic Health Score,31.84,score,False,False,False,False,Routine monitoring of Asthma
+1309,PAT000206,2023-01-17,Generic Health Score,6.17,score,False,False,False,False,Routine monitoring of Cancer
+1311,PAT000474,2023-02-25,Diastolic BP,93.94,mmHg,False,False,True,False,Routine monitoring of Hypertension
+1312,PAT000262,2023-02-26,HbA1c,10.29,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+1313,PAT000047,2024-01-08,Systolic BP,171.16,mmHg,False,False,False,False,Routine monitoring of Hypertension
+1314,PAT000324,2024-09-10,Generic Health Score,41.56,score,False,False,False,False,Routine monitoring of Cancer
+1315,PAT000322,2024-09-01,Generic Health Score,31.69,score,False,False,False,False,Routine monitoring of Asthma
+1317,PAT000241,2023-12-09,Generic Health Score,36.05,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+1318,PAT000395,2024-04-30,Generic Health Score,8.92,score,False,False,False,False,Routine monitoring of COPD
+1319,PAT000310,2024-09-15,Generic Health Score,76.56,score,True,False,False,False,Routine monitoring of Asthma
+1320,PAT000361,2024-05-04,Generic Health Score,0.95,score,False,False,False,False,Routine monitoring of Heart Disease
+1323,PAT000357,2023-08-06,Generic Health Score,98.06,score,True,False,False,False,Routine monitoring of Arthritis
+1324,PAT000242,2024-03-06,Generic Health Score,1.97,score,False,True,False,False,Hospital admission
+1325,PAT000275,2023-03-19,HbA1c,7.48,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+1326,PAT000380,2024-06-22,Generic Health Score,26.59,score,False,False,False,False,Routine monitoring of Arthritis
+1327,PAT000033,2024-02-28,Systolic BP,143.1,mmHg,False,False,False,False,Routine monitoring of Hypertension
+1329,PAT000286,2023-06-10,Generic Health Score,15.51,score,False,False,False,False,Routine monitoring of Asthma
+1330,PAT000067,2024-07-23,Generic Health Score,49.02,score,False,True,False,False,Hospital admission
+1332,PAT000402,2023-06-01,Generic Health Score,54.69,score,False,False,False,False,Routine monitoring of Arthritis
+1333,PAT000476,2023-08-30,Diastolic BP,107.53,mmHg,False,False,False,False,Routine monitoring of Hypertension
+1334,PAT000314,2023-04-17,Generic Health Score,37.46,score,False,False,False,False,Routine monitoring of Cancer
+1335,PAT000464,2023-11-04,Generic Health Score,48.44,score,False,False,False,False,Routine monitoring of Depression
+1336,PAT000159,2023-09-30,Generic Health Score,41.24,score,False,False,False,False,Routine monitoring of Heart Disease
+1338,PAT000351,2024-06-16,Generic Health Score,24.54,score,False,False,False,False,Routine monitoring of Arthritis
+1339,PAT000063,2023-02-20,Generic Health Score,52.63,score,False,True,False,True,Hospital admission
+1340,PAT000379,2023-12-26,Generic Health Score,75.02,score,True,False,False,False,Routine monitoring of Arthritis
+1343,PAT000007,2024-06-26,Generic Health Score,1.05,score,False,True,False,False,Hospital admission
+1344,PAT000349,2024-05-13,Generic Health Score,59.45,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+1345,PAT000256,2023-03-23,Generic Health Score,58.83,score,False,False,False,False,Routine monitoring of Asthma
+1348,PAT000489,2024-01-21,Generic Health Score,19.39,score,False,False,False,False,Routine monitoring of Heart Disease
+1349,PAT000199,2023-09-06,Generic Health Score,93.6,score,True,False,False,False,Routine monitoring of Heart Disease
+1350,PAT000227,2024-08-10,Generic Health Score,40.84,score,False,False,False,False,Routine monitoring of Arthritis
+1351,PAT000296,2023-06-09,HbA1c,9.86,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+1352,PAT000457,2024-05-29,Generic Health Score,11.44,score,False,False,False,False,Routine monitoring of Heart Disease
+1353,PAT000093,2024-05-11,Generic Health Score,29.02,score,False,False,False,False,Routine monitoring of Asthma
+1354,PAT000126,2023-11-17,Generic Health Score,5.03,score,False,False,True,False,Routine monitoring of Depression
+1355,PAT000149,2023-11-24,Systolic BP,127.67,mmHg,True,False,False,False,Routine monitoring of Hypertension
+1356,PAT000320,2024-10-18,Generic Health Score,56.37,score,False,False,True,False,Routine monitoring of Chronic Kidney Disease
+1357,PAT000182,2024-04-06,HbA1c,6.8,percent,True,False,False,False,Routine monitoring of Diabetes Type 2
+1359,PAT000273,2024-08-17,Generic Health Score,11.49,score,False,False,False,False,Routine monitoring of Asthma
+1360,PAT000153,2023-08-26,Generic Health Score,38.89,score,False,False,False,False,Routine monitoring of COPD
+1361,PAT000331,2024-06-20,Generic Health Score,45.04,score,False,False,False,False,Routine monitoring of Arthritis
+1363,PAT000349,2024-01-06,HbA1c,7.99,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+1364,PAT000314,2023-09-26,Generic Health Score,26.39,score,False,False,False,False,Routine monitoring of Cancer
+1365,PAT000200,2024-03-21,Systolic BP,169.1,mmHg,False,False,False,False,Routine monitoring of Hypertension
+1366,PAT000129,2024-05-03,Generic Health Score,48.34,score,False,False,False,False,Routine monitoring of COPD
+1367,PAT000041,2023-08-16,Generic Health Score,50.76,score,False,False,False,False,Routine monitoring of Depression
+1368,PAT000197,2024-09-27,HbA1c,5.95,percent,True,False,False,False,Routine monitoring of Diabetes Type 2
+1370,PAT000241,2024-01-18,Generic Health Score,49.28,score,False,False,False,False,Routine monitoring of COPD
+1373,PAT000065,2024-08-31,Generic Health Score,4.05,score,False,False,False,False,Routine monitoring of Asthma
+1375,PAT000302,2023-11-24,HbA1c,7.08,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+1376,PAT000195,2024-07-17,Generic Health Score,36.43,score,False,True,False,True,Hospital admission
+1377,PAT000115,2023-11-07,Generic Health Score,92.56,score,True,False,False,False,Routine monitoring of Arthritis
+1378,PAT000337,2024-04-25,Generic Health Score,10.31,score,False,False,False,False,Routine monitoring of COPD
+1379,PAT000127,2024-02-21,Generic Health Score,33.62,score,False,False,False,False,Routine monitoring of Cancer
+1381,PAT000449,2024-09-19,Generic Health Score,94.49,score,True,False,False,False,Routine monitoring of COPD
+1382,PAT000300,2024-08-07,Generic Health Score,39.6,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+1384,PAT000361,2024-08-31,Generic Health Score,40.33,score,False,True,False,False,Hospital admission
+1385,PAT000323,2024-10-10,Generic Health Score,47.07,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+1388,PAT000403,2023-07-14,Diastolic BP,102.6,mmHg,False,False,True,False,Routine monitoring of Hypertension
+1390,PAT000241,2023-08-13,Generic Health Score,58.1,score,False,False,False,False,Routine monitoring of Depression
+1391,PAT000445,2024-01-30,Generic Health Score,41.19,score,False,False,False,False,Routine monitoring of Asthma
+1392,PAT000256,2023-11-30,HbA1c,10.61,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+1394,PAT000029,2023-10-12,Generic Health Score,99.6,score,True,False,False,False,Routine monitoring of Cancer
+1395,PAT000072,2023-06-10,Generic Health Score,94.52,score,True,False,False,False,Routine monitoring of Arthritis
+1398,PAT000380,2023-03-25,Generic Health Score,1.72,score,False,False,False,False,Routine monitoring of Arthritis
+1399,PAT000094,2024-02-19,Generic Health Score,35.57,score,False,False,False,False,Routine monitoring of Arthritis
+1400,PAT000149,2023-09-01,Generic Health Score,1.57,score,False,False,False,False,Routine monitoring of Arthritis
+1401,PAT000378,2024-03-11,Generic Health Score,49.99,score,False,True,False,True,Hospital admission
+1403,PAT000431,2024-03-28,Generic Health Score,16.46,score,False,False,False,False,Routine monitoring of Asthma
+1404,PAT000047,2023-02-05,Generic Health Score,98.22,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+1406,PAT000169,2023-07-25,HbA1c,9.3,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+1407,PAT000380,2023-12-13,Generic Health Score,61.86,score,True,False,False,False,Routine monitoring of Arthritis
+1409,PAT000446,2023-02-04,HbA1c,9.73,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+1410,PAT000179,2023-07-14,Generic Health Score,85.21,score,True,False,False,False,Routine monitoring of Heart Disease
+1411,PAT000094,2023-05-12,Generic Health Score,53.47,score,False,False,False,False,Routine monitoring of Arthritis
+1412,PAT000284,2023-01-29,Generic Health Score,82.79,score,True,False,False,False,Routine monitoring of COPD
+1413,PAT000267,2023-08-18,Diastolic BP,88.46,mmHg,True,False,False,False,Routine monitoring of Hypertension
+1414,PAT000058,2024-08-10,Generic Health Score,17.06,score,False,False,False,False,Routine monitoring of COPD
+1416,PAT000124,2024-03-12,Generic Health Score,68.85,score,True,False,False,False,Routine monitoring of Asthma
+1417,PAT000271,2024-06-27,Systolic BP,112.33,mmHg,True,False,False,False,Routine monitoring of Hypertension
+1418,PAT000257,2024-03-11,Generic Health Score,77.84,score,True,False,False,False,Routine monitoring of COPD
+1420,PAT000227,2023-07-23,Generic Health Score,53.57,score,False,False,False,False,Routine monitoring of Arthritis
+1422,PAT000479,2024-05-01,Generic Health Score,48.07,score,False,False,False,False,Routine monitoring of Cancer
+1423,PAT000183,2023-09-07,Diastolic BP,74.53,mmHg,True,False,False,False,Routine monitoring of Hypertension
+1425,PAT000388,2024-05-07,Systolic BP,134.77,mmHg,True,True,True,True,Hospital admission
+1427,PAT000412,2023-01-27,Generic Health Score,62.82,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+1428,PAT000271,2023-06-04,Systolic BP,133.98,mmHg,True,False,False,False,Routine monitoring of Hypertension
+1429,PAT000402,2024-10-06,Systolic BP,113.25,mmHg,True,True,False,True,Hospital admission
+1430,PAT000407,2023-03-29,Diastolic BP,62.96,mmHg,True,False,False,False,Routine monitoring of Hypertension
+1431,PAT000391,2024-08-16,Systolic BP,118.19,mmHg,True,False,False,False,Routine monitoring of Hypertension
+1432,PAT000061,2023-04-28,Generic Health Score,8.6,score,False,False,False,False,Routine monitoring of Asthma
+1433,PAT000497,2023-04-02,Generic Health Score,23.1,score,False,False,False,False,Routine monitoring of Arthritis
+1434,PAT000226,2023-02-16,Generic Health Score,4.21,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+1438,PAT000486,2023-05-14,Generic Health Score,62.62,score,True,True,False,False,Hospital admission
+1440,PAT000020,2023-11-14,Diastolic BP,91.19,mmHg,False,False,False,False,Routine monitoring of Hypertension
+1441,PAT000379,2024-06-02,Systolic BP,174.42,mmHg,False,False,False,False,Routine monitoring of Hypertension
+1442,PAT000109,2023-08-11,Generic Health Score,40.34,score,False,False,False,False,Routine monitoring of Heart Disease
+1443,PAT000156,2023-11-30,Systolic BP,143.92,mmHg,False,False,False,False,Routine monitoring of Hypertension
+1444,PAT000179,2023-10-31,Generic Health Score,87.12,score,True,False,False,False,Routine monitoring of Heart Disease
+1445,PAT000332,2024-02-16,HbA1c,9.36,percent,False,False,True,False,Routine monitoring of Diabetes Type 2
+1446,PAT000021,2023-09-24,HbA1c,7.46,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+1448,PAT000010,2024-07-17,Generic Health Score,86.78,score,True,False,False,False,Routine monitoring of Asthma
+1450,PAT000324,2023-11-20,Generic Health Score,10.45,score,False,True,False,True,Hospital admission
+1451,PAT000225,2024-08-01,HbA1c,8.69,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+1452,PAT000255,2024-08-27,Generic Health Score,50.11,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+1453,PAT000209,2023-08-17,Generic Health Score,89.33,score,True,False,False,False,Routine monitoring of Depression
+1454,PAT000151,2024-09-09,Generic Health Score,10.86,score,False,False,True,False,Routine monitoring of Cancer
+1455,PAT000028,2024-01-26,Generic Health Score,25.24,score,False,False,False,False,Routine monitoring of COPD
+1456,PAT000079,2024-03-25,Generic Health Score,23.16,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+1457,PAT000216,2023-05-11,Generic Health Score,44.14,score,False,False,False,False,Routine monitoring of Asthma
+1458,PAT000089,2024-08-21,Generic Health Score,35.47,score,False,False,False,False,Routine monitoring of Heart Disease
+1459,PAT000300,2024-05-15,Generic Health Score,28.01,score,False,True,True,False,Hospital admission
+1460,PAT000259,2023-05-03,Generic Health Score,46.62,score,False,False,False,False,Routine monitoring of Cancer
+1461,PAT000389,2024-05-22,Generic Health Score,9.4,score,False,False,False,False,Routine monitoring of Cancer
+1462,PAT000089,2023-03-26,Generic Health Score,26.51,score,False,False,False,False,Routine monitoring of Heart Disease
+1463,PAT000045,2023-12-07,Generic Health Score,3.69,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+1464,PAT000190,2024-03-16,Generic Health Score,26.12,score,False,False,False,False,Routine monitoring of COPD
+1465,PAT000257,2024-09-05,Generic Health Score,90.29,score,True,False,False,False,Routine monitoring of COPD
+1466,PAT000373,2023-09-21,Generic Health Score,8.63,score,False,False,False,False,Routine monitoring of Arthritis
+1467,PAT000453,2023-08-13,Diastolic BP,87.89,mmHg,True,False,False,False,Routine monitoring of Hypertension
+1468,PAT000425,2023-05-19,Generic Health Score,2.09,score,False,False,False,False,Routine monitoring of Arthritis
+1469,PAT000099,2023-09-10,Generic Health Score,59.42,score,False,False,False,False,Routine monitoring of Chronic Kidney Disease
+1470,PAT000160,2024-05-01,HbA1c,9.19,percent,False,True,False,True,Hospital admission
+1472,PAT000062,2024-03-23,Generic Health Score,26.15,score,False,False,False,False,Routine monitoring of Cancer
+1473,PAT000408,2024-03-21,Generic Health Score,69.38,score,True,False,False,False,Routine monitoring of Arthritis
+1476,PAT000181,2024-01-30,Generic Health Score,8.63,score,False,False,False,False,Routine monitoring of COPD
+1477,PAT000221,2023-04-01,Generic Health Score,20.78,score,False,False,False,False,Routine monitoring of Cancer
+1480,PAT000177,2023-01-10,Generic Health Score,57.56,score,False,False,False,False,Routine monitoring of COPD
+1481,PAT000446,2023-05-25,HbA1c,10.26,percent,False,False,False,False,Routine monitoring of Diabetes Type 2
+1482,PAT000463,2024-06-06,Generic Health Score,90.47,score,True,False,False,False,Routine monitoring of Asthma
+1483,PAT000089,2024-03-25,Generic Health Score,15.64,score,False,True,False,True,Hospital admission
+1484,PAT000017,2024-09-25,Generic Health Score,21.19,score,False,False,True,False,Routine monitoring of Heart Disease
+1487,PAT000078,2024-04-26,Systolic BP,141.59,mmHg,False,False,False,False,Routine monitoring of Hypertension
+1488,PAT000065,2024-04-02,Generic Health Score,91.59,score,True,False,False,False,Routine monitoring of Chronic Kidney Disease
+1489,PAT000452,2024-06-02,Generic Health Score,79.35,score,True,False,False,False,Routine monitoring of COPD
+1490,PAT000433,2024-01-30,Generic Health Score,53.74,score,False,False,False,False,Routine monitoring of Asthma
+1491,PAT000386,2024-08-20,Generic Health Score,68.6,score,True,False,False,False,Routine monitoring of Asthma
+1492,PAT000311,2023-03-16,Generic Health Score,20.13,score,False,False,False,False,Routine monitoring of Depression
+1494,PAT000081,2024-02-23,Generic Health Score,50.46,score,False,False,False,False,Routine monitoring of COPD
+1495,PAT000449,2023-12-05,Generic Health Score,22.99,score,False,False,False,False,Routine monitoring of Heart Disease
+1496,PAT000331,2023-07-11,Generic Health Score,3.17,score,False,True,False,False,Hospital admission
+1498,PAT000106,2024-05-10,Generic Health Score,45.02,score,False,True,False,True,Hospital admission
+1499,PAT000107,2023-07-13,Systolic BP,117.13,mmHg,True,False,False,False,Routine monitoring of Hypertension
