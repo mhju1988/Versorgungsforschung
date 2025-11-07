@@ -1,0 +1,68 @@
+# Healthcare Accessibility Research - Git Ignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Data directories
+sample_data/
+analysis_results/
+*.csv
+*.xlsx
+
+# Database
+*.db
+*.sqlite3
+*.sql.backup
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
+
+# Documentation builds
+docs/_build/
+
+# Temporary files
+*.tmp
+temp/
+tmp/
+
+# Keep directory structure but not contents
+!sample_data/.gitkeep
+!analysis_results/.gitkeep
