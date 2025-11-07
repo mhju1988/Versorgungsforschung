@@ -26,9 +26,14 @@ wheels/
 *.egg
 
 # Data directories
-sample_data/
+# Note: sample_data/ CSV files are included in repo as example data
 analysis_results/
+
+# Exclude CSV files except in sample_data/
 *.csv
+!sample_data/*.csv
+
+# Excel files
 *.xlsx
 
 # Database
